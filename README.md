@@ -84,4 +84,19 @@ Os 38 arquivos em `tools/` foram parseados com o analisador do PowerShell e o in
 
 ## Anexo: Skate 3
 
-`skate3/` guarda o artefato de verificação da ISO `Skate 3 (XBOX360 PAL)` — sem relação com o SharkBot, mantido no mesmo diretório por ser trabalho da mesma sessão. A ISO fica em `F:\Emuladores\Xbox360\Skate3\`; os scripts conferem tamanho, MD5 `ca140c44da42ec07a325d7dfb46e486f` e header XEX2. O `default.xex` de 6,6 MB está fora do git; o `skate3/README.md` tem o registro completo.
+`skate3/` guarda o artefato de verificação da ISO `Skate 3 (XBOX360 PAL)` — sem relação com o SharkBot, mantido no mesmo diretório por ser trabalho da mesma sessão. A ISO fica em `F:\Emuladores\Xbox360\Skate3\`; os scripts conferem tamanho, MD5 `ca140c44da42ec07a325d7dfb46e486f` e header XEX2. O `default.xex` está fora do git por peso; o `skate3/README.md` tem o registro completo.
+
+## Publicar
+
+```sh
+gh repo create clone-shark --public --source=. --remote=origin --push
+```
+
+Sem o `gh` autenticado, crie o repositório vazio na web e depois:
+
+```sh
+git remote add origin https://github.com/<usuario>/clone-shark.git
+git push -u origin main
+```
+
+O primeiro commit já está feito (`b953b35`) com 332 arquivos e 22,1 MB de payload.
