@@ -1,0 +1,90 @@
+{
+  "route": "/integracoes/api",
+  "capturedAt": "2026-12-15T19:21:33-03:00",
+  "url": "https://sharkbot.com.br/integracoes/api",
+  "title": "Shark Bot - Bot de Vendas no Telegram com PIX Automático",
+  "screenshot": {
+    "top": "screenshots/37-api-top.png",
+    "bottom": "screenshots/37-api-bottom.png"
+  },
+  "ui": {
+    "h1": "Sua IA trabalhando na sua conta",
+    "badge_or_kicker": "MCP",
+    "subtitle": "Ligue o Claude, o ChatGPT, o Grok ou o Cursor na SharkBot e peça em português: criar um fluxo, ver as vendas, responder um cliente. Você entra com a sua conta e escolhe o que a IA pode fazer. Sem chave pra copiar: a conexão é pelo seu login. Só aparece para você.",
+    "sections": [
+      {
+        "heading": "Conecte em três passos",
+        "tabs": ["Claude", "ChatGPT", "Grok", "Cursor", "Codex", "Claude Code"],
+        "steps_observed": [
+          "01 Clique em Adicionar ao Claude - O Claude abre com o nome e o endereço da SharkBot já preenchidos. É só confirmar.",
+          "02 Conecte e autorize - No Claude, clique em Connect. A SharkBot abre no navegador: escolha o que a IA pode fazer e clique em Autorizar.",
+          "03 Peça o que quiser - Abra uma conversa e peça, por exemplo: \"Como foram minhas vendas hoje?\""
+        ],
+        "cta_link_text": "Adicionar ao Claude",
+        "cta_link_href_masked": "https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SharkBot&connectorUrl=[REDACTED:public-mcp-endpoint-url-in-query]",
+        "copy_button": "Copiar endereço",
+        "endpoint_displayed_public": "https://sharkbot.com.br/api/v1/mcp",
+        "notes": [
+          "Pelo menu do Claude: Customize > Connectors > Add custom connector, com o endereço acima. Vale no site e no app.",
+          "No plano gratuito do Claude cabe um conector personalizado."
+        ]
+      },
+      {
+        "heading": "IAs conectadas",
+        "empty_state": "Nenhuma IA conectada ainda",
+        "empty_state_detail": "Escolha o aplicativo acima e conecte. A conexão aparece aqui."
+      },
+      {
+        "heading": "O que dá pra pedir",
+        "instruction": "Toque numa frase pra copiar e cole na conversa com a sua IA.",
+        "groups": [
+          {
+            "group": "CRIAR UM FLUXO",
+            "items": [
+              {"title": "Fluxo básico", "permission_hint": "altera", "example_prompt": "Crie um fluxo básico com 3 planos, um order bump e 10 etapas de downsell."},
+              {"title": "Fluxo avançado (N8N)", "permission_hint": "altera", "example_prompt": "Crie um fluxo avançado com 2 planos em botões, entrega por link e uma oferta com desconto pra quem não pagar."},
+              {"title": "Fluxo humanizado", "permission_hint": "altera", "example_prompt": "Crie um fluxo humanizado pra minha modelo. Antes, me pergunte como ela fala, quais mídias eu tenho e os pacotes."}
+            ]
+          },
+          {
+            "group": "NO DIA A DIA",
+            "items": [
+              {"title": "Vendas", "example_prompt": "Como foram minhas vendas hoje e de onde elas vieram?"},
+              {"title": "Diagnóstico", "example_prompt": "O que está travando minhas vendas agora e como eu resolvo?"},
+              {"title": "Ajustar um fluxo", "example_prompt": "Em que ponto do meu fluxo os leads mais param? O que você mudaria?"},
+              {"title": "Anúncios, links e pixels", "permission_hint": "altera", "example_prompt": "Meu fluxo está pronto pra receber anúncio? Crie o link e me diga o que colar na Meta."},
+              {"title": "Remarketing", "permission_hint": "altera", "example_prompt": "Monte um remarketing pra quem gerou PIX e não pagou e me mostre antes de disparar."},
+              {"title": "Atendimento", "example_prompt": "Quem está esperando resposta no chat? Me mostre e sugira o que responder."},
+              {"title": "Meus Grupos", "permission_hint": "altera", "example_prompt": "Agende uma postagem por dia no meu grupo durante esta semana."},
+              {"title": "Estoque e Bio Link", "example_prompt": "Quantos itens ainda tenho em cada produto do estoque?"}
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "O que ela nunca faz",
+        "notes": [
+          "Texto completo parcialmente visível no bottom screenshot/texto; item visível: 'Não faz saque nem vê saldo das carteiras. Não exclui nada e não m...' [PARCIAL - texto cortado no extract]"
+        ]
+      }
+    ],
+    "secret_exposure": {
+      "api_key_reveal_button_visible": false,
+      "api_key_visible_plaintext": false,
+      "notes": "[OBSERVADO] Nenhum botão 'revelar' chave API encontrado. Nenhuma chave em plaintext visível. Página é de conexão MCP/OAuth-like (login+autorização) com endpoint público exibido."
+    }
+  },
+  "network": {
+    "har_summary_file": "api-network-summary.json",
+    "har_masked_file": "api-network.json",
+    "relevant_api_calls": [
+      "GET /api/chaves-de-api -> 200 (lista de chaves/areas/permissoes MCP?)"
+    ]
+  },
+  "limitations": [
+    "[OBSERVADO] Somente leitura; nenhum clique em conectar/autorizar/copiar executado.",
+    "[NÃO OBSERVADO] Não clicado em 'Adicionar ao Claude' (abriria fluxo externo).",
+    "[NÃO OBSERVADO] Modal/fluxo de criação de chave API (se existir em outra UI) não inspecionado; esta rota exibe integração MCP.",
+    "[PARCIAL] Texto final 'O que ela nunca faz' cortado no extract (screenshot bottom salvo para evidência visual)."
+  ]
+}

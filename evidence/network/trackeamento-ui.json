@@ -1,0 +1,111 @@
+{
+  "route": "/integracoes/trackeamento",
+  "capturedAt": "2026-12-15",
+  "url": "https://sharkbot.com.br/integracoes/trackeamento",
+  "title": "Trackeamento",
+  "description": "Gerencie perfis de rastreamento e vincule aos seus fluxos",
+  "authState": "autenticada (sessao existente no tab)",
+  "layout": {
+    "sidebar": "[OBSERVADO] sidebar global do app (nao reinspecionada em detalhe nesta rota)",
+    "main": "cabecalho + 3 cards de metricas + card explicativo + empty state"
+  },
+  "header": {
+    "h1": "Trackeamento",
+    "subtitle": "Gerencie perfis de rastreamento e vincule aos seus fluxos",
+    "actions": [
+      {
+        "label": "Sincronizar",
+        "type": "button",
+        "disabled": false,
+        "danger": false,
+        "notes": "[OBSERVADO] botao presente; acao NAO testada (read-only)"
+      },
+      {
+        "label": "Novo Perfil",
+        "type": "button",
+        "disabled": false,
+        "danger": false,
+        "notes": "[OBSERVADO] botao presente; NAO clicado"
+      }
+    ]
+  },
+  "metricsCards": [
+    { "label": "PERFIS ATIVOS", "value": "0", "observed": true },
+    { "label": "FLUXOS RASTREADOS", "value": "0", "observed": true },
+    { "label": "TOTAL DE EVENTOS", "value": "0", "observed": true }
+  ],
+  "infoCard": {
+    "text": "Perfis de Trackeamento permitem configurar seu Facebook Pixel, TikTok Events API e UTMify uma vez e reutilizar em múltiplos fluxos.",
+    "observed": true
+  },
+  "emptyState": {
+    "present": true,
+    "title": "Nenhum perfil criado",
+    "description": "Crie seu primeiro perfil de trackeamento para começar a rastrear conversões",
+    "cta": {
+      "label": "Criar Perfil",
+      "type": "button",
+      "notes": "[OBSERVADO] NAO clicado"
+    }
+  },
+  "table": null,
+  "tabs": [],
+  "filters": [],
+  "formFields": [],
+  "modalOrDrawer": "[NAO OBSERVADO] nenhum aberto; criar/novo perfil nao foi acionado (read-only)",
+  "network": {
+    "captureFile": "trackeamento-network.json",
+    "summaryFile": "trackeamento-network-summary.json",
+    "relevantApiCalls": [
+      {
+        "method": "GET",
+        "path": "/api/tracking-profiles",
+        "status": 200,
+        "query": "",
+        "requestShape": null,
+        "responseShape": {
+          "profiles": null,
+          "success": "string(mascarado pela camada de captura)"
+        },
+        "notes": "[OBSERVADO] resposta com profiles=null e success=[REDACTED by capture layer]. Estrutura interna de profile NAO OBSERVADA (lista vazia nesta conta)."
+      },
+      {
+        "method": "GET",
+        "path": "/api/flows",
+        "status": 200,
+        "query": "",
+        "requestShape": null,
+        "responseShape": {
+          "data": {
+            "pagination": { "pages": "string(mascarado)", "page": "number", "limit": "number", "total": "string(mascarado)" },
+            "flows": "array(empty)",
+            "flowFolders": null,
+            "maxFlows": "number"
+          },
+          "success": "string(mascarado)"
+        },
+        "notes": "[OBSERVADO] chamado na carga da pagina (provavel seletor/vinculo de fluxos)."
+      },
+      {
+        "method": "GET",
+        "path": "/api/checkouts",
+        "status": 200,
+        "query": "",
+        "requestShape": null,
+        "responseShape": {
+          "success": "string(mascarado)",
+          "data": {
+            "checkoutFolders": null,
+            "pagination": { "page": "number", "limit": "number", "total": "string(mascarado)", "pages": "string(mascarado)" },
+            "checkouts": "array(empty)"
+          }
+        },
+        "notes": "[OBSERVADO] chamado na carga da pagina."
+      }
+    ]
+  },
+  "redactions": [
+    "tokens/cookies/headers auth mascarados na captura de rede",
+    "valores escalares 'success/pages/total' apareceram como [REDACTED] na camada browse_network (nao por este script)"
+  ]
+}

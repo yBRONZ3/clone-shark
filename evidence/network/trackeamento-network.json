@@ -1,0 +1,1272 @@
+{
+  "route": "/integracoes/trackeamento",
+  "source": "tool_27b123c260017MmW1c4j7Vd1BY",
+  "totalExchanges": 67,
+  "relevant": [
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/integracoes/trackeamento",
+      "query": "",
+      "status": 200,
+      "resourceType": "Document",
+      "requestHeaders": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/manifest.webmanifest",
+      "query": "",
+      "status": 200,
+      "resourceType": "Manifest",
+      "requestHeaders": {
+        "accept": "*/*"
+      },
+      "responseHeaders": {
+        "content-type": "application/manifest+json",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "id": "string(len=13)",
+        "name": "string(len=46)",
+        "short_name": "string(len=9)",
+        "description": "string(len=65)",
+        "start_url": "string(len=10)",
+        "scope": "string(len=1)",
+        "display": "string(len=10)",
+        "background_color": "string(len=7)",
+        "theme_color": "string(len=7)",
+        "prefer_related_applications": "string(len=10)",
+        "icons": {
+          "type": "array",
+          "items": {
+            "src": "string(len=17)",
+            "sizes": "string(len=7)",
+            "type": "string(len=9)",
+            "purpose": "string(len=3)"
+          },
+          "len": 4
+        },
+        "categories": {
+          "type": "array",
+          "items": "string(len=8)",
+          "len": 2
+        },
+        "lang": "string(len=5)",
+        "dir": "string(len=3)"
+      },
+      "responseBodyMasked": {
+        "id": "shark-bot-pwa",
+        "name": "Shark Bot - Automatize suas vendas no Telegram",
+        "short_name": "Shark Bot",
+        "description": "Acompanhe vendas, bots e sua operação da Shark Bot em tempo real.",
+        "start_url": "/dashboard",
+        "scope": "/",
+        "display": "standalone",
+        "background_color": "#050505",
+        "theme_color": "#050505",
+        "prefer_related_applications": "[redacted]",
+        "icons": [
+          {
+            "src": "/pwa/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          "...(+3 items)"
+        ],
+        "categories": [
+          "business",
+          "...(+1 items)"
+        ],
+        "lang": "pt-BR",
+        "dir": "ltr"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/team/workspaces",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "workspaces": {
+            "type": "array",
+            "items": {
+              "ownerId": "[REDACTED:ownerId]",
+              "name": "string(len=9)",
+              "email": "[REDACTED:email]",
+              "avatar": null,
+              "active": "string(len=10)",
+              "role": "string(len=5)",
+              "permissions": {
+                "type": "array",
+                "items": "string(len=11)",
+                "len": 1
+              },
+              "scopes": {},
+              "isOwner": "string(len=10)"
+            },
+            "len": 1
+          },
+          "activeOwnerId": "[REDACTED:activeOwnerId]"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "workspaces": [
+            {
+              "ownerId": "[REDACTED:ownerId]",
+              "name": "Isa Paiva",
+              "email": "[REDACTED:email]",
+              "avatar": null,
+              "active": "[redacted]",
+              "role": "owner",
+              "permissions": [
+                "team.manage"
+              ],
+              "scopes": {},
+              "isOwner": "[redacted]"
+            }
+          ],
+          "activeOwnerId": "[REDACTED:activeOwnerId]"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/awards",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "isExcluded": "string(len=10)",
+          "milestones": {
+            "type": "array",
+            "items": {
+              "id": "string(len=3)",
+              "value": "number(int)",
+              "eligible": "string(len=10)",
+              "hasLink": "string(len=10)"
+            },
+            "len": 4
+          },
+          "revenue": "string(len=10)",
+          "hasPending": "string(len=10)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "isExcluded": "[redacted]",
+          "milestones": [
+            {
+              "id": "10k",
+              "value": 10000,
+              "eligible": "[redacted]",
+              "hasLink": "[redacted]"
+            },
+            "...(+3 items)"
+          ],
+          "revenue": "[redacted]",
+          "hasPending": "[redacted]"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/notifications",
+      "query": "limit=50",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "notifications": {
+            "type": "array",
+            "items": {
+              "_id": "string(len=24)",
+              "userId": "string(len=3)",
+              "title": "string(len=24)",
+              "message": "string(len=84)",
+              "type": "string(len=12)",
+              "isRead": "string(len=10)",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "string(len=24)",
+              "metadata": null,
+              "createdAt": "string(len=24)",
+              "updatedAt": "string(len=24)"
+            },
+            "len": 8
+          },
+          "unreadCount": "number(int)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "notifications": [
+            {
+              "_id": "[REDACTED:mongo-id]",
+              "userId": "all",
+              "title": "10 ingresos shark summit",
+              "message": "Chama o Rurik no whatsapp com a palavra SHARKNOTOPO. E ganhe 1 ingresso shark summit",
+              "type": "announcement",
+              "isRead": "[redacted]",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "[REDACTED:mongo-id]",
+              "metadata": null,
+              "createdAt": "2026-10-22T22:17:19.072Z",
+              "updatedAt": "2026-10-22T22:17:19.072Z"
+            },
+            "...(+7 items)"
+          ],
+          "unreadCount": 8
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/auth/me",
+      "query": "_v=4",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "workspace": {
+            "isOwner": "string(len=10)",
+            "role": "string(len=5)",
+            "permissions": {
+              "type": "array",
+              "items": "string(len=11)",
+              "len": 1
+            },
+            "scopes": {},
+            "permissionVersion": "string(len=10)",
+            "ownerId": "[REDACTED:ownerId]",
+            "name": "string(len=9)",
+            "email": "[REDACTED:email]"
+          },
+          "billing": {
+            "level": "string(len=9)",
+            "nextLevel": "string(len=13)",
+            "target": "number(int)",
+            "progress": "string(len=10)",
+            "isAuthorizedForTools": "string(len=10)",
+            "canView": "string(len=10)",
+            "totalRevenue": "string(len=10)"
+          },
+          "user": {
+            "avatar": null,
+            "avatarIsGif": "string(len=10)",
+            "role": "string(len=4)",
+            "isAffiliate": "string(len=10)",
+            "gatewayPremiumFee": "number(float)",
+            "stats": {
+              "totalRevenue": "string(len=10)",
+              "totalBots": "string(len=10)",
+              "totalLeads": "string(len=10)",
+              "totalPayments": "string(len=10)"
+            },
+            "nickname": "string(len=6)",
+            "frozenReason": "string(len=0)",
+            "stripeWalletEnabled": "[REDACTED:stripeWalletEnabled]",
+            "id": "string(len=24)",
+            "email": "[REDACTED:email]",
+            "name": "string(len=9)",
+            "isFrozen": "string(len=10)",
+            "createdAt": "string(len=24)",
+            "transactionFee": "number(float)",
+            "canManagedBots": "string(len=10)",
+            "usaWalletEnabled": "[REDACTED:usaWalletEnabled]",
+            "isActive": "string(len=10)",
+            "trafficStarsEnabled": "string(len=10)",
+            "sharkGlobalBloqueio": null
+          },
+          "actor": {
+            "nickname": "string(len=6)",
+            "hasWithdrawPin": "string(len=10)",
+            "suporteLiberado": "string(len=10)",
+            "aoVivoLiberado": "string(len=10)",
+            "perguntarComoConheceu": "string(len=10)",
+            "email": "[REDACTED:email]",
+            "is2FAEnabled": "string(len=10)",
+            "createdAt": "string(len=24)",
+            "name": "string(len=9)",
+            "avatar": null,
+            "retrospectivaLiberada": "string(len=10)",
+            "apiLiberada": "string(len=10)",
+            "id": "string(len=24)",
+            "role": "string(len=4)",
+            "conversasLiberado": "string(len=10)",
+            "conexoesLiberado": "string(len=10)"
+          }
+        },
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "data": {
+          "workspace": {
+            "isOwner": "[redacted]",
+            "role": "owner",
+            "permissions": [
+              "team.manage"
+            ],
+            "scopes": {},
+            "permissionVersion": "[redacted]",
+            "ownerId": "[REDACTED:ownerId]",
+            "name": "Isa Paiva",
+            "email": "[REDACTED:email]"
+          },
+          "billing": {
+            "level": "Iniciante",
+            "nextLevel": "Intermediário",
+            "target": 10000,
+            "progress": "[redacted]",
+            "isAuthorizedForTools": "[redacted]",
+            "canView": "[redacted]",
+            "totalRevenue": "[redacted]"
+          },
+          "user": {
+            "avatar": null,
+            "avatarIsGif": "[redacted]",
+            "role": "user",
+            "isAffiliate": "[redacted]",
+            "gatewayPremiumFee": 0.5,
+            "stats": {
+              "totalRevenue": "[redacted]",
+              "totalBots": "[redacted]",
+              "totalLeads": "[redacted]",
+              "totalPayments": "[redacted]"
+            },
+            "nickname": "apollo",
+            "frozenReason": "",
+            "stripeWalletEnabled": "[REDACTED:stripeWalletEnabled]",
+            "id": "[REDACTED:mongo-id]",
+            "email": "[REDACTED:email]",
+            "name": "Isa Paiva",
+            "isFrozen": "[redacted]",
+            "createdAt": "2026-12-15T15:34:24.364Z",
+            "transactionFee": 0.5,
+            "canManagedBots": "[redacted]",
+            "usaWalletEnabled": "[REDACTED:usaWalletEnabled]",
+            "isActive": "[redacted]",
+            "trafficStarsEnabled": "[redacted]",
+            "sharkGlobalBloqueio": null
+          },
+          "actor": {
+            "nickname": "apollo",
+            "hasWithdrawPin": "[redacted]",
+            "suporteLiberado": "[redacted]",
+            "aoVivoLiberado": "[redacted]",
+            "perguntarComoConheceu": "[redacted]",
+            "email": "[REDACTED:email]",
+            "is2FAEnabled": "[redacted]",
+            "createdAt": "2026-12-15T15:34:24.364Z",
+            "name": "Isa Paiva",
+            "avatar": null,
+            "retrospectivaLiberada": "[redacted]",
+            "apiLiberada": "[redacted]",
+            "id": "[REDACTED:mongo-id]",
+            "role": "user",
+            "conversasLiberado": "[redacted]",
+            "conexoesLiberado": "[redacted]"
+          }
+        },
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/auth/accounts",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "accounts": {
+            "type": "array",
+            "items": {
+              "name": "string(len=9)",
+              "email": "[REDACTED:email]",
+              "avatar": "string(len=0)",
+              "isActive": "string(len=10)",
+              "isValid": "string(len=10)",
+              "index": "string(len=10)",
+              "userId": "string(len=24)"
+            },
+            "len": 1
+          },
+          "activeAccountIndex": "string(len=10)",
+          "currentUser": {
+            "userId": "string(len=24)",
+            "email": "[REDACTED:email]",
+            "role": "string(len=4)"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "accounts": [
+            {
+              "name": "Isa Paiva",
+              "email": "[REDACTED:email]",
+              "avatar": "",
+              "isActive": "[redacted]",
+              "isValid": "[redacted]",
+              "index": "[redacted]",
+              "userId": "[REDACTED:mongo-id]"
+            }
+          ],
+          "activeAccountIndex": "[redacted]",
+          "currentUser": {
+            "userId": "[REDACTED:mongo-id]",
+            "email": "[REDACTED:email]",
+            "role": "user"
+          }
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/pendencias/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "total": "string(len=10)",
+          "criticas": "string(len=10)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "total": "[redacted]",
+          "criticas": "[redacted]"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/avisos/pendentes",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "type": "array",
+          "items": "empty"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": []
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=MXDFjG5JuK1f8woB",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=MXDFjG5JuK1f8woB",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/tracking-profiles",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "profiles": null,
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "profiles": null,
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/flows",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "pagination": {
+            "pages": "string(len=10)",
+            "page": "number(int)",
+            "limit": "number(int)",
+            "total": "string(len=10)"
+          },
+          "flows": {
+            "type": "array",
+            "items": "empty"
+          },
+          "flowFolders": null,
+          "maxFlows": "number(int)"
+        },
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "data": {
+          "pagination": {
+            "pages": "[redacted]",
+            "page": 1,
+            "limit": 500,
+            "total": "[redacted]"
+          },
+          "flows": [],
+          "flowFolders": null,
+          "maxFlows": 50
+        },
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/checkouts",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "checkoutFolders": null,
+          "pagination": {
+            "page": "number(int)",
+            "limit": "number(int)",
+            "total": "string(len=10)",
+            "pages": "string(len=10)"
+          },
+          "checkouts": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "checkoutFolders": null,
+          "pagination": {
+            "page": 1,
+            "limit": 50,
+            "total": "[redacted]",
+            "pages": "[redacted]"
+          },
+          "checkouts": []
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "POST",
+      "urlPath": "/cdn-cgi/rum",
+      "query": "",
+      "status": 204,
+      "resourceType": "XHR",
+      "requestHeaders": {
+        "accept": "*/*",
+        "content-type": "application/json",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/plain",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": {
+        "startTime": "number(int)",
+        "pageloadId": "string(len=36)",
+        "eventType": "number(int)",
+        "nt": "string(len=8)",
+        "location": "string(len=48)",
+        "versions": {
+          "fl": "string(len=9)",
+          "js": "string(len=9)",
+          "timings": "number(int)"
+        },
+        "bi": {
+          "be": "string(len=5)",
+          "bev": "string(len=3)",
+          "bv": "string(len=3)",
+          "ov": "string(len=2)"
+        },
+        "memory": {
+          "totalJSHeapSize": "number(int)",
+          "usedJSHeapSize": "number(int)",
+          "jsHeapSizeLimit": "number(int)"
+        },
+        "firstPaint": "number(int)",
+        "firstContentfulPaint": "number(int)",
+        "timingsV2": {
+          "nextHopProtocol": "string(len=2)",
+          "domainLookupStart": "[REDACTED:domainLookupStart]",
+          "domainLookupEnd": "[REDACTED:domainLookupEnd]",
+          "connectStart": "number(int)",
+          "connectEnd": "number(int)",
+          "secureConnectionStart": "number(int)",
+          "requestStart": "number(int)",
+          "responseStart": "number(int)",
+          "responseEnd": "number(int)",
+          "domInteractive": "number(int)",
+          "domComplete": "number(int)",
+          "loadEventStart": "number(int)",
+          "loadEventEnd": "number(int)",
+          "finalResponseHeadersStart": "number(int)",
+          "firstInterimResponseStart": "string(len=10)",
+          "transferSize": "number(int)",
+          "decodedBodySize": "number(int)"
+        },
+        "siteToken": "[REDACTED:siteToken]",
+        "st": "number(int)"
+      },
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": "",
+      "requestBodyMasked": {
+        "startTime": "[REDACTED:number]",
+        "pageloadId": "[REDACTED:uuid]",
+        "eventType": 1,
+        "nt": "navigate",
+        "location": "https://sharkbot.com.br/integracoes/trackeamento",
+        "versions": {
+          "fl": "2024.11.0",
+          "js": "2026.10.1",
+          "timings": 2
+        },
+        "bi": {
+          "be": "Blink",
+          "bev": "159",
+          "bv": "159",
+          "ov": "11"
+        },
+        "memory": {
+          "totalJSHeapSize": "[REDACTED:number]",
+          "usedJSHeapSize": "[REDACTED:number]",
+          "jsHeapSizeLimit": "[REDACTED:number]"
+        },
+        "firstPaint": 328,
+        "firstContentfulPaint": 624,
+        "timingsV2": {
+          "nextHopProtocol": "h3",
+          "domainLookupStart": 3,
+          "domainLookupEnd": 3,
+          "connectStart": 3,
+          "connectEnd": 3,
+          "secureConnectionStart": 3,
+          "requestStart": 7,
+          "responseStart": 243,
+          "responseEnd": 283,
+          "domInteractive": 296,
+          "domComplete": 2175,
+          "loadEventStart": 2175,
+          "loadEventEnd": 2175,
+          "finalResponseHeadersStart": 243,
+          "firstInterimResponseStart": "[redacted]",
+          "transferSize": 12837,
+          "decodedBodySize": 73708
+        },
+        "siteToken": "[REDACTED:siteToken]",
+        "st": 2
+      }
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/pwa/icon-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/users/personalization",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "avatarIsGif": "string(len=10)",
+          "uploadedAvatar": "string(len=0)",
+          "uploadedAvatarIsGif": "string(len=10)",
+          "notificationIcon": "string(len=7)",
+          "notificationIcons": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=8)",
+              "description": "string(len=23)",
+              "asset": "string(len=39)",
+              "asset512": "string(len=39)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 7
+          },
+          "totalRevenue": "string(len=10)",
+          "profileAvatarPreset": "string(len=0)",
+          "profileAvatars": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=14)",
+              "description": "string(len=31)",
+              "asset": "string(len=33)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 10
+          },
+          "effectiveAvatar": "string(len=0)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "avatarIsGif": "[redacted]",
+          "uploadedAvatar": "",
+          "uploadedAvatarIsGif": "[redacted]",
+          "notificationIcon": "classic",
+          "notificationIcons": [
+            {
+              "id": "classic",
+              "name": "Clássico",
+              "description": "Azul oficial Shark Bot.",
+              "asset": "/pwa/notification-icons/classic-192.png",
+              "asset512": "/pwa/notification-icons/classic-512.png",
+              "minimumRevenue": "[redacted]",
+              "unlocked": "[redacted]",
+              "remaining": "[redacted]"
+            },
+            "...(+6 items)"
+          ],
+          "totalRevenue": "[redacted]",
+          "profileAvatarPreset": "",
+          "profileAvatars": [
+            {
+              "id": "classic",
+              "name": "Shark Clássico",
+              "description": "A identidade original da Shark.",
+              "asset": "/pwa/profile-avatars/classic.webp",
+              "minimumRevenue": "[redacted]",
+              "unlocked": "[redacted]",
+              "remaining": "[redacted]"
+            },
+            "...(+9 items)"
+          ],
+          "effectiveAvatar": ""
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "maisAntigaEm": null,
+          "naoLidas": "string(len=10)",
+          "novas": {
+            "type": "array",
+            "items": "empty"
+          },
+          "esperando": "string(len=10)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "maisAntigaEm": null,
+          "naoLidas": "[redacted]",
+          "novas": [],
+          "esperando": "[redacted]"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "novidade": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "novidade": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=okDNDbaURy5aAbs2",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=eaRhKWcG6r2WLWzL",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=MXDFjG5JuK1f8woB",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=MXDFjG5JuK1f8woB",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/api/users/pwa-manifest.webmanifest",
+      "query": "theme=classic&v=2",
+      "status": 200,
+      "resourceType": "Manifest",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/manifest+json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "id": "string(len=14)",
+        "name": "string(len=46)",
+        "short_name": "string(len=9)",
+        "description": "string(len=65)",
+        "start_url": "string(len=10)",
+        "scope": "string(len=1)",
+        "display": "string(len=10)",
+        "background_color": "string(len=7)",
+        "theme_color": "string(len=7)",
+        "prefer_related_applications": "string(len=10)",
+        "icons": {
+          "type": "array",
+          "items": {
+            "src": "string(len=39)",
+            "sizes": "string(len=7)",
+            "type": "string(len=9)",
+            "purpose": "string(len=3)"
+          },
+          "len": 2
+        },
+        "categories": {
+          "type": "array",
+          "items": "string(len=8)",
+          "len": 2
+        },
+        "lang": "string(len=5)",
+        "dir": "string(len=3)"
+      },
+      "responseBodyMasked": {
+        "id": "/shark-bot-pwa",
+        "name": "Shark Bot - Automatize suas vendas no Telegram",
+        "short_name": "Shark Bot",
+        "description": "Acompanhe vendas, bots e sua operação da Shark Bot em tempo real.",
+        "start_url": "/dashboard",
+        "scope": "/",
+        "display": "standalone",
+        "background_color": "#050505",
+        "theme_color": "#050505",
+        "prefer_related_applications": "[redacted]",
+        "icons": [
+          {
+            "src": "/pwa/notification-icons/classic-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          "...(+1 items)"
+        ],
+        "categories": [
+          "business",
+          "...(+1 items)"
+        ],
+        "lang": "pt-BR",
+        "dir": "ltr"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=8bz6U9683boM-3yY",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=dwPBlgORrbvMbV2g",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/trackeamento",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-512.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    }
+  ]
+}

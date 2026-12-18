@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":"listar_fluxos","result":{"content":[{"type":"text","text":"{\"data\":{\"maxFlows\":50,\"pagination\":{\"limit\":200,\"page\":1,\"pages\":0,\"total\":0}},\"success\":true}"}]}}

@@ -1,0 +1,49 @@
+{
+  "route": "/integracoes/roleta",
+  "capturedAt": "2026-12-15",
+  "method": "browse snapshot/eval + network capture + screenshots",
+  "ui": {
+    "h1": "Roleta Hot",
+    "subtitle": "Crie roletas gamificadas para engajar seus leads",
+    "sections": [
+      {
+        "title": "Nova Roleta",
+        "kind": "form-card",
+        "fields": [
+          {"label": "[NAO OBSERVADO - sem <label> visivel]", "placeholder": "Nome da roleta", "type": "text", "name": "", "disabled": false, "observed": true},
+          {"label": "[NAO OBSERVADO - sem <label> visivel]", "placeholder": "slug-unico", "type": "text", "name": "", "disabled": false, "observed": true}
+        ],
+        "actions": [
+          {"label": "Criar", "disabled": true, "observed": true, "note": "desabilitado no estado vazio inicial"}
+        ]
+      }
+    ],
+    "emptyState": {
+      "text": "Nenhuma roleta criada ainda",
+      "observed": true
+    },
+    "table": null,
+    "dangerActionsVisible": [],
+    "notes": [
+      "[OBSERVADO] Nao ha botao de teste/girar visivel na listagem inicial (sem roletas).",
+      "[NAO OBSERVADO] Fluxo de edicao/configuracao da roleta (nao ha roleta criada para abrir; nao criar).",
+      "[NAO OBSERVADO] Modal de criacao alem do form inline (nao clicado; botao Criar desabilitado)."
+    ]
+  },
+  "network": {
+    "summaryFile": "roleta-network-summary.json",
+    "harFile": "roleta-network.json",
+    "relevantApiCalls": [
+      {"method":"GET","path":"/api/roletas/","status":200,"responseShape":{"success":"string(len=10)","data":{"type":"array","items":"empty"}},"responseMasked":{"success":"[redacted]","data":[]}}
+    ]
+  },
+  "screenshots": [
+    "screenshots/36-roleta-top.png",
+    "screenshots/36-roleta-bottom.png"
+  ],
+  "security": {
+    "noSecretsExposed": true,
+    "noServerMutations": true,
+    "noTestSpinClicked": true
+  }
+}

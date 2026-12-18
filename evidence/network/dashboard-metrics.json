@@ -1,0 +1,51 @@
+{
+  "capturedAt": "2026-12-15",
+  "route": "/dashboard",
+  "source": "browser computed styles via browse eval (read-only)",
+  "viewport": { "w": 2560, "h": 1440, "dpr": 1 },
+  "layout": {
+    "sidebar": { "widthPx": 288, "heightPx": 1440, "position": "fixed", "background": "rgb(5, 5, 5)", "borderRightColor": "rgba(255, 255, 255, 0.08)" },
+    "topbar": { "heightPx": 96, "position": "sticky", "backgroundColor": "rgba(0, 0, 0, 0)", "borderBottomWidth": "0px", "borderBottomColor": "rgba(255, 255, 255, 0.08)", "backdropFilter": "none" },
+    "mainContainer": { "widthPx": 2248, "maxWidth": "none", "paddingLeft": "32px", "paddingRight": "32px", "paddingTopObserved": "32px (class p-3 md:p-4 lg:p-8)" },
+    "contentGrid": { "display": "grid", "maxWidth": "1920px", "gridTemplateColumns": "465px 465px 465px 465px", "gap": "20px", "paddingBottom": "32px", "class": "bento-grid max-w-[1920px] mx-auto pb-10" }
+  },
+  "typography": {
+    "bodyFontFamily": "inter, \"inter Fallback\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+    "bodyFontSize": "16px",
+    "bodyLineHeight": "24px",
+    "headingSample": { "tag": "h2", "text": "R$ 0,00", "fontSize": "20px", "fontWeight": "700", "color": "rgb(255, 255, 255)" },
+    "labelSample": { "text": "Vendas Aprovadas", "fontSize": "9px", "fontWeight": "500", "color": "rgb(113, 113, 122)", "letterSpacing": "0.9px", "textTransform": "uppercase" },
+    "mutedSample": { "text": "0% Aprov.", "fontSize": "10px", "color": "rgb(113, 113, 122)" },
+    "fontSizeScaleObserved": ["8px","9px","10px","11px","12px","13px","14px","16px","20px"]
+  },
+  "colors": {
+    "bodyBg": "rgb(5, 5, 5)",
+    "bodyText": "rgb(255, 255, 255)",
+    "mutedText": "rgb(161, 161, 170)",
+    "labelMuted": "rgb(113, 113, 122)",
+    "sidebarBg": "rgb(5, 5, 5)",
+    "sidebarBorder": "rgba(255, 255, 255, 0.08)",
+    "cardBg": "rgb(10, 10, 10)",
+    "cardBorder": "rgba(255, 255, 255, 0.08)",
+    "headerBg": "rgba(0, 0, 0, 0)",
+    "accentOrangeIcon": "rgb(249, 115, 22) (observed on 'Vendas Aprovadas' icon)",
+    "accentGreen": "rgb(34, 197, 94) (observed on positive/live indicators)",
+    "buttonActivePeriodBg": "rgb(255, 107, 0)",
+    "buttonActivePeriodText": "rgb(255, 255, 255)",
+    "dangerSoft": "oklab(0.704006 0.176798 0.0722319 / 0.7) text / oklab(0.637009 0.214185 0.101411 / 0.05) bg",
+    "cssVars": { "--border": "#ffffff14", "--ring": "rgba(59, 130, 246, 0.5)" }
+  },
+  "bordersShadowsRadius": {
+    "cardBorderRadius": "12px",
+    "cardBorderWidth": "1px",
+    "cardBoxShadow": "none",
+    "buttonRadiusObserved": "8px",
+    "pillRadiusObserved": "3.35544e+07px (fully rounded)",
+    "radiiObserved": ["4px","8px","12px","12px 12px 0px 0px","12px 0px 0px 12px","0px 12px 12px 0px","0px 0px 12px 12px","pill"]
+  },
+  "spacing": {
+    "gridGap": "20px",
+    "cardPadding": "12px (p-3 observed on metric card)",
+    "mainPadding": "32px (lg:p-8)"
+  }
+}

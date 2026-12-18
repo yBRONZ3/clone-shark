@@ -1,0 +1,7 @@
+﻿C:\Users\User\.local\bin\browse.exe : browse: eval has no option --script; see `browse eval --help`
+No linha:13 caractere:1
++ C:\Users\User\.local\bin\browse.exe eval --tab 134710767 --script $js ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (browse: eval ha...se eval --help`:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,49 @@
+{
+  "route": "/integracoes/checkout",
+  "capturedAt": "2026-12-15",
+  "url": "https://sharkbot.com.br/integracoes/checkout",
+  "title": "Shark Bot - Bot de Vendas no Telegram com PIX Automático",
+  "h1": "Checkouts",
+  "meta": {
+    "sidebar": "[OBSERVADO] sidebar global do app (nao reinspecionada nesta rota)",
+    "note": "Captura read-only; nenhum clique de mutacao/submit executado."
+  },
+  "headings": [
+    {"tag": "h1", "text": "Checkouts"},
+    {"tag": "h2", "text": "O checkout agora e o SharkCheckout"},
+    {"tag": "h3", "text": "Nenhum checkout"}
+  ],
+  "visibleTextSample": "Checkouts Seus checkouts ja criados seguem funcionando ate 31 de outubro de 2026 Criacao de novos checkouts encerrada O checkout agora e o SharkCheckout Crie sua conta em sharkautomacoes.com e refaca seus checkouts por la. Taxa de 4% + R$ 0,50 por venda aprovada, sem mensalidade, com area de membros e afiliados. Seus checkouts atuais continuam no ar e vendendo ate 31 de outubro de 2026. Depois dessa data eles saem do ar — migre antes pra nao perder venda. Criar conta no SharkCheckout 0 TOTAL DE VIEWS 0 TOTAL DE VENDAS R$ 0,00 RECEITA TOTAL Nenhum checkout O checkout do SharkBot foi descontinuado e nao aceita mais novas paginas. Crie os seus no SharkCheckout. Ir para o SharkCheckout",
+  "ctasAndButtons": [
+    {"label": "Criar conta no SharkCheckout", "type": "link/button (texto visivel; seletor exato nao capturado)", "observed": true},
+    {"label": "Ir para o SharkCheckout", "type": "link/button (texto visivel; seletor exato nao capturado)", "observed": true}
+  ],
+  "metricsCards": [
+    {"label": "TOTAL DE VIEWS", "value": "0", "observed": true},
+    {"label": "TOTAL DE VENDAS", "value": "0", "observed": true},
+    {"label": "RECEITA TOTAL", "value": "R$ 0,00", "observed": true}
+  ],
+  "state": {
+    "emptyState": true,
+    "emptyTitle": "Nenhum checkout",
+    "emptyBody": "O checkout do SharkBot foi descontinuado e nao aceita mais novas paginas. Crie os seus no SharkCheckout.",
+    "deprecationBanner": {
+      "observed": true,
+      "message": "Checkout descontinuado para criacao; existentes funcionam ate 31 de outubro de 2026; migrar para SharkCheckout (sharkautomacoes.com). Taxa mencionada: 4% + R$ 0,50 por venda aprovada, sem mensalidade."
+    }
+  },
+  "inputs": [],
+  "tables": [],
+  "dialogs": [],
+  "network": {
+    "captureFiles": ["checkout-network.json", "checkout-network-summary.json"],
+    "apiCallsObserved": [
+      {"method": "GET", "path": "/api/checkouts", "status": 200, "notes": "lista checkouts + folders + pagination; resposta vazia nesta conta"},
+      {"method": "GET", "path": "/api/custom-domains", "status": 200, "notes": "lista dominios customizados; resposta contem dominios/ids (mascarados em artefatos persistidos)"}
+    ]
+  },
+  "redaction": {
+    "applied": true,
+    "note": "Dominios, ownerId, cloudflareHostnameId e outros identificadores mascarados nos artefatos persistidos. Nenhum segredo copiado."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "route": "/disparador",
+  "capturedAt": "2026-12-15 (BLOCO 5 - consolidacao)",
+  "url": "https://sharkbot.com.br/disparador",
+  "screenshot": {
+    "top": "screenshots/38-disparador-top.png",
+    "bottom": "[NAO OBSERVADO] arquivo 38-disparador-bottom.png nao encontrado no disco; existe evidencia anterior screenshots/29-disparador-bottom.png"
+  },
+  "ui": {
+    "observedFromPreviousSessionEvidence": true,
+    "h1": "Disparador",
+    "subtitle": "Envie mensagens em massa para sua audiência (observado em sessao anterior)",
+    "tabsObservedPreviously": [
+      "Montar Mensagem",
+      "Agendadas",
+      "Reciclar",
+      "Boas-Vindas",
+      "Montar Grupo"
+    ],
+    "notes": [
+      "[OBSERVADO - sessao anterior] Editor de mensagem com placeholder 'Digite a mensagem aqui...'",
+      "[OBSERVADO - sessao anterior] Controles: Anexar midia, Negrito, Italico, Sublinhado, Tachado, Spoiler, Emoji; contador 0/4096",
+      "[OBSERVADO - sessao anterior] Botao '+ Adicionar botao' e empty state 'Nenhum botao adicionado'",
+      "[OBSERVADO - sessao anterior] Configuracoes: selecao de Bot, Funil, Status (Ativo/Bloqueado/Comprou/Expirado/Nunca comprou), Texto do botao de copiar PIX",
+      "[OBSERVADO - sessao anterior] Cards de estatisticas: 0 mensagens, 100% entregues, 0% lidas, 0% falhas",
+      "[OBSERVADO - sessao anterior] Lista 'Ultimas Campanhas' com 'Nenhuma campanha realizada'",
+      "[OBSERVADO] BLOCO 5 (esta retomada): navegacao para /disparador realizada, screenshots top/bottom capturados pelo subagente (top salvo como 38-disparador-top.png), captura de rede salva (disparador-network.json/summary). DOM detalhado desta passada: [PARCIAL/NAO OBSERVADO] (avaliacao DOM falhou por typo no script; nao reexecutado por limite de passos).",
+      "[OBSERVADO] Nenhum clique em enviar/disparar executado."
+    ],
+    "secret_exposure": {
+      "notes": "[OBSERVADO] Nenhum segredo exposto; nenhum envio/disparo acionado."
+    }
+  },
+  "network": {
+    "har_summary_file": "disparador-network-summary.json",
+    "har_masked_file": "disparador-network.json",
+    "relevant_api_calls_observed": [
+      "GET /api/workspace/options/bots -> 200 (data.bots vazio)"
+    ]
+  },
+  "limitations": [
+    "[PARCIAL] DOM/UI detalhado desta passada nao persistido por falha de script + limite de passos do subagente.",
+    "[NAO OBSERVADO] bottom screenshot desta passada com nome 38-disparador-bottom.png.",
+    "[NAO OBSERVADO] chamadas especificas de disparo/campanha (nenhuma acao de envio executada)."
+  ]
+}

@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":"diagnostico_da_conta","result":{"content":[{"type":"text","text":"{\"data\":{\"criticas\":0,\"pendencias\":[],\"resumo\":\"Nenhuma pendência aberta: nada do que a SharkBot confere está quebrado agora.\",\"total\":0,\"verificadoEm\":\"2026-12-16T10:58:33.701015762-03:00\"},\"success\":true}"}]}}

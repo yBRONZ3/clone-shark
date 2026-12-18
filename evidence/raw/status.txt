@@ -1,0 +1,1 @@
+blocked: need to resume browser capture on correct sharkbot dashboard domain; browse connected but previous domain guesses failed (app.sharkbot.com.br/painel.sharkbot.com.br/app.sharkbot.digital). next: try https://sharkbot.com.br/dashboard via browse_navigate.

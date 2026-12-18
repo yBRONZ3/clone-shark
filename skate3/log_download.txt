@@ -1,0 +1,18 @@
+                                                                               [#bb68be 0B/0B CN:1 DL:0B]                                                                               [#bb68be 0B/0B CN:1 DL:0B]                                                                               [#bb68be 0B/0B CN:1 DL:0B]                                                                               [#bb68be 0B/0B CN:1 DL:0B]
+12/18 12:11:36 [[1;31mERROR[0m] CUID#7 - Download aborted. URI=https://archive.org/download/skate-3_202405/Skate%203.iso
+Exception: [AbstractCommand.cc:403] errorCode=18 URI=https://ia800405.us.archive.org/8/items/skate-3_202405/Skate%203.iso
+  -> [RequestGroup.cc:761] errorCode=18 Download aborted.
+  -> [util.cc:1948] errNum=22 errorCode=18 Failed to make the directory C:/Users/User/Downloads/Clone Shark/F:/Emuladores/Xbox360/Skate3, cause: Invalid argument
+
+Download Results:
+gid   |stat|avg speed  |path/URI
+======+====+===========+=======================================================
+bb68be|ERR |       0B/s|C:/Users/User/Downloads/Clone Shark/F:/Emuladores/Xbox360/Skate3/Skate 3 (XBOX360 PAL).iso
+
+Status Legend:
+(ERR):error occurred.
+
+aria2 will resume download if the transfer is restarted.
+If there are any errors, then see the log file. See '-l' option in help/man page for details.
+ARIA EXIT: 18
+EXIT=18 

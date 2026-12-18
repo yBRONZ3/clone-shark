@@ -1,0 +1,254 @@
+{
+  "route": "/integracoes/gateways",
+  "capturedAt": "2026-12-15",
+  "evidence": {
+    "screenshots": ["screenshots/31-gateways-top.png", "screenshots/31-gateways-bottom.png"],
+    "networkDump": "gateways-network-dump.json",
+    "notes": "Captura de rede da página não incluiu chamada a /api/integrations/gateways (não observada no dump). Conteúdo dos cards parece renderizado server-side/client bundle sem fetch XHR visível no período capturado. [NÃO OBSERVADO payload real]"
+  },
+  "ui": {
+    "search": { "present": true, "placeholder": "Buscar gateway", "type": "search", "ariaLabel": "Buscar gateway para adicionar" },
+    "categoryFilter": { "present": true, "optionsObserved": ["Ver todos"], "default": "Ver todos", "notes": "[OBSERVADO] apenas 'Ver todos' visível no grupo de filtro no topo; categorias aparecem como headings de seção na lista." },
+    "fallbackBanner": {
+      "present": true,
+      "title": "Sistema de Fallback Inteligente",
+      "text": "Os gateways serão usados na ordem definida. Se o primeiro falhar, o próximo será tentado automaticamente."
+    },
+    "sections": ["Brasil", "Internacional", "Latam", "Cripto"]
+  },
+  "gateways": [
+    {
+      "name": "Shark Wallet 2.0",
+      "categorySection": "Brasil (destaque topo)",
+      "status": "ativo/disponível (CTA: Ativar agora)",
+      "methods": ["wallet/internal"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "notes": "Card destaque com descrição; CTAs: 'Ativar agora', 'Conhecer a wallet'."
+    },
+    {
+      "name": "Shark Global 2",
+      "categorySection": "Internacional (destaque topo)",
+      "status": "ativo/disponível (CTA: Ativar agora)",
+      "methods": ["card internacional"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "notes": "Card destaque; texto menciona vendas em dólar, saque em reais, saldo 7 dias, cobra por fluxo após aprovação."
+    },
+    {
+      "name": "PushinPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar PushinPay"
+    },
+    {
+      "name": "BSPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar BSPay"
+    },
+    {
+      "name": "DomPag",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar DomPag",
+      "notes": "Card mostra métodos PIX e Cartão."
+    },
+    {
+      "name": "WiinPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Boleto", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar WiinPay"
+    },
+    {
+      "name": "Oasyfy",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar Oasyfy"
+    },
+    {
+      "name": "ByNet",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar ByNet"
+    },
+    {
+      "name": "PandaPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar PandaPay"
+    },
+    {
+      "name": "SigmaPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar SigmaPay"
+    },
+    {
+      "name": "DiMPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Boleto", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar DiMPay"
+    },
+    {
+      "name": "HorizonPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar HorizonPay"
+    },
+    {
+      "name": "StrivPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar StrivPay"
+    },
+    {
+      "name": "BreezyPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Boleto", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar BreezyPay"
+    },
+    {
+      "name": "ClavePay",
+      "categorySection": "Brasil",
+      "status": "em breve (disabled)",
+      "methods": ["PIX"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "notes": "Card com opacidade reduzida e selo 'Em breve'."
+    },
+    {
+      "name": "LovePag",
+      "categorySection": "Brasil",
+      "status": "em breve (disabled)",
+      "methods": ["PIX"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "notes": "Card com opacidade reduzida e selo 'Em breve'."
+    },
+    {
+      "name": "SutraPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar SutraPay"
+    },
+    {
+      "name": "AstraPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar AstraPay"
+    },
+    {
+      "name": "OktaPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar OktaPay"
+    },
+    {
+      "name": "Kivvo",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar Kivvo"
+    },
+    {
+      "name": "BlackPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar BlackPay"
+    },
+    {
+      "name": "NexPay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar NexPay"
+    },
+    {
+      "name": "TrecePay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar TrecePay"
+    },
+    {
+      "name": "Mercado Pago",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar Mercado Pago",
+      "notes": "Observado como 'Mercado Pago PIX' no card (um card, método PIX visível). [INFERIDO] pode suportar outros métodos não visíveis sem abrir config; não verificado."
+    },
+    {
+      "name": "InovePay",
+      "categorySection": "Brasil",
+      "status": "configurável",
+      "methods": ["PIX", "Cartão"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar InovePay"
+    },
+    {
+      "name": "Shark Bot Global",
+      "categorySection": "Internacional",
+      "status": "configurável",
+      "methods": ["internacional (detalhe não expandido)"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar Shark Bot Global"
+    },
+    {
+      "name": "Shark Wallet Latam",
+      "categorySection": "Latam",
+      "status": "ativo/disponível (CTA: Conhecer a carteira)",
+      "methods": ["pagamentos locais LATAM"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "notes": "Moedas exibidas: MXN, COP, CLP. Texto: 'Venda em pesos. Receba em reais.'"
+    },
+    {
+      "name": "SHARK Crypto",
+      "categorySection": "Cripto",
+      "status": "configurável",
+      "methods": ["crypto (depende da conta/moedas aceitas)"],
+      "acessoAntecipado": "[NÃO OBSERVADO]",
+      "action": "Configurar SHARK Crypto",
+      "notes": "Texto: 'As opções de pagamento dependem da conta conectada e das moedas aceitas por cada gateway.'"
+    }
+  ],
+  "block1_answers": {
+    "a_busca_ou_filtro_categoria_topo": "Sim. [OBSERVADO] Existe campo de busca 'Buscar gateway' (type=search) e grupo de filtro com 'Ver todos' (pressed). Categorias também aparecem como headings de seção (Brasil/Internacional/Latam/Cripto).",
+    "b_algum_card_selo_acesso_antecipado": "Não observado. [OBSERVADO] Os únicos selos/textos de status encontrados foram 'Em breve' (ClavePay, LovePag). Nenhum texto 'acesso antecipado' apareceu no DOM capturado.",
+    "c_mercado_pago_pix_cartao_um_card_dois_metodos": "Observado como um card 'Mercado Pago PIX' com método PIX visível. [OBSERVADO] não apareceu cartão no mesmo card no texto capturado; [INFERIDO] pode ser apenas PIX ou cartão pode aparecer no modal de config (não aberto por restrição de não alterar estado/sem necessidade).",
+    "d_payload_gateways_tem_acessoAntecipado": "[NÃO OBSERVADO] A chamada /api/integrations/gateways não apareceu no dump de rede da página (apenas polling conversas/suporte/novidades/awards/pendencias/auth). Portanto não foi possível confirmar campo acessoAntecipado nem relação com selos."
+  }
+}

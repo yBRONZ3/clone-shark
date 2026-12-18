@@ -1,0 +1,40 @@
+﻿{
+  "block": 7,
+  "route": "/integracoes/gateways",
+  "question": "Onde estava o catálogo de gateways? (RSC payload, bundle JS, ou nenhum)",
+  "result": "NAO CONFIRMADO / FONTE NAO LOCALIZADA NOS ARTEFATOS SALVOS",
+  "evidenceChecked": [
+    "gateways-network-dump.json (179104 bytes): objeto {meta,summary,exchanges}; summary só tem polling/nav (/api/conversas/resumo,/api/suporte/novidade,/nossa-comunidade,/novidades,/financeiro,/suporte,/api/awards,/api/pendencias/resumo,/api/auth/me). Nenhuma entrada /api/integrations/gateways. Busca por 'MonkPay', '__next_f', 'integrations/gateways' = 0 matches.",
+    "Nenhum HTML salvo de /integracoes/gateways encontrado em H:\\Temp\\opencode\\clone-shark (somente .json/.md/.py/.js/.txt e screenshots).",
+    "Nenhum chunk/bundle JS salvo encontrado no diretório.",
+    "gateways-inventory.json: inventário derivado do DOM renderizado (28 cards) + screenshots 31-gateways-top/bottom.png."
+  ],
+  "conclusion": "Catálogo não veio de XHR observável no dump; provável renderização server-side/RSC ou bundle client-side, mas SEM ARTEFATO (HTML/bundle) para provar. Fonte exata: [NÃO OBSERVADO]. Não gastar mais blocos.",
+  "catalogShapeFromDom": {
+    "source": "gateways-inventory.json (DOM) + screenshots",
+    "confidence": "observado-UI (não payload de API)",
+    "topLevel": {
+      "route": "string",
+      "search": { "present": "boolean", "placeholder": "string", "type": "string", "ariaLabel": "string" },
+      "categoryFilter": { "present": "boolean", "optionsObserved": "string[]", "default": "string" },
+      "fallbackBanner": { "present": "boolean", "title": "string", "text": "string" },
+      "sections": "string[] (Brasil|Internacional|Latam|Cripto)"
+    },
+    "gatewayCardFields": {
+      "name": "string",
+      "categorySection": "string (heading de seção / destaque)",
+      "status": "string (texto/estado CTA observado: 'Ativar agora' | 'configurável' | 'disponível' | 'Em breve')",
+      "methods": "string[] (ex: PIX, credit_card, boleto, wallet/internal, cripto, internacional; normalização inferida do texto UI)",
+      "acessoAntecipado": "string marcador [NÃO OBSERVADO] (nenhum selo no DOM)",
+      "notes": "string (observação livre)"
+    },
+    "observedCount": 28,
+    "observedNames": [
+      "Shark Wallet 2.0","Shark Global 2","PushinPay","SharkPix","ViperPay","SlickPay",
+      "DomPagamentos","VenusPay","Oasy.fy","BlackCat Pagamentos","Atlas Pay","Dubaipay",
+      "Codiguz Pay","Diasmarketplace","WiinPay","StrivPay","Carthero","HuraPay","AllPay",
+      "OctusPay","BullsPay","AstronMembers","InovaPay","Mercado Pago PIX","LunaPay",
+      "SigmaPay","ClavePay","LovePag"
+    ]
+  }
+}

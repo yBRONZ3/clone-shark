@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":"listar_bots","result":{"content":[{"type":"text","text":"{\"data\":{\"botsLivres\":0,\"maxBots\":50,\"totalDeBots\":0},\"success\":true}"}]}}

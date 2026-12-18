@@ -1,0 +1,26 @@
+{
+  "capturedAt": "2026-12-16T13:26:38.820Z",
+  "routeTour": "/bots/novo",
+  "action": "typed fake token into token field",
+  "observed": [
+    {
+      "id": "request-35",
+      "method": "POST",
+      "url": "https://sharkbot.com.br/api/bots/validate-token",
+      "requestContentType": "application/json",
+      "requestBodyShape": {
+        "token": "<string>"
+      },
+      "responseStatus": 400,
+      "responseBody": {
+        "success": "[redacted-in-capture]",
+        "error": "Token invalido"
+      }
+    }
+  ],
+  "notes": [
+    "Validation call fires on token input (client-side trigger).",
+    "No bot was created (button remained disabled; no create mutation observed).",
+    "Confirms REST-style JSON mutation endpoint under /api/bots/* (not only MCP)."
+  ]
+}

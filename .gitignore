@@ -1,0 +1,14 @@
+# segredo vivo
+key.local.json
+*.local.json
+
+# arquivo grande e fora do escopo do alvo
+skate3/default.xex
+
+# hash de trabalho da consolidação
+_premove-hash.json
+_postmove-hash.json
+
+# sistema
+Thumbs.db
+.DS_Store

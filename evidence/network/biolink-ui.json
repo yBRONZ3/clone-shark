@@ -1,0 +1,46 @@
+{
+  "route": "/integracoes/biolink",
+  "capturedAt": "2026-12-15",
+  "method": "browse_navigate+network+snapshot+eval+screenshot (read-only)",
+  "url": "https://sharkbot.com.br/integracoes/biolink",
+  "title": "Shark Bot - Bot de Vendas no Telegram com PIX Automático",
+  "ui": {
+    "sidebar": "[OBSERVADO] sidebar global do app (nao reinspecionada).",
+    "h1": "Bio Link",
+    "subtitle": "Crie paginas de bio personalizaveis com seus links",
+    "headerActions": [
+      {"label": "Criar Bio Link", "type": "button", "disabled": false, "observed": true}
+    ],
+    "emptyState": {
+      "title": "Nenhum Bio Link criado",
+      "description": "Crie seu primeiro bio link para compartilhar seus links em um so lugar",
+      "cta": "Criar Bio Link"
+    },
+    "tables": [],
+    "inputs": [],
+    "dialogs": [],
+    "badges": []
+  },
+  "network": {
+    "source": "biolink-network.json/summary.json",
+    "relevantApi": [
+      {"method":"GET","path":"/api/biolinks","status":200,"responseShape":{"data":{"type":"array","items":"empty"},"success":"string(len=10)"},"notes":"lista de biolinks (vazia na conta)"},
+      {"method":"GET","path":"/api/custom-domains","status":200,"responseShape":{"domains":{"type":"array","len":4,"items_keys":["_id","ownerId","domain","cloudflareHostnameId","status","sslStatus","validationMethod","validationTarget","validationErrors","isGlobal","createdAt","updatedAt","verifiedAt"]},"fallbackOrigin":"string(len=21)","isConfigured":"string(len=10)","success":"string(len=10)"},"notes":"dominios customizados retornados; valores de dominio mascarados nos artefatos por higiene (identificadores de conta/infra)."},
+      {"method":"GET","path":"/api/conversas/resumo","status":200,"notes":"polling global"},
+      {"method":"GET","path":"/api/suporte/novidade","status":200,"notes":"polling global"},
+      {"method":"GET","path":"/api/notifications?limit=50","status":200,"notes":"global"},
+      {"method":"GET","path":"/api/auth/me?_v=4","status":200,"notes":"auth"},
+      {"method":"GET","path":"/api/team/workspaces","status":200,"notes":"global"},
+      {"method":"GET","path":"/api/awards","status":200,"notes":"global"},
+      {"method":"GET","path":"/api/pendencias/resumo","status":200,"notes":"global"}
+    ]
+  },
+  "redactions": [
+    "Nenhum segredo exposto. Dominios customizados e IDs de infra mascarados nos dumps por higiene (dados de conta)."
+  ],
+  "limitations": [
+    "[NAO OBSERVADO] Fluxo de criacao/edicao de bio link (nao clicado; exigiria abrir form e potencialmente salvar).",
+    "[NAO OBSERVADO] Estrutura de item de biolink (lista vazia).",
+    "[NAO OBSERVADO] Preview publico do bio link."
+  ]
+}

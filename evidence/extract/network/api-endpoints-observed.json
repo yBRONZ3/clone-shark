@@ -1,0 +1,187 @@
+{
+  "capturedAt": "2026-12-16T13:26:04.556Z",
+  "count": 30,
+  "endpoints": [
+    {
+      "path": "/api/app/payments",
+      "examples": [
+        "https://sharkbot.com.br/api/app/payments?limit=5"
+      ]
+    },
+    {
+      "path": "/api/auth/accounts",
+      "examples": [
+        "https://sharkbot.com.br/api/auth/accounts"
+      ]
+    },
+    {
+      "path": "/api/auth/me",
+      "examples": [
+        "https://sharkbot.com.br/api/auth/me?_v=2",
+        "https://sharkbot.com.br/api/auth/me?_v=4"
+      ]
+    },
+    {
+      "path": "/api/avisos/pendentes",
+      "examples": [
+        "https://sharkbot.com.br/api/avisos/pendentes"
+      ]
+    },
+    {
+      "path": "/api/awards",
+      "examples": [
+        "https://sharkbot.com.br/api/awards"
+      ]
+    },
+    {
+      "path": "/api/bots",
+      "examples": [
+        "https://sharkbot.com.br/api/bots?limit=200"
+      ]
+    },
+    {
+      "path": "/api/bots/grupos-resumo",
+      "examples": [
+        "https://sharkbot.com.br/api/bots/grupos-resumo"
+      ]
+    },
+    {
+      "path": "/api/bots/validate-token",
+      "examples": [
+        "https://sharkbot.com.br/api/bots/validate-token"
+      ]
+    },
+    {
+      "path": "/api/chaves-de-api",
+      "examples": [
+        "https://sharkbot.com.br/api/chaves-de-api"
+      ]
+    },
+    {
+      "path": "/api/conversas/resumo",
+      "examples": [
+        "https://sharkbot.com.br/api/conversas/resumo"
+      ]
+    },
+    {
+      "path": "/api/corrida",
+      "examples": [
+        "https://sharkbot.com.br/api/corrida"
+      ]
+    },
+    {
+      "path": "/api/dashboard",
+      "examples": [
+        "https://sharkbot.com.br/api/dashboard"
+      ]
+    },
+    {
+      "path": "/api/leads",
+      "examples": [
+        "https://sharkbot.com.br/api/leads?limit=5"
+      ]
+    },
+    {
+      "path": "/api/media/uploads/0390cada-2fec-43d8-9d86-e79eaf20beb4.webp",
+      "examples": [
+        "https://sharkbot.com.br/api/media/uploads/0390cada-2fec-43d8-9d86-e79eaf20beb4.webp"
+      ]
+    },
+    {
+      "path": "/api/media/uploads/92ee5ca5-d052-46b5-9314-2465edeff08f.gif",
+      "examples": [
+        "https://sharkbot.com.br/api/media/uploads/92ee5ca5-d052-46b5-9314-2465edeff08f.gif"
+      ]
+    },
+    {
+      "path": "/api/media/uploads/b58b7704-48b2-4067-ba8e-57e493589f74.webp",
+      "examples": [
+        "https://sharkbot.com.br/api/media/uploads/b58b7704-48b2-4067-ba8e-57e493589f74.webp"
+      ]
+    },
+    {
+      "path": "/api/media/uploads/be4a2420-2a8b-43b5-8b2e-9220d14ce7d6.webp",
+      "examples": [
+        "https://sharkbot.com.br/api/media/uploads/be4a2420-2a8b-43b5-8b2e-9220d14ce7d6.webp"
+      ]
+    },
+    {
+      "path": "/api/media/uploads/d152b3a0-f7cb-42c4-b4f1-b026458fb140.webp",
+      "examples": [
+        "https://sharkbot.com.br/api/media/uploads/d152b3a0-f7cb-42c4-b4f1-b026458fb140.webp"
+      ]
+    },
+    {
+      "path": "/api/media/uploads/ef781640-ff06-441d-8346-79a2d79a13d0.webp",
+      "examples": [
+        "https://sharkbot.com.br/api/media/uploads/ef781640-ff06-441d-8346-79a2d79a13d0.webp"
+      ]
+    },
+    {
+      "path": "/api/media/uploads/f906bfce-0e9f-4883-84c0-93c56a2a6926.webp",
+      "examples": [
+        "https://sharkbot.com.br/api/media/uploads/f906bfce-0e9f-4883-84c0-93c56a2a6926.webp"
+      ]
+    },
+    {
+      "path": "/api/notifications",
+      "examples": [
+        "https://sharkbot.com.br/api/notifications?limit=50"
+      ]
+    },
+    {
+      "path": "/api/pendencias/resumo",
+      "examples": [
+        "https://sharkbot.com.br/api/pendencias/resumo"
+      ]
+    },
+    {
+      "path": "/api/ranking/contest-info",
+      "examples": [
+        "https://sharkbot.com.br/api/ranking/contest-info"
+      ]
+    },
+    {
+      "path": "/api/retrospectiva/disponivel",
+      "examples": [
+        "https://sharkbot.com.br/api/retrospectiva/disponivel"
+      ]
+    },
+    {
+      "path": "/api/suporte/novidade",
+      "examples": [
+        "https://sharkbot.com.br/api/suporte/novidade"
+      ]
+    },
+    {
+      "path": "/api/team/workspaces",
+      "examples": [
+        "https://sharkbot.com.br/api/team/workspaces"
+      ]
+    },
+    {
+      "path": "/api/users/personalization",
+      "examples": [
+        "https://sharkbot.com.br/api/users/personalization"
+      ]
+    },
+    {
+      "path": "/api/users/pwa-manifest.webmanifest",
+      "examples": [
+        "https://sharkbot.com.br/api/users/pwa-manifest.webmanifest?theme=classic&v=2"
+      ]
+    },
+    {
+      "path": "/api/v1/mcp",
+      "examples": [
+        "https://sharkbot.com.br/api/v1/mcp"
+      ]
+    },
+    {
+      "path": "/api/vitals",
+      "examples": [
+        "https://sharkbot.com.br/api/vitals"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1587 @@
+{
+  "route": "/integracoes/webhooks",
+  "source": "tool_27b1f9d87001BghnU1ERx9f8uF",
+  "totalExchanges": 67,
+  "relevant": [
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/integracoes/webhooks",
+      "query": "",
+      "status": 200,
+      "resourceType": "Document",
+      "requestHeaders": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/manifest.webmanifest",
+      "query": "",
+      "status": 200,
+      "resourceType": "Manifest",
+      "requestHeaders": {
+        "accept": "*/*"
+      },
+      "responseHeaders": {
+        "content-type": "application/manifest+json",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "id": "string(len=13)",
+        "name": "string(len=46)",
+        "short_name": "string(len=9)",
+        "description": "string(len=65)",
+        "start_url": "string(len=10)",
+        "scope": "string(len=1)",
+        "display": "string(len=10)",
+        "background_color": "string(len=7)",
+        "theme_color": "string(len=7)",
+        "prefer_related_applications": "string(len=10)",
+        "icons": {
+          "type": "array",
+          "items": {
+            "src": "string(len=17)",
+            "sizes": "string(len=7)",
+            "type": "string(len=9)",
+            "purpose": "string(len=3)"
+          },
+          "len": 4
+        },
+        "categories": {
+          "type": "array",
+          "items": "string(len=8)",
+          "len": 2
+        },
+        "lang": "string(len=5)",
+        "dir": "string(len=3)"
+      },
+      "responseBodyMasked": {
+        "id": "shark-bot-pwa",
+        "name": "Shark Bot - Automatize suas vendas no Telegram",
+        "short_name": "Shark Bot",
+        "description": "Acompanhe vendas, bots e sua operação da Shark Bot em tempo real.",
+        "start_url": "/dashboard",
+        "scope": "/",
+        "display": "standalone",
+        "background_color": "#050505",
+        "theme_color": "#050505",
+        "prefer_related_applications": "[redacted]",
+        "icons": [
+          {
+            "src": "/pwa/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          "...(+3 items)"
+        ],
+        "categories": [
+          "business",
+          "...(+1 items)"
+        ],
+        "lang": "pt-BR",
+        "dir": "ltr"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/team/workspaces",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "workspaces": {
+            "type": "array",
+            "items": {
+              "permissions": {
+                "type": "array",
+                "items": "string(len=11)",
+                "len": 1
+              },
+              "scopes": {},
+              "email": "[REDACTED:email]",
+              "active": "string(len=10)",
+              "isOwner": "string(len=10)",
+              "ownerId": "string(len=24)",
+              "name": "string(len=9)",
+              "avatar": null,
+              "role": "string(len=5)"
+            },
+            "len": 1
+          },
+          "activeOwnerId": "string(len=24)"
+        },
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "data": {
+          "workspaces": [
+            {
+              "permissions": [
+                "team.manage"
+              ],
+              "scopes": {},
+              "email": "[REDACTED:email]",
+              "active": "[redacted]",
+              "isOwner": "[redacted]",
+              "ownerId": "6b215e00e06f93f728b17353",
+              "name": "Isa Paiva",
+              "avatar": null,
+              "role": "owner"
+            }
+          ],
+          "activeOwnerId": "6b215e00e06f93f728b17353"
+        },
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/awards",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "milestones": {
+            "type": "array",
+            "items": {
+              "id": "string(len=3)",
+              "value": "number(int)",
+              "eligible": "string(len=10)",
+              "hasLink": "string(len=10)"
+            },
+            "len": 4
+          },
+          "revenue": "string(len=10)",
+          "hasPending": "string(len=10)",
+          "isExcluded": "string(len=10)"
+        },
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "data": {
+          "milestones": [
+            {
+              "id": "10k",
+              "value": 10000,
+              "eligible": "[redacted]",
+              "hasLink": "[redacted]"
+            },
+            "...(+3 items)"
+          ],
+          "revenue": "[redacted]",
+          "hasPending": "[redacted]",
+          "isExcluded": "[redacted]"
+        },
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/notifications",
+      "query": "limit=50",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "notifications": {
+            "type": "array",
+            "items": {
+              "_id": "string(len=24)",
+              "userId": "string(len=3)",
+              "title": "string(len=24)",
+              "message": "string(len=84)",
+              "type": "string(len=12)",
+              "isRead": "string(len=10)",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "string(len=24)",
+              "metadata": null,
+              "createdAt": "string(len=24)",
+              "updatedAt": "string(len=24)"
+            },
+            "len": 8
+          },
+          "unreadCount": "number(int)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "notifications": [
+            {
+              "_id": "6ada8b6f7c604603ef9227bc",
+              "userId": "all",
+              "title": "10 ingresos shark summit",
+              "message": "Chama o Rurik no whatsapp com a palavra SHARKNOTOPO. E ganhe 1 ingresso shark summit",
+              "type": "announcement",
+              "isRead": "[redacted]",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "6950ae08f0d911d6cc0d4c8f",
+              "metadata": null,
+              "createdAt": "2026-10-22T22:17:19.072Z",
+              "updatedAt": "2026-10-22T22:17:19.072Z"
+            },
+            "...(+7 items)"
+          ],
+          "unreadCount": 8
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/auth/me",
+      "query": "_v=4",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "user": {
+            "name": "string(len=9)",
+            "isFrozen": "string(len=10)",
+            "isAffiliate": "string(len=10)",
+            "trafficStarsEnabled": "string(len=10)",
+            "email": "[REDACTED:email]",
+            "nickname": "string(len=6)",
+            "avatar": null,
+            "avatarIsGif": "string(len=10)",
+            "isActive": "string(len=10)",
+            "frozenReason": "string(len=0)",
+            "createdAt": "string(len=24)",
+            "gatewayPremiumFee": "number(float)",
+            "role": "string(len=4)",
+            "canManagedBots": "string(len=10)",
+            "stripeWalletEnabled": "[REDACTED:stripeWalletEnabled]",
+            "sharkGlobalBloqueio": null,
+            "id": "string(len=24)",
+            "transactionFee": "number(float)",
+            "usaWalletEnabled": "[REDACTED:usaWalletEnabled]",
+            "stats": {
+              "totalRevenue": "string(len=10)",
+              "totalBots": "string(len=10)",
+              "totalLeads": "string(len=10)",
+              "totalPayments": "string(len=10)"
+            }
+          },
+          "actor": {
+            "id": "string(len=24)",
+            "email": "[REDACTED:email]",
+            "name": "string(len=9)",
+            "nickname": "string(len=6)",
+            "apiLiberada": "string(len=10)",
+            "hasWithdrawPin": "string(len=10)",
+            "suporteLiberado": "string(len=10)",
+            "role": "string(len=4)",
+            "is2FAEnabled": "string(len=10)",
+            "createdAt": "string(len=24)",
+            "conversasLiberado": "string(len=10)",
+            "aoVivoLiberado": "string(len=10)",
+            "avatar": null,
+            "retrospectivaLiberada": "string(len=10)",
+            "conexoesLiberado": "string(len=10)",
+            "perguntarComoConheceu": "string(len=10)"
+          },
+          "workspace": {
+            "permissions": {
+              "type": "array",
+              "items": "string(len=11)",
+              "len": 1
+            },
+            "scopes": {},
+            "permissionVersion": "string(len=10)",
+            "ownerId": "string(len=24)",
+            "name": "string(len=9)",
+            "email": "[REDACTED:email]",
+            "isOwner": "string(len=10)",
+            "role": "string(len=5)"
+          },
+          "billing": {
+            "nextLevel": "string(len=13)",
+            "target": "number(int)",
+            "progress": "string(len=10)",
+            "isAuthorizedForTools": "string(len=10)",
+            "canView": "string(len=10)",
+            "totalRevenue": "string(len=10)",
+            "level": "string(len=9)"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "user": {
+            "name": "Isa Paiva",
+            "isFrozen": "[redacted]",
+            "isAffiliate": "[redacted]",
+            "trafficStarsEnabled": "[redacted]",
+            "email": "[REDACTED:email]",
+            "nickname": "apollo",
+            "avatar": null,
+            "avatarIsGif": "[redacted]",
+            "isActive": "[redacted]",
+            "frozenReason": "",
+            "createdAt": "2026-12-15T15:34:24.364Z",
+            "gatewayPremiumFee": 0.5,
+            "role": "user",
+            "canManagedBots": "[redacted]",
+            "stripeWalletEnabled": "[REDACTED:stripeWalletEnabled]",
+            "sharkGlobalBloqueio": null,
+            "id": "6b215e00e06f93f728b17353",
+            "transactionFee": 0.5,
+            "usaWalletEnabled": "[REDACTED:usaWalletEnabled]",
+            "stats": {
+              "totalRevenue": "[redacted]",
+              "totalBots": "[redacted]",
+              "totalLeads": "[redacted]",
+              "totalPayments": "[redacted]"
+            }
+          },
+          "actor": {
+            "id": "6b215e00e06f93f728b17353",
+            "email": "[REDACTED:email]",
+            "name": "Isa Paiva",
+            "nickname": "apollo",
+            "apiLiberada": "[redacted]",
+            "hasWithdrawPin": "[redacted]",
+            "suporteLiberado": "[redacted]",
+            "role": "user",
+            "is2FAEnabled": "[redacted]",
+            "createdAt": "2026-12-15T15:34:24.364Z",
+            "conversasLiberado": "[redacted]",
+            "aoVivoLiberado": "[redacted]",
+            "avatar": null,
+            "retrospectivaLiberada": "[redacted]",
+            "conexoesLiberado": "[redacted]",
+            "perguntarComoConheceu": "[redacted]"
+          },
+          "workspace": {
+            "permissions": [
+              "team.manage"
+            ],
+            "scopes": {},
+            "permissionVersion": "[redacted]",
+            "ownerId": "6b215e00e06f93f728b17353",
+            "name": "Isa Paiva",
+            "email": "[REDACTED:email]",
+            "isOwner": "[redacted]",
+            "role": "owner"
+          },
+          "billing": {
+            "nextLevel": "Intermediário",
+            "target": 10000,
+            "progress": "[redacted]",
+            "isAuthorizedForTools": "[redacted]",
+            "canView": "[redacted]",
+            "totalRevenue": "[redacted]",
+            "level": "Iniciante"
+          }
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/auth/accounts",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "activeAccountIndex": "string(len=10)",
+          "currentUser": {
+            "userId": "string(len=24)",
+            "email": "[REDACTED:email]",
+            "role": "string(len=4)"
+          },
+          "accounts": {
+            "type": "array",
+            "items": {
+              "avatar": "string(len=0)",
+              "isActive": "string(len=10)",
+              "isValid": "string(len=10)",
+              "index": "string(len=10)",
+              "userId": "string(len=24)",
+              "name": "string(len=9)",
+              "email": "[REDACTED:email]"
+            },
+            "len": 1
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "activeAccountIndex": "[redacted]",
+          "currentUser": {
+            "userId": "6b215e00e06f93f728b17353",
+            "email": "[REDACTED:email]",
+            "role": "user"
+          },
+          "accounts": [
+            {
+              "avatar": "",
+              "isActive": "[redacted]",
+              "isValid": "[redacted]",
+              "index": "[redacted]",
+              "userId": "6b215e00e06f93f728b17353",
+              "name": "Isa Paiva",
+              "email": "[REDACTED:email]"
+            }
+          ]
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/pendencias/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "total": "string(len=10)",
+          "criticas": "string(len=10)"
+        },
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "data": {
+          "total": "[redacted]",
+          "criticas": "[redacted]"
+        },
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/avisos/pendentes",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "type": "array",
+          "items": "empty"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": []
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/webhooks",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "webhooks": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "webhooks": []
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/webhooks/events",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "samples": {
+            "user_joined": {
+              "data": {
+                "customer": {
+                  "id": "string(len=11)",
+                  "telegram_id": "string(len=9)",
+                  "first_name": "string(len=4)",
+                  "last_name": "string(len=5)",
+                  "username": "string(len=9)",
+                  "is_vip": "string(len=10)"
+                },
+                "bot": {
+                  "id": "string(len=10)",
+                  "name": "string(len=7)",
+                  "username": "string(len=6)"
+                },
+                "flow": {
+                  "id": "string(len=11)",
+                  "name": "string(len=15)"
+                },
+                "tracking": {
+                  "utm_source": "string(len=9)",
+                  "utm_campaign": "string(len=12)",
+                  "ip": "string(len=9)"
+                },
+                "joined_at": "string(len=20)"
+              },
+              "event": "string(len=11)",
+              "timestamp": "number(int)",
+              "webhook_id": "string(len=6)"
+            },
+            "payment_created": {
+              "event": "string(len=15)",
+              "timestamp": "number(int)",
+              "webhook_id": "string(len=6)",
+              "data": {
+                "customer": {
+                  "id": "string(len=11)",
+                  "telegram_id": "string(len=9)",
+                  "first_name": "string(len=4)",
+                  "last_name": "string(len=5)",
+                  "username": "string(len=9)",
+                  "is_vip": "string(len=10)"
+                },
+                "bot": {
+                  "id": "string(len=10)",
+                  "name": "string(len=7)",
+                  "username": "string(len=6)"
+                },
+                "flow": {
+                  "id": "string(len=11)",
+                  "name": "string(len=15)"
+                },
+                "transaction": {
+                  "id": "string(len=14)",
+                  "external_id": "string(len=7)",
+                  "status": "string(len=7)",
+                  "amount": "number(int)",
+                  "currency": "string(len=3)",
+                  "gateway": "string(len=9)",
+                  "plan_name": "string(len=13)",
+                  "type": "string(len=6)",
+                  "payment_method": "string(len=3)",
+                  "pix_code": "[REDACTED:pix_code]",
+                  "sales_code": "string(len=10)",
+                  "created_at": "string(len=20)"
+                },
+                "tracking": {
+                  "utm_source": "string(len=9)",
+                  "utm_campaign": "string(len=12)"
+                }
+              }
+            },
+            "message_received": {
+              "timestamp": "number(int)",
+              "webhook_id": "string(len=6)",
+              "data": {
+                "customer": {
+                  "id": "string(len=11)",
+                  "telegram_id": "string(len=9)",
+                  "first_name": "string(len=4)",
+                  "last_name": "string(len=5)",
+                  "username": "string(len=9)",
+                  "is_vip": "string(len=10)"
+                },
+                "bot": {
+                  "id": "string(len=10)",
+                  "name": "string(len=7)",
+                  "username": "string(len=6)"
+                },
+                "flow": {
+                  "id": "string(len=11)",
+                  "name": "string(len=0)"
+                },
+                "message": {
+                  "type": "string(len=4)",
+                  "text": "string(len=32)",
+                  "received_at": "string(len=20)",
+                  "handled_by_funnel": "string(len=10)",
+                  "reply_path": "string(len=36)"
+                }
+              },
+              "event": "string(len=16)"
+            },
+            "payment_approved": {
+              "event": "string(len=16)",
+              "timestamp": "number(int)",
+              "webhook_id": "string(len=6)",
+              "data": {
+                "customer": {
+                  "id": "string(len=11)",
+                  "telegram_id": "string(len=9)",
+                  "first_name": "string(len=4)",
+                  "last_name": "string(len=5)",
+                  "username": "string(len=9)",
+                  "phone": "[REDACTED:phone]",
+                  "email": "[REDACTED:email]",
+                  "is_vip": "string(len=10)"
+                },
+                "bot": {
+                  "id": "string(len=10)",
+                  "name": "string(len=7)",
+                  "username": "string(len=6)"
+                },
+                "flow": {
+                  "id": "string(len=11)",
+                  "name": "string(len=15)"
+                },
+                "transaction": {
+                  "id": "string(len=14)",
+                  "external_id": "string(len=7)",
+                  "status": "string(len=4)",
+                  "amount": "number(int)",
+                  "currency": "string(len=3)",
+                  "gateway": "string(len=9)",
+                  "plan_name": "string(len=13)",
+                  "type": "string(len=6)",
+                  "payment_method": "string(len=3)",
+                  "sales_code": "string(len=10)",
+                  "created_at": "string(len=20)",
+                  "paid_at": "string(len=20)"
+                },
+                "tracking": {
+                  "utm_source": "string(len=4)",
+                  "utm_medium": "string(len=9)",
+                  "utm_campaign": "string(len=9)",
+                  "utm_content": "string(len=39)",
+                  "kwclid": "string(len=11)",
+                  "kwai_unit_id": "string(len=9)",
+                  "kwai_pixel_id": "[REDACTED:kwai_pixel_id]"
+                },
+                "contact_capture_status": "string(len=9)"
+              }
+            }
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "samples": {
+            "user_joined": {
+              "data": {
+                "customer": {
+                  "id": "lead_id_123",
+                  "telegram_id": "[REDACTED:telegram_id]",
+                  "first_name": "[REDACTED:first_name]",
+                  "last_name": "[REDACTED:last_name]",
+                  "username": "[REDACTED:username]",
+                  "is_vip": "[REDACTED:is_vip]"
+                },
+                "bot": {
+                  "id": "bot_id_123",
+                  "name": "Meu Bot",
+                  "username": "[REDACTED:username]"
+                },
+                "flow": {
+                  "id": "flow_id_123",
+                  "name": "Fluxo Principal"
+                },
+                "tracking": {
+                  "utm_source": "instagram",
+                  "utm_campaign": "black_friday",
+                  "ip": "[REDACTED:ip]"
+                },
+                "joined_at": "2026-12-15T19:13:13Z"
+              },
+              "event": "user_joined",
+              "timestamp": "[REDACTED:number]",
+              "webhook_id": "abc123"
+            },
+            "payment_created": {
+              "event": "payment_created",
+              "timestamp": "[REDACTED:number]",
+              "webhook_id": "abc123",
+              "data": {
+                "customer": {
+                  "id": "lead_id_123",
+                  "telegram_id": "[REDACTED:telegram_id]",
+                  "first_name": "[REDACTED:first_name]",
+                  "last_name": "[REDACTED:last_name]",
+                  "username": "[REDACTED:username]",
+                  "is_vip": "[REDACTED:is_vip]"
+                },
+                "bot": {
+                  "id": "bot_id_123",
+                  "name": "Meu Bot",
+                  "username": "[REDACTED:username]"
+                },
+                "flow": {
+                  "id": "flow_id_123",
+                  "name": "Fluxo Principal"
+                },
+                "transaction": {
+                  "id": "payment_id_123",
+                  "external_id": "ext_123",
+                  "status": "pending",
+                  "amount": 97,
+                  "currency": "BRL",
+                  "gateway": "pushinpay",
+                  "plan_name": "Plano Premium",
+                  "type": "normal",
+                  "payment_method": "pix",
+                  "pix_code": "[REDACTED:pix_code]",
+                  "sales_code": "[REDACTED:sales_code]",
+                  "created_at": "2026-12-15T19:13:13Z"
+                },
+                "tracking": {
+                  "utm_source": "instagram",
+                  "utm_campaign": "black_friday"
+                }
+              }
+            },
+            "message_received": {
+              "timestamp": "[REDACTED:number]",
+              "webhook_id": "abc123",
+              "data": {
+                "customer": {
+                  "id": "lead_id_123",
+                  "telegram_id": "[REDACTED:telegram_id]",
+                  "first_name": "[REDACTED:first_name]",
+                  "last_name": "[REDACTED:last_name]",
+                  "username": "[REDACTED:username]",
+                  "is_vip": "[REDACTED:is_vip]"
+                },
+                "bot": {
+                  "id": "bot_id_123",
+                  "name": "Meu Bot",
+                  "username": "[REDACTED:username]"
+                },
+                "flow": {
+                  "id": "flow_id_123",
+                  "name": ""
+                },
+                "message": {
+                  "type": "text",
+                  "text": "Oi, quanto custa o plano mensal?",
+                  "received_at": "2026-12-15T19:13:13Z",
+                  "handled_by_funnel": "[redacted]",
+                  "reply_path": "/api/v1/conversas/lead_id_123/enviar"
+                }
+              },
+              "event": "message_received"
+            },
+            "payment_approved": {
+              "event": "payment_approved",
+              "timestamp": "[REDACTED:number]",
+              "webhook_id": "abc123",
+              "data": {
+                "customer": {
+                  "id": "lead_id_123",
+                  "telegram_id": "[REDACTED:telegram_id]",
+                  "first_name": "[REDACTED:first_name]",
+                  "last_name": "[REDACTED:last_name]",
+                  "username": "[REDACTED:username]",
+                  "phone": "[REDACTED:phone]",
+                  "email": "[REDACTED:email]",
+                  "is_vip": "[REDACTED:is_vip]"
+                },
+                "bot": {
+                  "id": "bot_id_123",
+                  "name": "Meu Bot",
+                  "username": "[REDACTED:username]"
+                },
+                "flow": {
+                  "id": "flow_id_123",
+                  "name": "Fluxo Principal"
+                },
+                "transaction": {
+                  "id": "payment_id_123",
+                  "external_id": "ext_123",
+                  "status": "paid",
+                  "amount": 97,
+                  "currency": "BRL",
+                  "gateway": "pushinpay",
+                  "plan_name": "Plano Premium",
+                  "type": "normal",
+                  "payment_method": "pix",
+                  "sales_code": "[REDACTED:sales_code]",
+                  "created_at": "2026-12-15T19:13:13Z",
+                  "paid_at": "2026-12-15T19:13:13Z"
+                },
+                "tracking": {
+                  "utm_source": "kwai",
+                  "utm_medium": "712843014",
+                  "utm_campaign": "710896985",
+                  "utm_content": "[REDACTED:utm_content]",
+                  "kwclid": "[REDACTED:kwclid]",
+                  "kwai_unit_id": "712847086",
+                  "kwai_pixel_id": "[REDACTED:kwai_pixel_id]"
+                },
+                "contact_capture_status": "completed"
+              }
+            }
+          }
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "POST",
+      "urlPath": "/cdn-cgi/rum",
+      "query": "",
+      "status": 204,
+      "resourceType": "XHR",
+      "requestHeaders": {
+        "accept": "*/*",
+        "content-type": "application/json",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/plain",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": {
+        "startTime": "number(int)",
+        "pageloadId": "string(len=36)",
+        "eventType": "number(int)",
+        "nt": "string(len=8)",
+        "location": "string(len=44)",
+        "versions": {
+          "fl": "string(len=9)",
+          "js": "string(len=9)",
+          "timings": "number(int)"
+        },
+        "bi": {
+          "be": "string(len=5)",
+          "bev": "string(len=3)",
+          "bv": "string(len=3)",
+          "ov": "string(len=2)"
+        },
+        "memory": {
+          "totalJSHeapSize": "number(int)",
+          "usedJSHeapSize": "number(int)",
+          "jsHeapSizeLimit": "number(int)"
+        },
+        "firstPaint": "number(int)",
+        "firstContentfulPaint": "number(int)",
+        "timingsV2": {
+          "nextHopProtocol": "string(len=2)",
+          "domainLookupStart": "number(int)",
+          "domainLookupEnd": "number(int)",
+          "connectStart": "number(int)",
+          "connectEnd": "number(int)",
+          "secureConnectionStart": "number(int)",
+          "requestStart": "number(int)",
+          "responseStart": "number(int)",
+          "responseEnd": "number(int)",
+          "domInteractive": "number(int)",
+          "domComplete": "number(int)",
+          "loadEventStart": "number(int)",
+          "loadEventEnd": "number(int)",
+          "finalResponseHeadersStart": "number(int)",
+          "firstInterimResponseStart": "string(len=10)",
+          "transferSize": "number(int)",
+          "decodedBodySize": "number(int)"
+        },
+        "siteToken": "[REDACTED:siteToken]",
+        "st": "number(int)"
+      },
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": "",
+      "requestBodyMasked": {
+        "startTime": "[REDACTED:number]",
+        "pageloadId": "31c0445e-5214-4ba9-9bab-ebaeaf5b9655",
+        "eventType": 1,
+        "nt": "navigate",
+        "location": "https://sharkbot.com.br/integracoes/webhooks",
+        "versions": {
+          "fl": "2024.11.0",
+          "js": "2026.10.1",
+          "timings": 2
+        },
+        "bi": {
+          "be": "Blink",
+          "bev": "159",
+          "bv": "159",
+          "ov": "11"
+        },
+        "memory": {
+          "totalJSHeapSize": "[REDACTED:number]",
+          "usedJSHeapSize": "[REDACTED:number]",
+          "jsHeapSizeLimit": "[REDACTED:number]"
+        },
+        "firstPaint": 484,
+        "firstContentfulPaint": 484,
+        "timingsV2": {
+          "nextHopProtocol": "h3",
+          "domainLookupStart": 2,
+          "domainLookupEnd": 2,
+          "connectStart": 2,
+          "connectEnd": 2,
+          "secureConnectionStart": 2,
+          "requestStart": 6,
+          "responseStart": 376,
+          "responseEnd": 419,
+          "domInteractive": 467,
+          "domComplete": 535,
+          "loadEventStart": 535,
+          "loadEventEnd": 535,
+          "finalResponseHeadersStart": 376,
+          "firstInterimResponseStart": "[redacted]",
+          "transferSize": 12693,
+          "decodedBodySize": 71938
+        },
+        "siteToken": "[REDACTED:siteToken]",
+        "st": 2
+      }
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/pwa/icon-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/users/personalization",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "avatarIsGif": "string(len=10)",
+          "uploadedAvatar": "string(len=0)",
+          "notificationIcons": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=8)",
+              "description": "string(len=23)",
+              "asset": "string(len=39)",
+              "asset512": "string(len=39)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 7
+          },
+          "totalRevenue": "string(len=10)",
+          "profileAvatarPreset": "string(len=0)",
+          "effectiveAvatar": "string(len=0)",
+          "uploadedAvatarIsGif": "string(len=10)",
+          "notificationIcon": "string(len=7)",
+          "profileAvatars": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=14)",
+              "description": "string(len=31)",
+              "asset": "string(len=33)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 10
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "avatarIsGif": "[redacted]",
+          "uploadedAvatar": "",
+          "notificationIcons": [
+            {
+              "id": "classic",
+              "name": "Clássico",
+              "description": "Azul oficial Shark Bot.",
+              "asset": "/pwa/notification-icons/classic-192.png",
+              "asset512": "/pwa/notification-icons/classic-512.png",
+              "minimumRevenue": "[redacted]",
+              "unlocked": "[redacted]",
+              "remaining": "[redacted]"
+            },
+            "...(+6 items)"
+          ],
+          "totalRevenue": "[redacted]",
+          "profileAvatarPreset": "",
+          "effectiveAvatar": "",
+          "uploadedAvatarIsGif": "[redacted]",
+          "notificationIcon": "classic",
+          "profileAvatars": [
+            {
+              "id": "classic",
+              "name": "Shark Clássico",
+              "description": "A identidade original da Shark.",
+              "asset": "/pwa/profile-avatars/classic.webp",
+              "minimumRevenue": "[redacted]",
+              "unlocked": "[redacted]",
+              "remaining": "[redacted]"
+            },
+            "...(+9 items)"
+          ]
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "esperando": "string(len=10)",
+          "maisAntigaEm": null,
+          "naoLidas": "string(len=10)",
+          "novas": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "esperando": "[redacted]",
+          "maisAntigaEm": null,
+          "naoLidas": "[redacted]",
+          "novas": []
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "novidade": "string(len=10)",
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "novidade": "[redacted]",
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/workspace/options/flows",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "flows": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "flows": []
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/workspace/options/checkouts",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "checkouts": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "checkouts": []
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/users/pwa-manifest.webmanifest",
+      "query": "theme=classic&v=2",
+      "status": 200,
+      "resourceType": "Manifest",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/manifest+json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "id": "string(len=14)",
+        "name": "string(len=46)",
+        "short_name": "string(len=9)",
+        "description": "string(len=65)",
+        "start_url": "string(len=10)",
+        "scope": "string(len=1)",
+        "display": "string(len=10)",
+        "background_color": "string(len=7)",
+        "theme_color": "string(len=7)",
+        "prefer_related_applications": "string(len=10)",
+        "icons": {
+          "type": "array",
+          "items": {
+            "src": "string(len=39)",
+            "sizes": "string(len=7)",
+            "type": "string(len=9)",
+            "purpose": "string(len=3)"
+          },
+          "len": 2
+        },
+        "categories": {
+          "type": "array",
+          "items": "string(len=8)",
+          "len": 2
+        },
+        "lang": "string(len=5)",
+        "dir": "string(len=3)"
+      },
+      "responseBodyMasked": {
+        "id": "/shark-bot-pwa",
+        "name": "Shark Bot - Automatize suas vendas no Telegram",
+        "short_name": "Shark Bot",
+        "description": "Acompanhe vendas, bots e sua operação da Shark Bot em tempo real.",
+        "start_url": "/dashboard",
+        "scope": "/",
+        "display": "standalone",
+        "background_color": "#050505",
+        "theme_color": "#050505",
+        "prefer_related_applications": "[redacted]",
+        "icons": [
+          {
+            "src": "/pwa/notification-icons/classic-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          "...(+1 items)"
+        ],
+        "categories": [
+          "business",
+          "...(+1 items)"
+        ],
+        "lang": "pt-BR",
+        "dir": "ltr"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=tmWN8Mx79x5MFUbu",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=5Fm0aVrh0MVE9qWZ",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-512.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=C0p2bpHt0YMHGbE7",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=S6lo_jQPCjcJX2l-",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    }
+  ]
+}

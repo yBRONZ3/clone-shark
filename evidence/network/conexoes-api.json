@@ -1,0 +1,30 @@
+[
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "data": {
+        "naoLidas": "[redacted]",
+        "novas": [],
+        "esperando": "[redacted]",
+        "maisAntigaEm": null
+      },
+      "success": "[redacted]"
+    }
+  }
+]

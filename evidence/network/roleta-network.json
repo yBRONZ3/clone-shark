@@ -1,0 +1,1179 @@
+{
+  "route": "/integracoes/roleta",
+  "source": "tool_27b24390d001TCoXpN3e5SuW19",
+  "totalExchanges": 63,
+  "relevant": [
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/integracoes/roleta",
+      "query": "",
+      "status": 200,
+      "resourceType": "Document",
+      "requestHeaders": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/manifest.webmanifest",
+      "query": "",
+      "status": 200,
+      "resourceType": "Manifest",
+      "requestHeaders": {
+        "accept": "*/*"
+      },
+      "responseHeaders": {
+        "content-type": "application/manifest+json",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "id": "string(len=13)",
+        "name": "string(len=46)",
+        "short_name": "string(len=9)",
+        "description": "string(len=65)",
+        "start_url": "string(len=10)",
+        "scope": "string(len=1)",
+        "display": "string(len=10)",
+        "background_color": "string(len=7)",
+        "theme_color": "string(len=7)",
+        "prefer_related_applications": "string(len=10)",
+        "icons": {
+          "type": "array",
+          "items": {
+            "src": "string(len=17)",
+            "sizes": "string(len=7)",
+            "type": "string(len=9)",
+            "purpose": "string(len=3)"
+          },
+          "len": 4
+        },
+        "categories": {
+          "type": "array",
+          "items": "string(len=8)",
+          "len": 2
+        },
+        "lang": "string(len=5)",
+        "dir": "string(len=3)"
+      },
+      "responseBodyMasked": {
+        "id": "shark-bot-pwa",
+        "name": "Shark Bot - Automatize suas vendas no Telegram",
+        "short_name": "Shark Bot",
+        "description": "Acompanhe vendas, bots e sua operação da Shark Bot em tempo real.",
+        "start_url": "/dashboard",
+        "scope": "/",
+        "display": "standalone",
+        "background_color": "#050505",
+        "theme_color": "#050505",
+        "prefer_related_applications": "[redacted]",
+        "icons": [
+          {
+            "src": "/pwa/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          "...(+3 items)"
+        ],
+        "categories": [
+          "business",
+          "...(+1 items)"
+        ],
+        "lang": "pt-BR",
+        "dir": "ltr"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/team/workspaces",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "workspaces": {
+            "type": "array",
+            "items": {
+              "name": "string(len=9)",
+              "avatar": null,
+              "isOwner": "string(len=10)",
+              "permissions": {
+                "type": "array",
+                "items": "string(len=11)",
+                "len": 1
+              },
+              "ownerId": "string(len=24)",
+              "email": "[REDACTED:email]",
+              "active": "string(len=10)",
+              "role": "string(len=5)",
+              "scopes": {}
+            },
+            "len": 1
+          },
+          "activeOwnerId": "string(len=24)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "workspaces": [
+            {
+              "name": "Isa Paiva",
+              "avatar": null,
+              "isOwner": "[redacted]",
+              "permissions": [
+                "team.manage"
+              ],
+              "ownerId": "6b215e00e06f93f728b17353",
+              "email": "[REDACTED:email]",
+              "active": "[redacted]",
+              "role": "owner",
+              "scopes": {}
+            }
+          ],
+          "activeOwnerId": "6b215e00e06f93f728b17353"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/awards",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "revenue": "string(len=10)",
+          "hasPending": "string(len=10)",
+          "isExcluded": "string(len=10)",
+          "milestones": {
+            "type": "array",
+            "items": {
+              "id": "string(len=3)",
+              "value": "number(int)",
+              "eligible": "string(len=10)",
+              "hasLink": "string(len=10)"
+            },
+            "len": 4
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "revenue": "[redacted]",
+          "hasPending": "[redacted]",
+          "isExcluded": "[redacted]",
+          "milestones": [
+            {
+              "id": "10k",
+              "value": 10000,
+              "eligible": "[redacted]",
+              "hasLink": "[redacted]"
+            },
+            "...(+3 items)"
+          ]
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/notifications",
+      "query": "limit=50",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "notifications": {
+            "type": "array",
+            "items": {
+              "_id": "string(len=24)",
+              "userId": "string(len=3)",
+              "title": "string(len=24)",
+              "message": "string(len=84)",
+              "type": "string(len=12)",
+              "isRead": "string(len=10)",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "string(len=24)",
+              "metadata": null,
+              "createdAt": "string(len=24)",
+              "updatedAt": "string(len=24)"
+            },
+            "len": 8
+          },
+          "unreadCount": "number(int)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "notifications": [
+            {
+              "_id": "6ada8b6f7c604603ef9227bc",
+              "userId": "all",
+              "title": "10 ingresos shark summit",
+              "message": "Chama o Rurik no whatsapp com a palavra SHARKNOTOPO. E ganhe 1 ingresso shark summit",
+              "type": "announcement",
+              "isRead": "[redacted]",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "6950ae08f0d911d6cc0d4c8f",
+              "metadata": null,
+              "createdAt": "2026-10-22T22:17:19.072Z",
+              "updatedAt": "2026-10-22T22:17:19.072Z"
+            },
+            "...(+7 items)"
+          ],
+          "unreadCount": 8
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/auth/me",
+      "query": "_v=4",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "user": {
+            "usaWalletEnabled": "[REDACTED:usaWalletEnabled]",
+            "sharkGlobalBloqueio": null,
+            "stats": {
+              "totalRevenue": "string(len=10)",
+              "totalBots": "string(len=10)",
+              "totalLeads": "string(len=10)",
+              "totalPayments": "string(len=10)"
+            },
+            "email": "[REDACTED:email]",
+            "name": "string(len=9)",
+            "isActive": "string(len=10)",
+            "isFrozen": "string(len=10)",
+            "isAffiliate": "string(len=10)",
+            "trafficStarsEnabled": "string(len=10)",
+            "nickname": "string(len=6)",
+            "gatewayPremiumFee": "number(float)",
+            "id": "string(len=24)",
+            "avatar": null,
+            "avatarIsGif": "string(len=10)",
+            "role": "string(len=4)",
+            "frozenReason": "string(len=0)",
+            "createdAt": "string(len=24)",
+            "transactionFee": "number(float)",
+            "canManagedBots": "string(len=10)",
+            "stripeWalletEnabled": "[REDACTED:stripeWalletEnabled]"
+          },
+          "actor": {
+            "name": "string(len=9)",
+            "createdAt": "string(len=24)",
+            "conversasLiberado": "string(len=10)",
+            "perguntarComoConheceu": "string(len=10)",
+            "nickname": "string(len=6)",
+            "role": "string(len=4)",
+            "is2FAEnabled": "string(len=10)",
+            "aoVivoLiberado": "string(len=10)",
+            "conexoesLiberado": "string(len=10)",
+            "id": "string(len=24)",
+            "email": "[REDACTED:email]",
+            "avatar": null,
+            "hasWithdrawPin": "string(len=10)",
+            "apiLiberada": "string(len=10)",
+            "suporteLiberado": "string(len=10)",
+            "retrospectivaLiberada": "string(len=10)"
+          },
+          "workspace": {
+            "email": "[REDACTED:email]",
+            "isOwner": "string(len=10)",
+            "role": "string(len=5)",
+            "permissions": {
+              "type": "array",
+              "items": "string(len=11)",
+              "len": 1
+            },
+            "scopes": {},
+            "permissionVersion": "string(len=10)",
+            "ownerId": "string(len=24)",
+            "name": "string(len=9)"
+          },
+          "billing": {
+            "target": "number(int)",
+            "progress": "string(len=10)",
+            "isAuthorizedForTools": "string(len=10)",
+            "canView": "string(len=10)",
+            "totalRevenue": "string(len=10)",
+            "level": "string(len=9)",
+            "nextLevel": "string(len=13)"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "user": {
+            "usaWalletEnabled": "[REDACTED:usaWalletEnabled]",
+            "sharkGlobalBloqueio": null,
+            "stats": {
+              "totalRevenue": "[redacted]",
+              "totalBots": "[redacted]",
+              "totalLeads": "[redacted]",
+              "totalPayments": "[redacted]"
+            },
+            "email": "[REDACTED:email]",
+            "name": "Isa Paiva",
+            "isActive": "[redacted]",
+            "isFrozen": "[redacted]",
+            "isAffiliate": "[redacted]",
+            "trafficStarsEnabled": "[redacted]",
+            "nickname": "apollo",
+            "gatewayPremiumFee": 0.5,
+            "id": "6b215e00e06f93f728b17353",
+            "avatar": null,
+            "avatarIsGif": "[redacted]",
+            "role": "user",
+            "frozenReason": "",
+            "createdAt": "2026-12-15T15:34:24.364Z",
+            "transactionFee": 0.5,
+            "canManagedBots": "[redacted]",
+            "stripeWalletEnabled": "[REDACTED:stripeWalletEnabled]"
+          },
+          "actor": {
+            "name": "Isa Paiva",
+            "createdAt": "2026-12-15T15:34:24.364Z",
+            "conversasLiberado": "[redacted]",
+            "perguntarComoConheceu": "[redacted]",
+            "nickname": "apollo",
+            "role": "user",
+            "is2FAEnabled": "[redacted]",
+            "aoVivoLiberado": "[redacted]",
+            "conexoesLiberado": "[redacted]",
+            "id": "6b215e00e06f93f728b17353",
+            "email": "[REDACTED:email]",
+            "avatar": null,
+            "hasWithdrawPin": "[redacted]",
+            "apiLiberada": "[redacted]",
+            "suporteLiberado": "[redacted]",
+            "retrospectivaLiberada": "[redacted]"
+          },
+          "workspace": {
+            "email": "[REDACTED:email]",
+            "isOwner": "[redacted]",
+            "role": "owner",
+            "permissions": [
+              "team.manage"
+            ],
+            "scopes": {},
+            "permissionVersion": "[redacted]",
+            "ownerId": "6b215e00e06f93f728b17353",
+            "name": "Isa Paiva"
+          },
+          "billing": {
+            "target": 10000,
+            "progress": "[redacted]",
+            "isAuthorizedForTools": "[redacted]",
+            "canView": "[redacted]",
+            "totalRevenue": "[redacted]",
+            "level": "Iniciante",
+            "nextLevel": "Intermediário"
+          }
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/auth/accounts",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "activeAccountIndex": "string(len=10)",
+          "currentUser": {
+            "userId": "string(len=24)",
+            "email": "[REDACTED:email]",
+            "role": "string(len=4)"
+          },
+          "accounts": {
+            "type": "array",
+            "items": {
+              "avatar": "string(len=0)",
+              "isActive": "string(len=10)",
+              "isValid": "string(len=10)",
+              "index": "string(len=10)",
+              "userId": "string(len=24)",
+              "name": "string(len=9)",
+              "email": "[REDACTED:email]"
+            },
+            "len": 1
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "activeAccountIndex": "[redacted]",
+          "currentUser": {
+            "userId": "6b215e00e06f93f728b17353",
+            "email": "[REDACTED:email]",
+            "role": "user"
+          },
+          "accounts": [
+            {
+              "avatar": "",
+              "isActive": "[redacted]",
+              "isValid": "[redacted]",
+              "index": "[redacted]",
+              "userId": "6b215e00e06f93f728b17353",
+              "name": "Isa Paiva",
+              "email": "[REDACTED:email]"
+            }
+          ]
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/pendencias/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "total": "string(len=10)",
+          "criticas": "string(len=10)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "total": "[redacted]",
+          "criticas": "[redacted]"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/avisos/pendentes",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "type": "array",
+          "items": "empty"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": []
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=UQ8h2ILQjN-g6ZdD",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=UQ8h2ILQjN-g6ZdD",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "POST",
+      "urlPath": "/cdn-cgi/rum",
+      "query": "",
+      "status": 204,
+      "resourceType": "XHR",
+      "requestHeaders": {
+        "accept": "*/*",
+        "content-type": "application/json",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/plain",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": {
+        "startTime": "number(int)",
+        "pageloadId": "string(len=36)",
+        "eventType": "number(int)",
+        "nt": "string(len=8)",
+        "location": "string(len=42)",
+        "versions": {
+          "fl": "string(len=9)",
+          "js": "string(len=9)",
+          "timings": "number(int)"
+        },
+        "bi": {
+          "be": "string(len=5)",
+          "bev": "string(len=3)",
+          "bv": "string(len=3)",
+          "ov": "string(len=2)"
+        },
+        "memory": {
+          "totalJSHeapSize": "number(int)",
+          "usedJSHeapSize": "number(int)",
+          "jsHeapSizeLimit": "number(int)"
+        },
+        "firstPaint": "number(int)",
+        "firstContentfulPaint": "number(int)",
+        "timingsV2": {
+          "nextHopProtocol": "string(len=2)",
+          "domainLookupStart": "number(int)",
+          "domainLookupEnd": "number(int)",
+          "connectStart": "number(int)",
+          "connectEnd": "number(int)",
+          "secureConnectionStart": "number(int)",
+          "requestStart": "number(int)",
+          "responseStart": "number(int)",
+          "responseEnd": "number(int)",
+          "domInteractive": "number(int)",
+          "domComplete": "number(int)",
+          "loadEventStart": "number(int)",
+          "loadEventEnd": "number(int)",
+          "finalResponseHeadersStart": "number(int)",
+          "firstInterimResponseStart": "string(len=10)",
+          "transferSize": "number(int)",
+          "decodedBodySize": "number(int)"
+        },
+        "siteToken": "[REDACTED:siteToken]",
+        "st": "number(int)"
+      },
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": "",
+      "requestBodyMasked": {
+        "startTime": "[REDACTED:number]",
+        "pageloadId": "844c3fb5-ca4e-4003-aad5-8c99a9485785",
+        "eventType": 1,
+        "nt": "navigate",
+        "location": "https://sharkbot.com.br/integracoes/roleta",
+        "versions": {
+          "fl": "2024.11.0",
+          "js": "2026.10.1",
+          "timings": 2
+        },
+        "bi": {
+          "be": "Blink",
+          "bev": "159",
+          "bv": "159",
+          "ov": "11"
+        },
+        "memory": {
+          "totalJSHeapSize": "[REDACTED:number]",
+          "usedJSHeapSize": "[REDACTED:number]",
+          "jsHeapSizeLimit": "[REDACTED:number]"
+        },
+        "firstPaint": 356,
+        "firstContentfulPaint": 356,
+        "timingsV2": {
+          "nextHopProtocol": "h3",
+          "domainLookupStart": 5,
+          "domainLookupEnd": 5,
+          "connectStart": 5,
+          "connectEnd": 5,
+          "secureConnectionStart": 5,
+          "requestStart": 11,
+          "responseStart": 256,
+          "responseEnd": 308,
+          "domInteractive": 342,
+          "domComplete": 393,
+          "loadEventStart": 393,
+          "loadEventEnd": 393,
+          "finalResponseHeadersStart": 256,
+          "firstInterimResponseStart": "[redacted]",
+          "transferSize": 12388,
+          "decodedBodySize": 65228
+        },
+        "siteToken": "[REDACTED:siteToken]",
+        "st": 2
+      }
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/roletas/",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "type": "array",
+          "items": "empty"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": []
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/pwa/icon-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/users/personalization",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "avatarIsGif": "string(len=10)",
+          "uploadedAvatar": "string(len=0)",
+          "uploadedAvatarIsGif": "string(len=10)",
+          "notificationIcon": "string(len=7)",
+          "profileAvatars": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=14)",
+              "description": "string(len=31)",
+              "asset": "string(len=33)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 10
+          },
+          "effectiveAvatar": "string(len=0)",
+          "notificationIcons": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=8)",
+              "description": "string(len=23)",
+              "asset": "string(len=39)",
+              "asset512": "string(len=39)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 7
+          },
+          "totalRevenue": "string(len=10)",
+          "profileAvatarPreset": "string(len=0)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "avatarIsGif": "[redacted]",
+          "uploadedAvatar": "",
+          "uploadedAvatarIsGif": "[redacted]",
+          "notificationIcon": "classic",
+          "profileAvatars": [
+            {
+              "id": "classic",
+              "name": "Shark Clássico",
+              "description": "A identidade original da Shark.",
+              "asset": "/pwa/profile-avatars/classic.webp",
+              "minimumRevenue": "[redacted]",
+              "unlocked": "[redacted]",
+              "remaining": "[redacted]"
+            },
+            "...(+9 items)"
+          ],
+          "effectiveAvatar": "",
+          "notificationIcons": [
+            {
+              "id": "classic",
+              "name": "Clássico",
+              "description": "Azul oficial Shark Bot.",
+              "asset": "/pwa/notification-icons/classic-192.png",
+              "asset512": "/pwa/notification-icons/classic-512.png",
+              "minimumRevenue": "[redacted]",
+              "unlocked": "[redacted]",
+              "remaining": "[redacted]"
+            },
+            "...(+6 items)"
+          ],
+          "totalRevenue": "[redacted]",
+          "profileAvatarPreset": ""
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "esperando": "string(len=10)",
+          "maisAntigaEm": null,
+          "naoLidas": "string(len=10)",
+          "novas": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "esperando": "[redacted]",
+          "maisAntigaEm": null,
+          "naoLidas": "[redacted]",
+          "novas": []
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "novidade": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "novidade": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=tGHZhSR965EPjieR",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=7JWv9GtmiF7N9JEF",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/api/users/pwa-manifest.webmanifest",
+      "query": "theme=classic&v=2",
+      "status": 200,
+      "resourceType": "Manifest",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "application/manifest+json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "id": "string(len=14)",
+        "name": "string(len=46)",
+        "short_name": "string(len=9)",
+        "description": "string(len=65)",
+        "start_url": "string(len=10)",
+        "scope": "string(len=1)",
+        "display": "string(len=10)",
+        "background_color": "string(len=7)",
+        "theme_color": "string(len=7)",
+        "prefer_related_applications": "string(len=10)",
+        "icons": {
+          "type": "array",
+          "items": {
+            "src": "string(len=39)",
+            "sizes": "string(len=7)",
+            "type": "string(len=9)",
+            "purpose": "string(len=3)"
+          },
+          "len": 2
+        },
+        "categories": {
+          "type": "array",
+          "items": "string(len=8)",
+          "len": 2
+        },
+        "lang": "string(len=5)",
+        "dir": "string(len=3)"
+      },
+      "responseBodyMasked": {
+        "id": "/shark-bot-pwa",
+        "name": "Shark Bot - Automatize suas vendas no Telegram",
+        "short_name": "Shark Bot",
+        "description": "Acompanhe vendas, bots e sua operação da Shark Bot em tempo real.",
+        "start_url": "/dashboard",
+        "scope": "/",
+        "display": "standalone",
+        "background_color": "#050505",
+        "theme_color": "#050505",
+        "prefer_related_applications": "[redacted]",
+        "icons": [
+          {
+            "src": "/pwa/notification-icons/classic-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          "...(+1 items)"
+        ],
+        "categories": [
+          "business",
+          "...(+1 items)"
+        ],
+        "lang": "pt-BR",
+        "dir": "ltr"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-512.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=UQ8h2ILQjN-g6ZdD",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=UQ8h2ILQjN-g6ZdD",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=FxMcrLmz6n64KxrK",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/roleta",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=q-LIYMBXgkkMVYAY",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:header]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    }
+  ]
+}

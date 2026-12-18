@@ -1,0 +1,151 @@
+{
+  "capturedAt": "2026-12-15",
+  "routeContext": ["/integracoes/gateways (session)", "/dashboard data fetch", "/equipe related endpoints"],
+  "method": "GET via authenticated fetch() in browser context (read-only)",
+  "notes": "Sensitive values masked. Shapes derived from live responses.",
+  "endpoints": {
+    "/api/dashboard": {
+      "status": 200,
+      "contentType": "application/json",
+      "shape": {
+        "cached": "boolean",
+        "data": {
+          "chart": [
+            {
+              "date": "string(YYYY-MM-DD)",
+              "payments": "number",
+              "revenue": "number",
+              "starts": "number"
+            }
+          ],
+          "stats": {
+            "pixGerados30d": "number",
+            "pixGerados7d": "number",
+            "pixGeradosToday": "number",
+            "pixGeradosTotal": "number",
+            "pixGeradosYesterday": "number",
+            "pixPagos30d": "number",
+            "pixPagos7d": "number",
+            "pixPagosToday": "number",
+            "pixPagosTotal": "number",
+            "pixPagosYesterday": "number",
+            "receitaConfirmada": "number",
+            "receitaConfirmada30d": "number",
+            "receitaConfirmada7d": "number",
+            "receitaConfirmadaToday": "number",
+            "receitaConfirmadaTotal": "number",
+            "receitaConfirmadaYesterday": "number",
+            "receitaGerada": "number",
+            "receitaGerada30d": "number",
+            "receitaGerada7d": "number",
+            "receitaGeradaToday": "number",
+            "receitaGeradaTotal": "number",
+            "receitaGeradaYesterday": "number",
+            "starts30d": "number",
+            "starts7d": "number",
+            "startsInPeriod": "number",
+            "startsToday": "number",
+            "startsTotal": "number",
+            "startsYesterday": "number",
+            "taxaConversao": "string|number (observed as string in live response; masked)",
+            "taxaConversao30d": "string|number",
+            "taxaConversao7d": "string|number",
+            "taxaConversaoToday": "string|number",
+            "taxaConversaoTotal": "string|number",
+            "taxaConversaoYesterday": "string|number",
+            "totalBots": "number",
+            "totalLeads": "number",
+            "totalPaymentsCreated": "number",
+            "totalPaymentsPaid": "number",
+            "uniqueLeadsGerados30d": "number",
+            "uniqueLeadsGerados7d": "number",
+            "uniqueLeadsGeradosToday": "number",
+            "uniqueLeadsGeradosTotal": "number",
+            "uniqueLeadsGeradosYesterday": "number"
+          }
+        }
+      },
+      "sampleMaskedNotes": "All numeric counters observed as 0 on empty account. taxaConversao* observed as string values (masked). chart contains daily points."
+    },
+    "/api/team/members": {
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "shape": {
+        "data": {
+          "actorId": "string(id)",
+          "invitations": "array|null (observed null)",
+          "members": [
+            {
+              "id": "string(id)|null",
+              "isOwner": "boolean",
+              "permissions": ["string"],
+              "role": "string",
+              "scopes": "object (observed empty {})",
+              "status": "string",
+              "user": {
+                "email": "string(email)",
+                "id": "string(id)",
+                "is2FAEnabled": "boolean",
+                "name": "string"
+              }
+            }
+          ],
+          "ownerId": "string(id)"
+        },
+        "success": "boolean"
+      },
+      "sampleMasked": {
+        "data": {
+          "actorId": "[REDACTED:id]",
+          "invitations": null,
+          "members": [
+            {
+              "id": null,
+              "isOwner": true,
+              "permissions": ["*"],
+              "role": "owner",
+              "scopes": {},
+              "status": "active",
+              "user": {
+                "email": "[REDACTED:email]",
+                "id": "[REDACTED:id]",
+                "is2FAEnabled": true,
+                "name": "[REDACTED]"
+              }
+            }
+          ],
+          "ownerId": "[REDACTED:id]"
+        },
+        "success": true
+      }
+    },
+    "/api/team/activity": {
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "shape": {
+        "data": {
+          "entries": "array|null (observed null when empty)"
+        },
+        "success": "boolean"
+      },
+      "sampleMasked": {
+        "data": { "entries": null },
+        "success": true
+      }
+    },
+    "/api/team/invites": {
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "shape": { "error": "string", "success": "boolean" },
+      "sampleMasked": { "error": "Not Found", "success": false },
+      "notes": "Endpoint não existe (404). Convites parecem representados em /api/team/members.data.invitations (observado null). [OBSERVADO]"
+    },
+    "/api/team/permissions": {
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "shape": { "error": "string", "success": "boolean" },
+      "sampleMasked": { "error": "Not Found", "success": false },
+      "notes": "Endpoint não existe (404). Permissões parecem vir em /api/team/members.data.members[].permissions e .scopes. [OBSERVADO]"
+    }
+  }
+}

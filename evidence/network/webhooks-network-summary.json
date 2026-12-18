@@ -1,0 +1,920 @@
+{
+  "route": "/integracoes/webhooks",
+  "count": 30,
+  "apiCount": 24,
+  "items": [
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/integracoes/webhooks",
+      "query": "",
+      "status": 200,
+      "resourceType": "Document"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/manifest.webmanifest",
+      "query": "",
+      "status": 200,
+      "resourceType": "Manifest"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/team/workspaces",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/awards",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/notifications",
+      "query": "limit=50",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/auth/me",
+      "query": "_v=4",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/auth/accounts",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/pendencias/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/avisos/pendentes",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/webhooks",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/webhooks/events",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "POST",
+      "urlPath": "/cdn-cgi/rum",
+      "query": "",
+      "status": 204,
+      "resourceType": "XHR"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/pwa/icon-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/users/personalization",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/workspace/options/flows",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/workspace/options/checkouts",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/api/users/pwa-manifest.webmanifest",
+      "query": "theme=classic&v=2",
+      "status": 200,
+      "resourceType": "Manifest"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=tmWN8Mx79x5MFUbu",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=5Fm0aVrh0MVE9qWZ",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-512.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=C0p2bpHt0YMHGbE7",
+      "status": 200,
+      "resourceType": "Fetch"
+    },
+    {
+      "route": "/integracoes/webhooks",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=S6lo_jQPCjcJX2l-",
+      "status": 200,
+      "resourceType": "Fetch"
+    }
+  ],
+  "apiItems": [
+    {
+      "method": "GET",
+      "path": "/api/team/workspaces",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "workspaces": {
+            "type": "array",
+            "items": {
+              "permissions": {
+                "type": "array",
+                "items": "string(len=11)",
+                "len": 1
+              },
+              "scopes": {},
+              "email": "[REDACTED:email]",
+              "active": "string(len=10)",
+              "isOwner": "string(len=10)",
+              "ownerId": "string(len=24)",
+              "name": "string(len=9)",
+              "avatar": null,
+              "role": "string(len=5)"
+            },
+            "len": 1
+          },
+          "activeOwnerId": "string(len=24)"
+        },
+        "success": "string(len=10)"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/awards",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "milestones": {
+            "type": "array",
+            "items": {
+              "id": "string(len=3)",
+              "value": "number(int)",
+              "eligible": "string(len=10)",
+              "hasLink": "string(len=10)"
+            },
+            "len": 4
+          },
+          "revenue": "string(len=10)",
+          "hasPending": "string(len=10)",
+          "isExcluded": "string(len=10)"
+        },
+        "success": "string(len=10)"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/notifications",
+      "query": "limit=50",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "notifications": {
+            "type": "array",
+            "items": {
+              "_id": "string(len=24)",
+              "userId": "string(len=3)",
+              "title": "string(len=24)",
+              "message": "string(len=84)",
+              "type": "string(len=12)",
+              "isRead": "string(len=10)",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "string(len=24)",
+              "metadata": null,
+              "createdAt": "string(len=24)",
+              "updatedAt": "string(len=24)"
+            },
+            "len": 8
+          },
+          "unreadCount": "number(int)"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "query": "_v=4",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "user": {
+            "name": "string(len=9)",
+            "isFrozen": "string(len=10)",
+            "isAffiliate": "string(len=10)",
+            "trafficStarsEnabled": "string(len=10)",
+            "email": "[REDACTED:email]",
+            "nickname": "string(len=6)",
+            "avatar": null,
+            "avatarIsGif": "string(len=10)",
+            "isActive": "string(len=10)",
+            "frozenReason": "string(len=0)",
+            "createdAt": "string(len=24)",
+            "gatewayPremiumFee": "number(float)",
+            "role": "string(len=4)",
+            "canManagedBots": "string(len=10)",
+            "stripeWalletEnabled": "[REDACTED:stripeWalletEnabled]",
+            "sharkGlobalBloqueio": null,
+            "id": "string(len=24)",
+            "transactionFee": "number(float)",
+            "usaWalletEnabled": "[REDACTED:usaWalletEnabled]",
+            "stats": {
+              "totalRevenue": "string(len=10)",
+              "totalBots": "string(len=10)",
+              "totalLeads": "string(len=10)",
+              "totalPayments": "string(len=10)"
+            }
+          },
+          "actor": {
+            "id": "string(len=24)",
+            "email": "[REDACTED:email]",
+            "name": "string(len=9)",
+            "nickname": "string(len=6)",
+            "apiLiberada": "string(len=10)",
+            "hasWithdrawPin": "string(len=10)",
+            "suporteLiberado": "string(len=10)",
+            "role": "string(len=4)",
+            "is2FAEnabled": "string(len=10)",
+            "createdAt": "string(len=24)",
+            "conversasLiberado": "string(len=10)",
+            "aoVivoLiberado": "string(len=10)",
+            "avatar": null,
+            "retrospectivaLiberada": "string(len=10)",
+            "conexoesLiberado": "string(len=10)",
+            "perguntarComoConheceu": "string(len=10)"
+          },
+          "workspace": {
+            "permissions": {
+              "type": "array",
+              "items": "string(len=11)",
+              "len": 1
+            },
+            "scopes": {},
+            "permissionVersion": "string(len=10)",
+            "ownerId": "string(len=24)",
+            "name": "string(len=9)",
+            "email": "[REDACTED:email]",
+            "isOwner": "string(len=10)",
+            "role": "string(len=5)"
+          },
+          "billing": {
+            "nextLevel": "string(len=13)",
+            "target": "number(int)",
+            "progress": "string(len=10)",
+            "isAuthorizedForTools": "string(len=10)",
+            "canView": "string(len=10)",
+            "totalRevenue": "string(len=10)",
+            "level": "string(len=9)"
+          }
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/accounts",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "activeAccountIndex": "string(len=10)",
+          "currentUser": {
+            "userId": "string(len=24)",
+            "email": "[REDACTED:email]",
+            "role": "string(len=4)"
+          },
+          "accounts": {
+            "type": "array",
+            "items": {
+              "avatar": "string(len=0)",
+              "isActive": "string(len=10)",
+              "isValid": "string(len=10)",
+              "index": "string(len=10)",
+              "userId": "string(len=24)",
+              "name": "string(len=9)",
+              "email": "[REDACTED:email]"
+            },
+            "len": 1
+          }
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/pendencias/resumo",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "total": "string(len=10)",
+          "criticas": "string(len=10)"
+        },
+        "success": "string(len=10)"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/avisos/pendentes",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "type": "array",
+          "items": "empty"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/nossa-comunidade",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": null
+    },
+    {
+      "method": "GET",
+      "path": "/novidades",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": null
+    },
+    {
+      "method": "GET",
+      "path": "/api/webhooks",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "webhooks": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/webhooks/events",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "samples": {
+            "user_joined": {
+              "data": {
+                "customer": {
+                  "id": "string(len=11)",
+                  "telegram_id": "string(len=9)",
+                  "first_name": "string(len=4)",
+                  "last_name": "string(len=5)",
+                  "username": "string(len=9)",
+                  "is_vip": "string(len=10)"
+                },
+                "bot": {
+                  "id": "string(len=10)",
+                  "name": "string(len=7)",
+                  "username": "string(len=6)"
+                },
+                "flow": {
+                  "id": "string(len=11)",
+                  "name": "string(len=15)"
+                },
+                "tracking": {
+                  "utm_source": "string(len=9)",
+                  "utm_campaign": "string(len=12)",
+                  "ip": "string(len=9)"
+                },
+                "joined_at": "string(len=20)"
+              },
+              "event": "string(len=11)",
+              "timestamp": "number(int)",
+              "webhook_id": "string(len=6)"
+            },
+            "payment_created": {
+              "event": "string(len=15)",
+              "timestamp": "number(int)",
+              "webhook_id": "string(len=6)",
+              "data": {
+                "customer": {
+                  "id": "string(len=11)",
+                  "telegram_id": "string(len=9)",
+                  "first_name": "string(len=4)",
+                  "last_name": "string(len=5)",
+                  "username": "string(len=9)",
+                  "is_vip": "string(len=10)"
+                },
+                "bot": {
+                  "id": "string(len=10)",
+                  "name": "string(len=7)",
+                  "username": "string(len=6)"
+                },
+                "flow": {
+                  "id": "string(len=11)",
+                  "name": "string(len=15)"
+                },
+                "transaction": {
+                  "id": "string(len=14)",
+                  "external_id": "string(len=7)",
+                  "status": "string(len=7)",
+                  "amount": "number(int)",
+                  "currency": "string(len=3)",
+                  "gateway": "string(len=9)",
+                  "plan_name": "string(len=13)",
+                  "type": "string(len=6)",
+                  "payment_method": "string(len=3)",
+                  "pix_code": "[REDACTED:pix_code]",
+                  "sales_code": "string(len=10)",
+                  "created_at": "string(len=20)"
+                },
+                "tracking": {
+                  "utm_source": "string(len=9)",
+                  "utm_campaign": "string(len=12)"
+                }
+              }
+            },
+            "message_received": {
+              "timestamp": "number(int)",
+              "webhook_id": "string(len=6)",
+              "data": {
+                "customer": {
+                  "id": "string(len=11)",
+                  "telegram_id": "string(len=9)",
+                  "first_name": "string(len=4)",
+                  "last_name": "string(len=5)",
+                  "username": "string(len=9)",
+                  "is_vip": "string(len=10)"
+                },
+                "bot": {
+                  "id": "string(len=10)",
+                  "name": "string(len=7)",
+                  "username": "string(len=6)"
+                },
+                "flow": {
+                  "id": "string(len=11)",
+                  "name": "string(len=0)"
+                },
+                "message": {
+                  "type": "string(len=4)",
+                  "text": "string(len=32)",
+                  "received_at": "string(len=20)",
+                  "handled_by_funnel": "string(len=10)",
+                  "reply_path": "string(len=36)"
+                }
+              },
+              "event": "string(len=16)"
+            },
+            "payment_approved": {
+              "event": "string(len=16)",
+              "timestamp": "number(int)",
+              "webhook_id": "string(len=6)",
+              "data": {
+                "customer": {
+                  "id": "string(len=11)",
+                  "telegram_id": "string(len=9)",
+                  "first_name": "string(len=4)",
+                  "last_name": "string(len=5)",
+                  "username": "string(len=9)",
+                  "phone": "[REDACTED:phone]",
+                  "email": "[REDACTED:email]",
+                  "is_vip": "string(len=10)"
+                },
+                "bot": {
+                  "id": "string(len=10)",
+                  "name": "string(len=7)",
+                  "username": "string(len=6)"
+                },
+                "flow": {
+                  "id": "string(len=11)",
+                  "name": "string(len=15)"
+                },
+                "transaction": {
+                  "id": "string(len=14)",
+                  "external_id": "string(len=7)",
+                  "status": "string(len=4)",
+                  "amount": "number(int)",
+                  "currency": "string(len=3)",
+                  "gateway": "string(len=9)",
+                  "plan_name": "string(len=13)",
+                  "type": "string(len=6)",
+                  "payment_method": "string(len=3)",
+                  "sales_code": "string(len=10)",
+                  "created_at": "string(len=20)",
+                  "paid_at": "string(len=20)"
+                },
+                "tracking": {
+                  "utm_source": "string(len=4)",
+                  "utm_medium": "string(len=9)",
+                  "utm_campaign": "string(len=9)",
+                  "utm_content": "string(len=39)",
+                  "kwclid": "string(len=11)",
+                  "kwai_unit_id": "string(len=9)",
+                  "kwai_pixel_id": "[REDACTED:kwai_pixel_id]"
+                },
+                "contact_capture_status": "string(len=9)"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/cdn-cgi/rum",
+      "query": "",
+      "status": 204,
+      "requestBodyShape": {
+        "startTime": "number(int)",
+        "pageloadId": "string(len=36)",
+        "eventType": "number(int)",
+        "nt": "string(len=8)",
+        "location": "string(len=44)",
+        "versions": {
+          "fl": "string(len=9)",
+          "js": "string(len=9)",
+          "timings": "number(int)"
+        },
+        "bi": {
+          "be": "string(len=5)",
+          "bev": "string(len=3)",
+          "bv": "string(len=3)",
+          "ov": "string(len=2)"
+        },
+        "memory": {
+          "totalJSHeapSize": "number(int)",
+          "usedJSHeapSize": "number(int)",
+          "jsHeapSizeLimit": "number(int)"
+        },
+        "firstPaint": "number(int)",
+        "firstContentfulPaint": "number(int)",
+        "timingsV2": {
+          "nextHopProtocol": "string(len=2)",
+          "domainLookupStart": "number(int)",
+          "domainLookupEnd": "number(int)",
+          "connectStart": "number(int)",
+          "connectEnd": "number(int)",
+          "secureConnectionStart": "number(int)",
+          "requestStart": "number(int)",
+          "responseStart": "number(int)",
+          "responseEnd": "number(int)",
+          "domInteractive": "number(int)",
+          "domComplete": "number(int)",
+          "loadEventStart": "number(int)",
+          "loadEventEnd": "number(int)",
+          "finalResponseHeadersStart": "number(int)",
+          "firstInterimResponseStart": "string(len=10)",
+          "transferSize": "number(int)",
+          "decodedBodySize": "number(int)"
+        },
+        "siteToken": "[REDACTED:siteToken]",
+        "st": "number(int)"
+      },
+      "responseBodyShape": null
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/personalization",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "avatarIsGif": "string(len=10)",
+          "uploadedAvatar": "string(len=0)",
+          "notificationIcons": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=8)",
+              "description": "string(len=23)",
+              "asset": "string(len=39)",
+              "asset512": "string(len=39)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 7
+          },
+          "totalRevenue": "string(len=10)",
+          "profileAvatarPreset": "string(len=0)",
+          "effectiveAvatar": "string(len=0)",
+          "uploadedAvatarIsGif": "string(len=10)",
+          "notificationIcon": "string(len=7)",
+          "profileAvatars": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=14)",
+              "description": "string(len=31)",
+              "asset": "string(len=33)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 10
+          }
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "esperando": "string(len=10)",
+          "maisAntigaEm": null,
+          "naoLidas": "string(len=10)",
+          "novas": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "novidade": "string(len=10)",
+        "success": "string(len=10)"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/workspace/options/flows",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "flows": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/workspace/options/checkouts",
+      "query": "",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "checkouts": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/pwa-manifest.webmanifest",
+      "query": "theme=classic&v=2",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "id": "string(len=14)",
+        "name": "string(len=46)",
+        "short_name": "string(len=9)",
+        "description": "string(len=65)",
+        "start_url": "string(len=10)",
+        "scope": "string(len=1)",
+        "display": "string(len=10)",
+        "background_color": "string(len=7)",
+        "theme_color": "string(len=7)",
+        "prefer_related_applications": "string(len=10)",
+        "icons": {
+          "type": "array",
+          "items": {
+            "src": "string(len=39)",
+            "sizes": "string(len=7)",
+            "type": "string(len=9)",
+            "purpose": "string(len=3)"
+          },
+          "len": 2
+        },
+        "categories": {
+          "type": "array",
+          "items": "string(len=8)",
+          "len": 2
+        },
+        "lang": "string(len=5)",
+        "dir": "string(len=3)"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/novidades",
+      "query": "_rsc=tmWN8Mx79x5MFUbu",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": null
+    },
+    {
+      "method": "GET",
+      "path": "/nossa-comunidade",
+      "query": "_rsc=5Fm0aVrh0MVE9qWZ",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": null
+    },
+    {
+      "method": "GET",
+      "path": "/financeiro",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": null
+    },
+    {
+      "method": "GET",
+      "path": "/suporte",
+      "query": "_rsc=JVRfNy4zpPRVK8iS",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": null
+    },
+    {
+      "method": "GET",
+      "path": "/financeiro",
+      "query": "_rsc=C0p2bpHt0YMHGbE7",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": null
+    },
+    {
+      "method": "GET",
+      "path": "/suporte",
+      "query": "_rsc=S6lo_jQPCjcJX2l-",
+      "status": 200,
+      "requestBodyShape": null,
+      "responseBodyShape": null
+    }
+  ]
+}

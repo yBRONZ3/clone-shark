@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":"listar_vendas","result":{"content":[{"type":"text","text":"validating \"arguments\": validating root: unexpected additional properties [\"limit\"]"}],"isError":true}}

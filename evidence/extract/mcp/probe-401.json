@@ -1,0 +1,21 @@
+{
+  "probedAt": "2026-12-16T13:23:44.105Z",
+  "endpoint": "https://sharkbot.com.br/api/v1/mcp",
+  "method": "POST JSON-RPC",
+  "init": {
+    "status": 401,
+    "body": {
+      "success": false,
+      "error": "Envie a chave no cabeçalho Authorization: Bearer shk_live_...",
+      "code": "CHAVE_AUSENTE"
+    }
+  },
+  "notes": [
+    "Endpoint existe (não 404) e responde JSON-RPC style error.",
+    "Exige Authorization: Bearer shk_live_... (chave de API).",
+    "Cookie de sessão (auth_session) NÃO é aceito para este endpoint.",
+    "UI /integracoes/api não exibe geração de chave nem lista de tools/endpoints.",
+    "Fluxo de conexão na UI é via OAuth/connectors externos (Claude/ChatGPT/Grok/Cursor/Codex/Claude Code).",
+    "tools/list NÃO pôde ser obtido sem chave/OAuth."
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "count": 107,
+  "names": [
+    "adicionar_itens_ao_estoque",
+    "agendar_remarketing",
+    "alcance_do_remarketing",
+    "alterar_boas_vindas",
+    "alterar_estoque",
+    "alterar_fluxo",
+    "alterar_link",
+    "alterar_modo_ia",
+    "alterar_perfil_do_bot",
+    "alterar_postagens",
+    "alterar_rastreamento",
+    "alterar_reciclar",
+    "alterar_remarketing",
+    "alternar_boas_vindas",
+    "alternar_bot_no_fluxo",
+    "alternar_postagens",
+    "alternar_reciclar",
+    "anotar_pedido_sem_ferramenta",
+    "aplicar_modelo_de_grupo",
+    "bloquear_cliente",
+    "cancelar_agenda_do_remarketing",
+    "catalogo_de_blocos",
+    "checar_pronto_pra_vender",
+    "cobrar_no_chat",
+    "como_usar_link_no_anuncio",
+    "conectar_bot",
+    "conectar_dominio",
+    "criar_biolink",
+    "criar_boas_vindas",
+    "criar_bot_pela_conta",
+    "criar_estoque",
+    "criar_fluxo",
+    "criar_grupo_pela_conta",
+    "criar_link",
+    "criar_postagens",
+    "criar_rastreamento",
+    "criar_reciclar",
+    "criar_remarketing",
+    "diagnostico_da_conta",
+    "diagnostico_do_grupo",
+    "dicionario_de_campos",
+    "disparar_remarketing",
+    "enviar_midia",
+    "enviar_no_grupo",
+    "executar_reciclar",
+    "funil_de_upsell",
+    "funil_do_cliente",
+    "funil_do_fluxo",
+    "guia",
+    "ler_biolink",
+    "ler_cliente",
+    "ler_conversa",
+    "ler_estoque",
+    "ler_fluxo",
+    "ler_link",
+    "ler_modo_ia",
+    "ler_perfil_do_bot",
+    "ler_postagens",
+    "ler_rastreamento",
+    "ler_remarketing",
+    "ligar_bot_ao_fluxo",
+    "listar_acessos",
+    "listar_biolinks",
+    "listar_boas_vindas",
+    "listar_bots",
+    "listar_clientes",
+    "listar_conversas",
+    "listar_dominios",
+    "listar_estoques",
+    "listar_fluxos",
+    "listar_galeria_do_chat",
+    "listar_gateways",
+    "listar_grupos_do_bot",
+    "listar_itens_do_estoque",
+    "listar_links",
+    "listar_postagens",
+    "listar_rastreamento",
+    "listar_reciclar",
+    "listar_remarketing",
+    "listar_respostas_rapidas",
+    "listar_topicos",
+    "listar_vendas",
+    "listar_webhooks",
+    "mapa_do_fluxo",
+    "mapa_do_remarketing",
+    "marcar_conversa",
+    "modelos_de_grupo",
+    "numeros_do_fluxo",
+    "opcoes_de_cobranca",
+    "personalizar_biolink",
+    "previa_do_modelo",
+    "previa_do_reenvio_em_massa",
+    "reenviar_acesso",
+    "reenviar_acessos_em_massa",
+    "remover_acesso",
+    "responder_cliente",
+    "resultado_do_remarketing",
+    "resumo_de_vendas",
+    "resumo_dos_acessos",
+    "situacao_do_reenvio_em_massa",
+    "sobre_a_conta",
+    "totais_de_clientes",
+    "vendas_por_dia_da_semana",
+    "vendas_por_hora",
+    "vendas_por_origem",
+    "ver_conexao_telegram",
+    "verificar_dominio"
+  ],
+  "tools": [
+    {
+      "name": "adicionar_itens_ao_estoque",
+      "desc": "ALTERA A CONTA. Repoe o estoque: acrescenta itens a um produto, UM POR LINHA (cada linha e uma conta, chave ou codigo). Item repetido nao en",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "agendar_remarketing",
+      "desc": "ALTERA A CONTA. Agenda o disparo de um remarketing: dados = {\"scheduledAt\": \"2026-12-06T20:00:00-03:00\"} (data e hora com o fuso de Brasilia",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alcance_do_remarketing",
+      "desc": "Refaz a conta de quantos leads o remarketing alcanca hoje, com os fluxos e o publico gravados nele, e atualiza o numero do cartao (estimated",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "alterar_boas_vindas",
+      "desc": "ALTERA A CONTA. Muda as boas-vindas de um grupo: mande so o que muda. Permissao postagens:escrever.",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alterar_estoque",
+      "desc": "ALTERA A CONTA. Muda o nome, a mensagem de entrega, o aviso de estoque baixo ou o maximo por compra de um produto de estoque. A mensagem nov",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alterar_fluxo",
+      "desc": "ALTERA A CONTA. Vale tambem pra fluxo que ja esta vendendo: a mudanca vale na hora pros leads. Mande so o que muda (ex.: {\"initial\": {\"messa",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alterar_link",
+      "desc": "ALTERA A CONTA. Vale tambem pra link que ja recebe clique: muda na hora pro anuncio. Mande so o que muda. Permissao links:escrever. Valor qu",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alterar_modo_ia",
+      "desc": "ALTERA A CONTA. Altera a configuracao de um fluxo do Modo IA (id do FLUXO, de listar_fluxos; so fluxo com modo ia). Vale na hora pras conver",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alterar_perfil_do_bot",
+      "desc": "ALTERA A CONTA. Muda o perfil de um bot no Telegram, na hora (o Editar perfil do card do bot). Em dados, so o que muda: name (1 a 64 caracte",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alterar_postagens",
+      "desc": "ALTERA A CONTA. Edita uma fila de postagens: nome, intervalo, grupo e as postagens (items: a lista inteira na ordem; postagem com o mesmo _i",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alterar_rastreamento",
+      "desc": "ALTERA A CONTA. Muda um perfil de rastreamento: mande so o que muda. O token aparece como [oculto] na leitura: nao envie o campo pra manter;",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alterar_reciclar",
+      "desc": "ALTERA A CONTA. Muda uma configuracao de Reciclar posts (topics substitui a lista inteira). Permissao postagens:escrever.",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alterar_remarketing",
+      "desc": "ALTERA A CONTA. Muda um remarketing: mande so o que muda. Tambem pausa um disparo em andamento (status paused). A agenda (schedule) NAO muda",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alternar_boas_vindas",
+      "desc": "ALTERA A CONTA. Liga ou desliga as boas-vindas de um grupo. Permissao postagens:escrever.",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alternar_bot_no_fluxo",
+      "desc": "ALTERA A CONTA. Liga ou pausa um bot dentro de um fluxo (alterna o estado atual; nada e apagado). Bot pausado no fluxo nao recebe leads novo",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alternar_postagens",
+      "desc": "ALTERA A CONTA. Liga a fila (rascunho ou pausada passa a publicar), pausa a que esta publicando, ou recomeca a que terminou (reiniciar=true)",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "alternar_reciclar",
+      "desc": "ALTERA A CONTA. Liga ou desliga o Reciclar posts automatico. Permissao postagens:escrever.",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "anotar_pedido_sem_ferramenta",
+      "desc": "Anota, como sugestao para as proximas atualizacoes da SharkBot, o que o vendedor pediu e nenhuma ferramenta daqui faz, ou que voce tentou e ",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "aplicar_modelo_de_grupo",
+      "desc": "ALTERA A CONTA. Aplica um modelo no grupo ou canal (cria topicos, fixa mensagens, ajusta identidade e permissoes), como Montar grupo no pain",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "bloquear_cliente",
+      "desc": "ALTERA A CONTA. Bloqueia ou desbloqueia um cliente, como o botao da tela de Clientes. Bloqueado, o bot para de atender esse cliente e as ofe",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "cancelar_agenda_do_remarketing",
+      "desc": "ALTERA A CONTA. Tira a data marcada ou desliga a repeticao de um remarketing. O agendado volta a rascunho; o pausado, concluido ou em rascun",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "catalogo_de_blocos",
+      "desc": "Todos os blocos do fluxo avancado (e do remarketing avancado): o que cada um faz, as saidas (por onde o lead segue), as regras e cada campo ",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "checar_pronto_pra_vender",
+      "desc": "Confere, antes de subir anuncio, se um fluxo consegue vender: fluxo ativo, bot vivo e ligado, oferta, gateway, entrega, rastreamento e link ",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "cobrar_no_chat",
+      "desc": "ALTERA A CONTA. Manda uma cobranca PIX pro cliente na conversa, com o valor, a descricao e o que ele recebe quando pagar (mensagem, link, co",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "como_usar_link_no_anuncio",
+      "desc": "Diz o que colar e onde no anuncio pra a venda voltar com a origem certa: o link, os parametros prontos da plataforma (com as macros dela) e ",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "conectar_bot",
+      "desc": "ALTERA A CONTA. Conecta um bot novo do Telegram pelo token do BotFather. O bot nasce livre: ligue a um fluxo com ligar_bot_ao_fluxo. Nunca r",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "conectar_dominio",
+      "desc": "ALTERA A CONTA. Conecta um dominio proprio do vendedor a conta e devolve o passo a passo do DNS (o registro que ele tem que criar onde o dom",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_biolink",
+      "desc": "ALTERA A CONTA. Cria um Bio Link (pagina de links da bio) novo, com o codigo e o nome. A pagina nasce vazia: preencha com personalizar_bioli",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_boas_vindas",
+      "desc": "ALTERA A CONTA. Cria a mensagem de boas-vindas de um grupo: botId, chatId, message, mediaUrl (de enviar_midia, imagem ou video), button {tex",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_bot_pela_conta",
+      "desc": "ALTERA A CONTA. Cria um bot novo no Telegram pela conta conectada do vendedor (conversa com o @BotFather por ele) e ja cadastra na SharkBot.",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_estoque",
+      "desc": "ALTERA A CONTA. Cria um produto de estoque (contas, chaves ou codigos a venda), ja com os primeiros itens se quiser, um por linha. O produto",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_fluxo",
+      "desc": "ALTERA A CONTA. Cria um fluxo novo, sem bot ligado (ninguem recebe ate ligar um bot com ligar_bot_ao_fluxo). mode: basico (inicial, plans, u",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_grupo_pela_conta",
+      "desc": "ALTERA A CONTA. Cria um canal ou grupo privado no Telegram pela conta conectada do vendedor e poe o bot como administrador com permissao de ",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_link",
+      "desc": "ALTERA A CONTA. Cria um link de redirecionamento (o que vai no anuncio): nome, flows (pra quais fluxos manda, com peso), protecao (cloakerV2",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_postagens",
+      "desc": "ALTERA A CONTA. Cria uma fila de postagens em Meus Grupos: uma lista de publicacoes que um bot envia num grupo ou canal, uma por vez, no int",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_rastreamento",
+      "desc": "ALTERA A CONTA. Cria um perfil de rastreamento (pixel): platform (facebook, tiktok, kwai, twitter, xtracky), o id do pixel e o token da plat",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_reciclar",
+      "desc": "ALTERA A CONTA. Cria uma configuracao de Reciclar posts num supergrupo: botId, chatId, topics (os topicos e as mensagens de cada um) e sched",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "criar_remarketing",
+      "desc": "ALTERA A CONTA. Cria um remarketing (mensagens pra quem ja entrou no bot): nome, flows (os fluxos cujos leads recebem), audience (o publico)",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "diagnostico_da_conta",
+      "desc": "O que esta quebrado na conta AGORA e travando venda: bot sem token, fluxo sem bot vivo, link apontando pra bot morto, grupo de entrega com p",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "diagnostico_do_grupo",
+      "desc": "O que o bot pode fazer num grupo ou canal (direitos de administrador) e como o grupo esta montado hoje. Use antes de aplicar um modelo. Perm",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "dicionario_de_campos",
+      "desc": "O que significa CADA campo que as ferramentas devolvem e aceitam: fluxo (os tres modos), remarketing, link, rastreamento, bot, modo_ia, biol",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "disparar_remarketing",
+      "desc": "ALTERA A CONTA. Dispara um remarketing AGORA pra todo o publico dele. As mensagens saem pros clientes e nao voltam: confira com o vendedor o",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "enviar_midia",
+      "desc": "ALTERA A CONTA. Envia um arquivo (imagem, video, audio ou documento) pra conta e devolve a url dele, pra usar em fluxo (initial.mediaFiles, ",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "enviar_no_grupo",
+      "desc": "ALTERA A CONTA. Publica AGORA uma mensagem num grupo ou canal pelo bot (a aba Enviar Agora de Meus Grupos): texto, uma midia enviada com env",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "executar_reciclar",
+      "desc": "ALTERA A CONTA. Reposta AGORA as mensagens escolhidas: o bot encaminha de novo e APAGA a mensagem original em cada topico (e o que faz o pos",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "funil_de_upsell",
+      "desc": "Funil de upsell do fluxo basico: quem pagou a compra principal e cada etapa de upsell (ofertas recebidas, PIX gerado, pagos, receita). Permi",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "funil_do_cliente",
+      "desc": "ALTERA A CONTA. Pausa (por 1 hora) ou religa o funil automatico de um cliente: as mensagens programadas, o remarketing e o Modo IA daquele c",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "funil_do_fluxo",
+      "desc": "Funil de vendas de um fluxo (basico, avancado ou IA): cobrancas geradas, pagas, conversao e receita em cada etapa (compra principal, order b",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "guia",
+      "desc": "Explica a SharkBot: como funciona, fluxo basico, fluxo avancado, Modo IA, remarketing, links e anuncios, pixels, entrega e pagamento, erros ",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_biolink",
+      "desc": "Um Bio Link inteiro: perfil, botoes, redes sociais, destaques, aparencia e numeros. Permissao biolinks:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_cliente",
+      "desc": "A ficha de um cliente: nome, bot e fluxo, quando entrou, ultima interacao, compras (quantas, quanto gastou, a ultima), cobrancas geradas e v",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_conversa",
+      "desc": "Uma conversa inteira: quem e o cliente (nome, quanto ja gastou, se e VIP, plano, de onde veio), os ultimos pagamentos e as mensagens recente",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_estoque",
+      "desc": "Um produto de estoque: nome, mensagem de entrega, numeros e em quais fluxos e remarketings ele e entregue. Permissao estoque:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_fluxo",
+      "desc": "Le um fluxo: configuracao do basico (inicial, planos, upsell, downsell, entrega) ou, no avancado, os blocos e as ligacoes entre eles (de, pa",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_link",
+      "desc": "Le um link de redirecionamento inteiro: endereco, fluxos e pesos, destino, protecao e numeros. Permissao links:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_modo_ia",
+      "desc": "Configuracao de um fluxo do Modo IA (id do fluxo): persona, jeito de conversar, produtos, desconto, perguntas frequentes, midias, voz, entre",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_perfil_do_bot",
+      "desc": "O perfil de um bot no Telegram, lido na hora: name (o nome), description (o texto da tela vazia do chat, antes de o cliente tocar em Iniciar",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_postagens",
+      "desc": "Uma fila de postagens inteira, com cada postagem (texto, botoes, se ja saiu), quando sai a proxima, a repeticao (voltas no total, espera pra",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_rastreamento",
+      "desc": "Le um perfil de rastreamento: plataforma, eventos, fluxos ligados, saude da credencial e numeros. Os tokens nunca aparecem. Permissao rastre",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ler_remarketing",
+      "desc": "Le uma campanha de remarketing: mensagens, planos, audiencia, agenda e o historico de disparos. Permissao remarketing:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ligar_bot_ao_fluxo",
+      "desc": "ALTERA A CONTA. Liga um bot da conta a um fluxo: a partir dai, quem der /start nesse bot recebe esse fluxo. Prefira bot livre (listar_bots c",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "listar_acessos",
+      "desc": "Quem tem acesso aos grupos e canais pagos: cliente (nome), grupo, plano, situacao (pending = convite enviado, active = esta no grupo, left =",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_biolinks",
+      "desc": "Os Bio Links da conta (paginas de links da bio): endereco, se esta no ar, visitas e cliques. Permissao biolinks:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_boas_vindas",
+      "desc": "As mensagens de boas-vindas dos grupos e canais: grupo, bot, se esta ligada, aprovacao automatica de quem pede pra entrar, a mensagem, a mid",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_bots",
+      "desc": "Lista os bots da conta (nome, @, status, token valido ou nao, em quais fluxos esta, numeros) e marca quais estao LIVRES: ativos, com token v",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_clientes",
+      "desc": "Os clientes da conta um a um: nome, bot, quando entrou, ultima interacao, quanto ja gastou, quantas compras, se esta VIP (plano e vencimento",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_conversas",
+      "desc": "As conversas dos clientes com os bots, da mais recente pra mais antiga: cliente (nome), bot, a ultima mensagem, quantas nao lidas, desde qua",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_dominios",
+      "desc": "Os dominios proprios conectados a conta (e os compartilhados da plataforma), com a situacao da conexao e do certificado e pra onde o DNS tem",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_estoques",
+      "desc": "Os produtos de estoque da conta (contas, chaves e codigos a venda) com os numeros de cada um: disponiveis, separados, vendidos e vendas espe",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_fluxos",
+      "desc": "Lista os fluxos da conta (id, nome, modo basico/avancado/ia, status, bots ligados). Permissao fluxos:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_galeria_do_chat",
+      "desc": "As midias da galeria do chat (fotos, videos, audios e arquivos que a equipe deixou prontos), com o id pra mandar em responder_cliente ou ent",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_gateways",
+      "desc": "Os gateways de pagamento da conta: qual e cada um, se esta ativo, a prioridade (1 = principal; se falha ao gerar a cobranca, a SharkBot tent",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_grupos_do_bot",
+      "desc": "Os grupos e canais em que um bot esta, com o que ele pode fazer em cada um: se e administrador, se pode publicar e se pode convidar (o que a",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_itens_do_estoque",
+      "desc": "O CONTEUDO dos itens de um produto de estoque: as contas, chaves ou codigos em si, que sao o que o vendedor vende. Trate como segredo: nao r",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_links",
+      "desc": "Lista os links de redirecionamento e os codigos de venda (id, nome, endereco, ativo ou nao, fluxos, cliques, vendas, receita) e avisa quando",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_postagens",
+      "desc": "As filas de postagens de Meus Grupos: nome, bot, grupo ou canal, situacao (rascunho, publicando, pausada, terminada), intervalo, repeticao (",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_rastreamento",
+      "desc": "Lista os perfis de rastreamento (pixels): plataforma, eventos ligados, fluxos e checkouts ligados, numeros e se esta pausado por credencial ",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_reciclar",
+      "desc": "As configuracoes de Reciclar posts: em supergrupo com topicos, o bot reposta mensagens escolhidas de cada topico (encaminha de novo e apaga ",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_remarketing",
+      "desc": "Lista as campanhas de remarketing (id, nome, tipo basico/n8n, status, fluxos, agenda, totais). Permissao remarketing:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_respostas_rapidas",
+      "desc": "As respostas rapidas que a equipe salvou (titulo e texto), pra reaproveitar o tom e as informacoes da conta. Permissao conversas:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_topicos",
+      "desc": "Os topicos de um supergrupo, com o id de cada um (pra Reciclar posts). Permissao bots:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_vendas",
+      "desc": "As vendas e cobrancas uma a uma (a lista do Financeiro): cliente (nome), bot, fluxo, plano, valor, situacao (paid, pending, expired, refunde",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "listar_webhooks",
+      "desc": "Os webhooks da conta (avisos enviados a sistemas de fora): nome, endereco, eventos, fluxos, se esta ligado e os numeros de envio e de falha.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "mapa_do_fluxo",
+      "desc": "Fotografia agora de um fluxo avancado: quantos leads estao em cada bloco, esperando o que (resposta, clique, pagamento, tempo), quantos trav",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "mapa_do_remarketing",
+      "desc": "Para remarketing do tipo n8n: quantos leads estao em cada bloco da campanha agora. Permissao remarketing:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "marcar_conversa",
+      "desc": "ALTERA A CONTA. Marca uma conversa como lida, nao lida ou respondida (respondida tira da fila de esperando sem mandar mensagem, por exemplo ",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "modelos_de_grupo",
+      "desc": "Os modelos de Montar grupo: estruturas prontas de grupo ou canal (topicos, mensagens fixadas, identidade, quem pode participar). Permissao p",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "numeros_do_fluxo",
+      "desc": "Numeros de um fluxo avancado desde o inicio: quantos leads passaram por cada bloco, quantos pararam nele, total de leads, ativos, pagamentos",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "opcoes_de_cobranca",
+      "desc": "Os gateways que podem cobrar no chat (id, nome, metodo e moeda) e o valor minimo e maximo de uma cobranca. Use antes de cobrar_no_chat. Perm",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "personalizar_biolink",
+      "desc": "ALTERA A CONTA. Preenche e personaliza um Bio Link: perfil, botoes, redes sociais, destaques, aparencia, como aparece ao ser compartilhado e",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "previa_do_modelo",
+      "desc": "Mostra o que um modelo mudaria no grupo, sem aplicar: dados = {botId, chatId, modelo} e os campos opcionais do modelo. Permissao postagens:l",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "previa_do_reenvio_em_massa",
+      "desc": "Quantos clientes receberiam um reenvio de acesso em massa por um bot: os que estao com o acesso em dia, os vencidos e o total. So conta, nao",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "reenviar_acesso",
+      "desc": "ALTERA A CONTA. Reenvia o acesso de UM cliente: o bot cria um convite novo pro grupo ou canal e manda pra ele no privado. Use quando o clien",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "reenviar_acessos_em_massa",
+      "desc": "ALTERA A CONTA. Manda de novo o acesso pra TODOS os clientes de um publico de um bot: cada um recebe no privado uma mensagem com o convite d",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "remover_acesso",
+      "desc": "ALTERA A CONTA. Tira UM cliente do grupo ou canal (o bot remove a pessoa) e marca o acesso como removido. Nao devolve dinheiro nem apaga o c",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "responder_cliente",
+      "desc": "ALTERA A CONTA. Manda uma mensagem pro cliente pelo bot dele, como a equipe faz na aba Conversas: texto, uma midia (enviada com enviar_midia",
+      "readOnly": false,
+      "destructive": false
+    },
+    {
+      "name": "resultado_do_remarketing",
+      "desc": "Resultado de uma campanha: enviados, falhas, bloqueios, PIX gerados, vendas e receita, por disparo. Permissao remarketing:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "resumo_de_vendas",
+      "desc": "Metricas de vendas do periodo: faturamento, vendas, PIX gerados x pagos, conversao, ticket medio, comparacao com o periodo anterior, top bot",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "resumo_dos_acessos",
+      "desc": "Os numeros dos acessos aos grupos, sem nome de ninguem: quantos acessos em cada situacao, os grupos e canais (groupId, nome e quantos acesso",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "situacao_do_reenvio_em_massa",
+      "desc": "O andamento do reenvio de acesso em massa da conta: quantos ja foram enviados e quantos falharam, ou se ha uma pausa antes de poder rodar ou",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "sobre_a_conta",
+      "desc": "Conta e conexao em uso: nome da conta, as areas e permissoes da conexao, se ela altera a conta (alteraAConta) ou so le, fuso e moeda. Se so ",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "totais_de_clientes",
+      "desc": "Quantos clientes (leads) ha em cada publico, pros fluxos escolhidos: todos, quem ja comprou, quem nunca comprou, quem gerou cobranca e nunca",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "vendas_por_dia_da_semana",
+      "desc": "Vendas e faturamento por dia da semana (Brasilia). Periodo: semana, mes ou todo_periodo. Permissao metricas:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "vendas_por_hora",
+      "desc": "Vendas e faturamento por hora do dia (Brasilia), para achar os melhores horarios. Permissao metricas:ler.",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "vendas_por_origem",
+      "desc": "De onde vieram as vendas pagas do periodo: por campanha, fonte de trafego, posicionamento e codigo de venda. Os nomes vem da URL de quem cli",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "ver_conexao_telegram",
+      "desc": "Diz se a conta do Telegram do vendedor esta conectada na SharkBot (tela Conexoes) e qual e (nome, @, desde quando). Com ela conectada, criar",
+      "readOnly": true,
+      "destructive": false
+    },
+    {
+      "name": "verificar_dominio",
+      "desc": "Confere agora se o dominio ja esta apontado e com o certificado emitido. Use depois que o vendedor criar o registro no DNS; a ativacao pode ",
+      "readOnly": true,
+      "destructive": false
+    }
+  ]
+}

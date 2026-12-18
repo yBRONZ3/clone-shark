@@ -1,0 +1,6 @@
+﻿key.local.json
+*.local.json
+_receiver.js
+_save_page.js
+_extract_*.js
+_merge_endpoints.js

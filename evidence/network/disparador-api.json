@@ -1,0 +1,643 @@
+[
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "novas": [],
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]"
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "naoLidas": "[redacted]",
+        "novas": [],
+        "esperando": "[redacted]",
+        "maisAntigaEm": null
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": [],
+        "esperando": "[redacted]"
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/suporte/novidade",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "novidade": false
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "novas": [],
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]"
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      },
+      "success": "[redacted]"
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "novas": [],
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]"
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/montagem/modelos",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": [
+        {
+          "id": "vitrine",
+          "nome": "Vitrine",
+          "descricao": "Separa previa de conteudo e trava o grupo pra so voce postar.",
+          "para": "grupo",
+          "topicos": [
+            {
+              "nome": "Previas",
+              "icone": 16749490,
+              "fixar": "Amostra do que tem no VIP. O conteudo completo fica nos outros topicos."
+            },
+            {
+              "nome": "Fotos",
+              "icone": 16766590,
+              "fixar": ""
+            },
+            {
+              "nome": "Videos",
+              "icone": 13338331,
+              "fixar": ""
+            },
+            {
+              "nome": "Regras",
+              "icone": 16478047,
+              "fixar": "Proibido divulgar, vazar ou revender o conteudo. Quem vazar perde o acesso sem reembolso."
+            },
+            {
+              "nome": "Suporte",
+              "icone": 7322096,
+              "fixar": "Problema com o acesso? Escreva aqui que a gente resolve."
+            }
+          ],
+          "modo": "so_reacoes",
+          "esconderGeral": "[redacted]",
+          "fixada": ""
+        },
+        {
+          "id": "vip-simples",
+          "nome": "VIP simples",
+          "descricao": "Tres topicos e nada mais. Bom pra quem esta comecando.",
+          "para": "grupo",
+          "topicos": [
+            {
+              "nome": "Avisos",
+              "icone": 7322096,
+              "fixar": "Tudo que for importante sai aqui."
+            },
+            {
+              "nome": "Conteudo",
+              "icone": 16749490,
+              "fixar": ""
+            },
+            {
+              "nome": "Suporte",
+              "icone": 9367192,
+              "fixar": ""
+            }
+          ],
+          "modo": "so_reacoes",
+          "esconderGeral": "[redacted]",
+          "fixada": ""
+        },
+        {
+          "id": "canal-previas",
+          "nome": "Canal de previas",
+          "descricao": "Identidade e post fixado com a oferta. Canal nao tem topicos.",
+          "para": "canal",
+          "topicos": null,
+          "modo": "",
+          "esconderGeral": false,
+          "fixada": "Previas liberadas aqui. O conteudo completo esta no VIP - toque no botao abaixo pra entrar."
+        }
+      ]
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/workspace/options/bots",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "bots": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "POST",
+    "u": "/api/vitals",
+    "s": 204,
+    "req": {
+      "a": "computador",
+      "c": "",
+      "m": [
+        {
+          "n": "FCP",
+          "v": 64,
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/montar"
+        },
+        {
+          "n": "INP",
+          "v": 40,
+          "r": "good",
+          "t": "navigate",
+          "p": "/disparador/montar"
+        }
+      ]
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/disparador/broadcasts",
+    "s": 200,
+    "res": {
+      "data": null,
+      "success": "[redacted]"
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "naoLidas": "[redacted]",
+        "novas": [],
+        "esperando": "[redacted]",
+        "maisAntigaEm": null
+      }
+    }
+  },
+  {
+    "m": "POST",
+    "u": "/api/vitals",
+    "s": 204,
+    "req": {
+      "a": "computador",
+      "c": "",
+      "m": [
+        {
+          "n": "LCP",
+          "v": 344,
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/sequencia"
+        },
+        {
+          "n": "FCP",
+          "v": 77,
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/sequencia"
+        },
+        {
+          "n": "CLS",
+          "v": "[redacted]",
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/sequencia"
+        },
+        {
+          "n": "INP",
+          "v": 8,
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/sequencia"
+        }
+      ]
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": [],
+        "esperando": "[redacted]"
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/welcome",
+    "s": 200,
+    "res": {
+      "data": [],
+      "success": "[redacted]"
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/workspace/options/flows",
+    "s": 200,
+    "res": {
+      "data": {
+        "flows": []
+      },
+      "success": "[redacted]"
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/suporte/novidade",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "novidade": false
+    }
+  },
+  {
+    "m": "POST",
+    "u": "/api/vitals",
+    "s": 204,
+    "req": {
+      "a": "computador",
+      "c": "",
+      "m": [
+        {
+          "n": "LCP",
+          "v": 393,
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/bemvindo"
+        },
+        {
+          "n": "FCP",
+          "v": 80,
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/bemvindo"
+        },
+        {
+          "n": "CLS",
+          "v": "[redacted]",
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/bemvindo"
+        },
+        {
+          "n": "INP",
+          "v": 8,
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/bemvindo"
+        }
+      ]
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "naoLidas": "[redacted]",
+        "novas": [],
+        "esperando": "[redacted]",
+        "maisAntigaEm": null
+      }
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/repost",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": null
+    }
+  },
+  {
+    "m": "GET",
+    "u": "/api/conversas/resumo",
+    "s": 200,
+    "res": {
+      "success": "[redacted]",
+      "data": {
+        "esperando": "[redacted]",
+        "maisAntigaEm": null,
+        "naoLidas": "[redacted]",
+        "novas": []
+      }
+    }
+  },
+  {
+    "m": "POST",
+    "u": "/api/vitals",
+    "s": 204,
+    "req": {
+      "a": "computador",
+      "c": "",
+      "m": [
+        {
+          "n": "LCP",
+          "v": 328,
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/repost"
+        },
+        {
+          "n": "FCP",
+          "v": 52,
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/repost"
+        },
+        {
+          "n": "CLS",
+          "v": "[redacted]",
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/repost"
+        },
+        {
+          "n": "INP",
+          "v": 8,
+          "r": "good",
+          "t": "soft-navigation",
+          "p": "/disparador/repost"
+        }
+      ]
+    }
+  }
+]

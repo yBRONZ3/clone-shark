@@ -1,0 +1,8 @@
+{
+  "name": "mapa_do_painel",
+  "status": 200,
+  "error": {
+    "code": -32602,
+    "message": "unknown tool \"mapa_do_painel\""
+  }
+}

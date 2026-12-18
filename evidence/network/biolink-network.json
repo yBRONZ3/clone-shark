@@ -1,0 +1,1283 @@
+{
+  "route": "/integracoes/biolink",
+  "source": "tool_27b1b27da0012cE9ugjJ3n5BY2",
+  "totalExchanges": 65,
+  "relevant": [
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/integracoes/biolink",
+      "query": "",
+      "status": 200,
+      "resourceType": "Document",
+      "requestHeaders": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/manifest.webmanifest",
+      "query": "",
+      "status": 200,
+      "resourceType": "Manifest",
+      "requestHeaders": {
+        "accept": "*/*"
+      },
+      "responseHeaders": {
+        "content-type": "application/manifest+json",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "id": "string(len=13)",
+        "name": "string(len=46)",
+        "short_name": "string(len=9)",
+        "description": "string(len=65)",
+        "start_url": "string(len=10)",
+        "scope": "string(len=1)",
+        "display": "string(len=10)",
+        "background_color": "string(len=7)",
+        "theme_color": "string(len=7)",
+        "prefer_related_applications": "string(len=10)",
+        "icons": {
+          "type": "array",
+          "items": {
+            "src": "string(len=17)",
+            "sizes": "string(len=7)",
+            "type": "string(len=9)",
+            "purpose": "string(len=3)"
+          },
+          "len": 4
+        },
+        "categories": {
+          "type": "array",
+          "items": "string(len=8)",
+          "len": 2
+        },
+        "lang": "string(len=5)",
+        "dir": "string(len=3)"
+      },
+      "responseBodyMasked": {
+        "id": "shark-bot-pwa",
+        "name": "Shark Bot - Automatize suas vendas no Telegram",
+        "short_name": "Shark Bot",
+        "description": "Acompanhe vendas, bots e sua operação da Shark Bot em tempo real.",
+        "start_url": "/dashboard",
+        "scope": "/",
+        "display": "standalone",
+        "background_color": "#050505",
+        "theme_color": "#050505",
+        "prefer_related_applications": "[redacted]",
+        "icons": [
+          {
+            "src": "/pwa/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          "...(+3 items)"
+        ],
+        "categories": [
+          "business",
+          "...(+1 items)"
+        ],
+        "lang": "pt-BR",
+        "dir": "ltr"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/team/workspaces",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "workspaces": {
+            "type": "array",
+            "items": {
+              "ownerId": "[REDACTED:ownerId]",
+              "name": "string(len=9)",
+              "active": "string(len=10)",
+              "isOwner": "string(len=10)",
+              "role": "string(len=5)",
+              "permissions": {
+                "type": "array",
+                "items": "string(len=11)",
+                "len": 1
+              },
+              "scopes": {},
+              "email": "[REDACTED:email]",
+              "avatar": null
+            },
+            "len": 1
+          },
+          "activeOwnerId": "[REDACTED:activeOwnerId]"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "workspaces": [
+            {
+              "ownerId": "[REDACTED:ownerId]",
+              "name": "Isa Paiva",
+              "active": "[redacted]",
+              "isOwner": "[redacted]",
+              "role": "owner",
+              "permissions": [
+                "team.manage"
+              ],
+              "scopes": {},
+              "email": "[REDACTED:email]",
+              "avatar": null
+            }
+          ],
+          "activeOwnerId": "[REDACTED:activeOwnerId]"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/awards",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "milestones": {
+            "type": "array",
+            "items": {
+              "id": "string(len=3)",
+              "value": "number(int)",
+              "eligible": "string(len=10)",
+              "hasLink": "string(len=10)"
+            },
+            "len": 4
+          },
+          "revenue": "string(len=10)",
+          "hasPending": "string(len=10)",
+          "isExcluded": "string(len=10)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "milestones": [
+            {
+              "id": "10k",
+              "value": 10000,
+              "eligible": "[redacted]",
+              "hasLink": "[redacted]"
+            },
+            "...(+3 items)"
+          ],
+          "revenue": "[redacted]",
+          "hasPending": "[redacted]",
+          "isExcluded": "[redacted]"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/notifications",
+      "query": "limit=50",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "notifications": {
+            "type": "array",
+            "items": {
+              "_id": "string(len=24)",
+              "userId": "string(len=3)",
+              "title": "string(len=24)",
+              "message": "string(len=84)",
+              "type": "string(len=12)",
+              "isRead": "string(len=10)",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "string(len=24)",
+              "metadata": null,
+              "createdAt": "string(len=24)",
+              "updatedAt": "string(len=24)"
+            },
+            "len": 8
+          },
+          "unreadCount": "number(int)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "notifications": [
+            {
+              "_id": "6ada8b6f7c604603ef9227bc",
+              "userId": "all",
+              "title": "10 ingresos shark summit",
+              "message": "Chama o Rurik no whatsapp com a palavra SHARKNOTOPO. E ganhe 1 ingresso shark summit",
+              "type": "announcement",
+              "isRead": "[redacted]",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "6950ae08f0d911d6cc0d4c8f",
+              "metadata": null,
+              "createdAt": "2026-10-22T22:17:19.072Z",
+              "updatedAt": "2026-10-22T22:17:19.072Z"
+            },
+            "...(+7 items)"
+          ],
+          "unreadCount": 8
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/auth/me",
+      "query": "_v=4",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "billing": {
+            "nextLevel": "string(len=13)",
+            "target": "number(int)",
+            "progress": "string(len=10)",
+            "isAuthorizedForTools": "string(len=10)",
+            "canView": "string(len=10)",
+            "totalRevenue": "string(len=10)",
+            "level": "string(len=9)"
+          },
+          "user": {
+            "name": "string(len=9)",
+            "createdAt": "string(len=24)",
+            "canManagedBots": "string(len=10)",
+            "usaWalletEnabled": "[REDACTED:usaWalletEnabled]",
+            "email": "[REDACTED:email]",
+            "isActive": "string(len=10)",
+            "isFrozen": "string(len=10)",
+            "stripeWalletEnabled": "[REDACTED:stripeWalletEnabled]",
+            "stats": {
+              "totalRevenue": "string(len=10)",
+              "totalBots": "string(len=10)",
+              "totalLeads": "string(len=10)",
+              "totalPayments": "string(len=10)"
+            },
+            "avatar": null,
+            "role": "string(len=4)",
+            "isAffiliate": "string(len=10)",
+            "trafficStarsEnabled": "string(len=10)",
+            "sharkGlobalBloqueio": null,
+            "id": "string(len=24)",
+            "nickname": "string(len=6)",
+            "avatarIsGif": "string(len=10)",
+            "frozenReason": "string(len=0)",
+            "transactionFee": "number(float)",
+            "gatewayPremiumFee": "number(float)"
+          },
+          "actor": {
+            "aoVivoLiberado": "string(len=10)",
+            "avatar": null,
+            "role": "string(len=4)",
+            "is2FAEnabled": "string(len=10)",
+            "createdAt": "string(len=24)",
+            "retrospectivaLiberada": "string(len=10)",
+            "conexoesLiberado": "string(len=10)",
+            "id": "string(len=24)",
+            "name": "string(len=9)",
+            "nickname": "string(len=6)",
+            "hasWithdrawPin": "string(len=10)",
+            "apiLiberada": "string(len=10)",
+            "perguntarComoConheceu": "string(len=10)",
+            "email": "[REDACTED:email]",
+            "suporteLiberado": "string(len=10)",
+            "conversasLiberado": "string(len=10)"
+          },
+          "workspace": {
+            "permissions": {
+              "type": "array",
+              "items": "string(len=11)",
+              "len": 1
+            },
+            "scopes": {},
+            "permissionVersion": "string(len=10)",
+            "ownerId": "[REDACTED:ownerId]",
+            "name": "string(len=9)",
+            "email": "[REDACTED:email]",
+            "isOwner": "string(len=10)",
+            "role": "string(len=5)"
+          }
+        },
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "data": {
+          "billing": {
+            "nextLevel": "Intermediário",
+            "target": 10000,
+            "progress": "[redacted]",
+            "isAuthorizedForTools": "[redacted]",
+            "canView": "[redacted]",
+            "totalRevenue": "[redacted]",
+            "level": "Iniciante"
+          },
+          "user": {
+            "name": "Isa Paiva",
+            "createdAt": "2026-12-15T15:34:24.364Z",
+            "canManagedBots": "[redacted]",
+            "usaWalletEnabled": "[REDACTED:usaWalletEnabled]",
+            "email": "[REDACTED:email]",
+            "isActive": "[redacted]",
+            "isFrozen": "[redacted]",
+            "stripeWalletEnabled": "[REDACTED:stripeWalletEnabled]",
+            "stats": {
+              "totalRevenue": "[redacted]",
+              "totalBots": "[redacted]",
+              "totalLeads": "[redacted]",
+              "totalPayments": "[redacted]"
+            },
+            "avatar": null,
+            "role": "user",
+            "isAffiliate": "[redacted]",
+            "trafficStarsEnabled": "[redacted]",
+            "sharkGlobalBloqueio": null,
+            "id": "6b215e00e06f93f728b17353",
+            "nickname": "apollo",
+            "avatarIsGif": "[redacted]",
+            "frozenReason": "",
+            "transactionFee": 0.5,
+            "gatewayPremiumFee": 0.5
+          },
+          "actor": {
+            "aoVivoLiberado": "[redacted]",
+            "avatar": null,
+            "role": "user",
+            "is2FAEnabled": "[redacted]",
+            "createdAt": "2026-12-15T15:34:24.364Z",
+            "retrospectivaLiberada": "[redacted]",
+            "conexoesLiberado": "[redacted]",
+            "id": "6b215e00e06f93f728b17353",
+            "name": "Isa Paiva",
+            "nickname": "apollo",
+            "hasWithdrawPin": "[redacted]",
+            "apiLiberada": "[redacted]",
+            "perguntarComoConheceu": "[redacted]",
+            "email": "[REDACTED:email]",
+            "suporteLiberado": "[redacted]",
+            "conversasLiberado": "[redacted]"
+          },
+          "workspace": {
+            "permissions": [
+              "team.manage"
+            ],
+            "scopes": {},
+            "permissionVersion": "[redacted]",
+            "ownerId": "[REDACTED:ownerId]",
+            "name": "Isa Paiva",
+            "email": "[REDACTED:email]",
+            "isOwner": "[redacted]",
+            "role": "owner"
+          }
+        },
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/auth/accounts",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "accounts": {
+            "type": "array",
+            "items": {
+              "isActive": "string(len=10)",
+              "isValid": "string(len=10)",
+              "index": "string(len=10)",
+              "userId": "string(len=24)",
+              "name": "string(len=9)",
+              "email": "[REDACTED:email]",
+              "avatar": "string(len=0)"
+            },
+            "len": 1
+          },
+          "activeAccountIndex": "string(len=10)",
+          "currentUser": {
+            "email": "[REDACTED:email]",
+            "role": "string(len=4)",
+            "userId": "string(len=24)"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "accounts": [
+            {
+              "isActive": "[redacted]",
+              "isValid": "[redacted]",
+              "index": "[redacted]",
+              "userId": "6b215e00e06f93f728b17353",
+              "name": "Isa Paiva",
+              "email": "[REDACTED:email]",
+              "avatar": ""
+            }
+          ],
+          "activeAccountIndex": "[redacted]",
+          "currentUser": {
+            "email": "[REDACTED:email]",
+            "role": "user",
+            "userId": "6b215e00e06f93f728b17353"
+          }
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/pendencias/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "total": "string(len=10)",
+          "criticas": "string(len=10)"
+        },
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "data": {
+          "total": "[redacted]",
+          "criticas": "[redacted]"
+        },
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/avisos/pendentes",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "type": "array",
+          "items": "empty"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": []
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=0-PBw-WmeqBiu2Fd",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=0-PBw-WmeqBiu2Fd",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "POST",
+      "urlPath": "/cdn-cgi/rum",
+      "query": "",
+      "status": 204,
+      "resourceType": "XHR",
+      "requestHeaders": {
+        "accept": "*/*",
+        "content-type": "application/json",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/plain",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": {
+        "startTime": "number(int)",
+        "pageloadId": "string(len=36)",
+        "eventType": "number(int)",
+        "nt": "string(len=8)",
+        "location": "string(len=43)",
+        "versions": {
+          "fl": "string(len=9)",
+          "js": "string(len=9)",
+          "timings": "number(int)"
+        },
+        "bi": {
+          "be": "string(len=5)",
+          "bev": "string(len=3)",
+          "bv": "string(len=3)",
+          "ov": "string(len=2)"
+        },
+        "memory": {
+          "totalJSHeapSize": "number(int)",
+          "usedJSHeapSize": "number(int)",
+          "jsHeapSizeLimit": "number(int)"
+        },
+        "firstPaint": "number(int)",
+        "firstContentfulPaint": "number(int)",
+        "timingsV2": {
+          "nextHopProtocol": "string(len=2)",
+          "domainLookupStart": "[REDACTED:domainLookupStart]",
+          "domainLookupEnd": "[REDACTED:domainLookupEnd]",
+          "connectStart": "number(int)",
+          "connectEnd": "number(int)",
+          "secureConnectionStart": "number(int)",
+          "requestStart": "number(int)",
+          "responseStart": "number(int)",
+          "responseEnd": "number(int)",
+          "domInteractive": "number(int)",
+          "domComplete": "number(int)",
+          "loadEventStart": "number(int)",
+          "loadEventEnd": "number(int)",
+          "finalResponseHeadersStart": "number(int)",
+          "firstInterimResponseStart": "string(len=10)",
+          "transferSize": "number(int)",
+          "decodedBodySize": "number(int)"
+        },
+        "siteToken": "[REDACTED:siteToken]",
+        "st": "number(int)"
+      },
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": "",
+      "requestBodyMasked": {
+        "startTime": "[REDACTED:number]",
+        "pageloadId": "18ebd07e-ffbf-42fc-b7b5-12e9f101c90a",
+        "eventType": 1,
+        "nt": "navigate",
+        "location": "https://sharkbot.com.br/integracoes/biolink",
+        "versions": {
+          "fl": "2024.11.0",
+          "js": "2026.10.1",
+          "timings": 2
+        },
+        "bi": {
+          "be": "Blink",
+          "bev": "159",
+          "bv": "159",
+          "ov": "11"
+        },
+        "memory": {
+          "totalJSHeapSize": "[REDACTED:number]",
+          "usedJSHeapSize": "[REDACTED:number]",
+          "jsHeapSizeLimit": "[REDACTED:number]"
+        },
+        "firstPaint": 324,
+        "firstContentfulPaint": 324,
+        "timingsV2": {
+          "nextHopProtocol": "h3",
+          "domainLookupStart": "[REDACTED:domainLookupStart]",
+          "domainLookupEnd": "[REDACTED:domainLookupEnd]",
+          "connectStart": 2,
+          "connectEnd": 2,
+          "secureConnectionStart": 2,
+          "requestStart": 8,
+          "responseStart": 242,
+          "responseEnd": 266,
+          "domInteractive": 313,
+          "domComplete": 362,
+          "loadEventStart": 362,
+          "loadEventEnd": 362,
+          "finalResponseHeadersStart": 242,
+          "firstInterimResponseStart": "[redacted]",
+          "transferSize": 12740,
+          "decodedBodySize": 70539
+        },
+        "siteToken": "[REDACTED:siteToken]",
+        "st": 2
+      }
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/biolinks",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "type": "array",
+          "items": "empty"
+        },
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "data": [],
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/custom-domains",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "isConfigured": "string(len=10)",
+        "success": "string(len=10)",
+        "domains": {
+          "type": "array",
+          "items": {
+            "_id": "string(len=24)",
+            "ownerId": "[REDACTED:ownerId]",
+            "domain": "[REDACTED:domain]",
+            "cloudflareHostnameId": "[REDACTED:cloudflareHostnameId]",
+            "status": "string(len=6)",
+            "sslStatus": "string(len=6)",
+            "validationMethod": "string(len=5)",
+            "validationTarget": "[REDACTED:validationTarget]",
+            "validationErrors": null,
+            "isGlobal": "string(len=10)",
+            "createdAt": "string(len=24)",
+            "updatedAt": "string(len=24)",
+            "verifiedAt": "string(len=24)"
+          },
+          "len": 4
+        },
+        "fallbackOrigin": "[REDACTED:fallbackOrigin]"
+      },
+      "responseBodyMasked": {
+        "isConfigured": "[redacted]",
+        "success": "[redacted]",
+        "domains": [
+          {
+            "_id": "699a992d77529e07ff8d9ce6",
+            "ownerId": "[REDACTED:ownerId]",
+            "domain": "[REDACTED:domain]",
+            "cloudflareHostnameId": "[REDACTED:cloudflareHostnameId]",
+            "status": "active",
+            "sslStatus": "active",
+            "validationMethod": "cname",
+            "validationTarget": "[REDACTED:validationTarget]",
+            "validationErrors": null,
+            "isGlobal": "[redacted]",
+            "createdAt": "2026-02-22T05:50:37.576Z",
+            "updatedAt": "2026-02-22T05:52:24.095Z",
+            "verifiedAt": "2026-02-22T06:16:54.174Z"
+          },
+          "[REDACTED:domains]"
+        ],
+        "fallbackOrigin": "[REDACTED:fallbackOrigin]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/pwa/icon-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/users/personalization",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "effectiveAvatar": "string(len=0)",
+          "avatarIsGif": "string(len=10)",
+          "uploadedAvatar": "string(len=0)",
+          "profileAvatars": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=14)",
+              "description": "string(len=31)",
+              "asset": "string(len=33)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 10
+          },
+          "notificationIcons": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=8)",
+              "description": "string(len=23)",
+              "asset": "string(len=39)",
+              "asset512": "string(len=39)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 7
+          },
+          "totalRevenue": "string(len=10)",
+          "profileAvatarPreset": "string(len=0)",
+          "uploadedAvatarIsGif": "string(len=10)",
+          "notificationIcon": "string(len=7)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "effectiveAvatar": "",
+          "avatarIsGif": "[redacted]",
+          "uploadedAvatar": "",
+          "profileAvatars": [
+            {
+              "id": "classic",
+              "name": "Shark Clássico",
+              "description": "A identidade original da Shark.",
+              "asset": "/pwa/profile-avatars/classic.webp",
+              "minimumRevenue": "[redacted]",
+              "unlocked": "[redacted]",
+              "remaining": "[redacted]"
+            },
+            "...(+9 items)"
+          ],
+          "notificationIcons": [
+            {
+              "id": "classic",
+              "name": "Clássico",
+              "description": "Azul oficial Shark Bot.",
+              "asset": "/pwa/notification-icons/classic-192.png",
+              "asset512": "/pwa/notification-icons/classic-512.png",
+              "minimumRevenue": "[redacted]",
+              "unlocked": "[redacted]",
+              "remaining": "[redacted]"
+            },
+            "...(+6 items)"
+          ],
+          "totalRevenue": "[redacted]",
+          "profileAvatarPreset": "",
+          "uploadedAvatarIsGif": "[redacted]",
+          "notificationIcon": "classic"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "esperando": "string(len=10)",
+          "maisAntigaEm": null,
+          "naoLidas": "string(len=10)",
+          "novas": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "esperando": "[redacted]",
+          "maisAntigaEm": null,
+          "naoLidas": "[redacted]",
+          "novas": []
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "novidade": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "novidade": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=Mn1l1abAHNGBSSKD",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=FJtEm49vNgDKSF8y",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=0-PBw-WmeqBiu2Fd",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=0-PBw-WmeqBiu2Fd",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/users/pwa-manifest.webmanifest",
+      "query": "theme=classic&v=2",
+      "status": 200,
+      "resourceType": "Manifest",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/manifest+json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "id": "string(len=14)",
+        "name": "string(len=46)",
+        "short_name": "string(len=9)",
+        "description": "string(len=65)",
+        "start_url": "string(len=10)",
+        "scope": "string(len=1)",
+        "display": "string(len=10)",
+        "background_color": "string(len=7)",
+        "theme_color": "string(len=7)",
+        "prefer_related_applications": "string(len=10)",
+        "icons": {
+          "type": "array",
+          "items": {
+            "src": "string(len=39)",
+            "sizes": "string(len=7)",
+            "type": "string(len=9)",
+            "purpose": "string(len=3)"
+          },
+          "len": 2
+        },
+        "categories": {
+          "type": "array",
+          "items": "string(len=8)",
+          "len": 2
+        },
+        "lang": "string(len=5)",
+        "dir": "string(len=3)"
+      },
+      "responseBodyMasked": {
+        "id": "/shark-bot-pwa",
+        "name": "Shark Bot - Automatize suas vendas no Telegram",
+        "short_name": "Shark Bot",
+        "description": "Acompanhe vendas, bots e sua operação da Shark Bot em tempo real.",
+        "start_url": "/dashboard",
+        "scope": "/",
+        "display": "standalone",
+        "background_color": "#050505",
+        "theme_color": "#050505",
+        "prefer_related_applications": "[redacted]",
+        "icons": [
+          {
+            "src": "/pwa/notification-icons/classic-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          "...(+1 items)"
+        ],
+        "categories": [
+          "business",
+          "...(+1 items)"
+        ],
+        "lang": "pt-BR",
+        "dir": "ltr"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=z5Q6kKjBM1xBnTzR",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=8XGZcfUmnUyOKdn2",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-192.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/pwa/notification-icons/classic-512.png",
+      "query": "",
+      "status": 200,
+      "resourceType": "Other",
+      "requestHeaders": {
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/integracoes/biolink",
+      "method": "GET",
+      "urlPath": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED:cookie]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "naoLidas": "string(len=10)",
+          "novas": {
+            "type": "array",
+            "items": "empty"
+          },
+          "esperando": "string(len=10)",
+          "maisAntigaEm": null
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "naoLidas": "[redacted]",
+          "novas": [],
+          "esperando": "[redacted]",
+          "maisAntigaEm": null
+        }
+      },
+      "notes": ""
+    }
+  ]
+}

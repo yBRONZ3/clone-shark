@@ -1,0 +1,44 @@
+{
+  "route": "/integracoes/webhooks",
+  "capturedAt": "2026-12-15",
+  "url": "https://sharkbot.com.br/integracoes/webhooks",
+  "title": "Shark Bot - Bot de Vendas no Telegram com PIX Automático",
+  "h1": "Webhooks",
+  "subtitle": "Receba notificações em tempo real sobre eventos do seu bot",
+  "actions": [
+    {"label": "Novo Webhook", "type": "button", "disabled": false, "observed": true}
+  ],
+  "statsCards": [
+    {"label": "WEBHOOKS ATIVOS", "value": "0", "observed": true},
+    {"label": "FLUXOS MONITORADOS", "value": "0", "observed": true},
+    {"label": "TOTAL ENVIADOS", "value": "0", "observed": true}
+  ],
+  "infoBanner": {
+    "text": "Webhooks seguros enviam eventos para sua URL com assinatura HMAC-SHA256. Apenas URLs HTTPS são aceitas. Webhooks são desativados automaticamente após 5 falhas consecutivas.",
+    "observed": true
+  },
+  "accordion": [
+    {
+      "label": "Exemplo de Payload",
+      "description": "Veja o que seu servidor irá receber",
+      "expandedContentObserved": false,
+      "note": "[NAO OBSERVADO] Conteúdo do exemplo não expandido no DOM; clique evitado por política read-only conservadora (sem necessidade funcional)."
+    }
+  ],
+  "emptyState": {
+    "title": "Nenhum webhook configurado",
+    "description": "Configure seu primeiro webhook para receber notificações de eventos em tempo real",
+    "cta": "Criar Webhook",
+    "observed": true
+  },
+  "inputsVisible": [],
+  "tables": [],
+  "notes": [
+    "[OBSERVADO] Página de listagem/gestão de webhooks com estado vazio.",
+    "[OBSERVADO] Segurança comunicada na UI: HMAC-SHA256, apenas HTTPS, desativação automática após 5 falhas consecutivas.",
+    "[OBSERVADO] Nenhuma URL de webhook exibida na listagem (estado vazio).",
+    "[NAO OBSERVADO] Modal/form de criação/edição (não clicado em 'Novo Webhook'/'Criar Webhook').",
+    "[NAO OBSERVADO] Estrutura do payload de exemplo na UI (acordeão não expandido). Shape de exemplo disponível via GET /api/webhooks/events (capturado em rede, mascarado).",
+    "[OBSERVADO] Nenhum segredo/token exposto na UI."
+  ]
+}

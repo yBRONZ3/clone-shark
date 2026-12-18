@@ -1,0 +1,960 @@
+{
+  "route": "/disparador",
+  "source": "tool_27b28f70c001bB64ek2Lwxs4KF",
+  "totalExchanges": 59,
+  "relevant": [
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/disparador",
+      "query": "",
+      "status": 200,
+      "resourceType": "Document",
+      "requestHeaders": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/disparador",
+      "method": "POST",
+      "urlPath": "/cdn-cgi/rum",
+      "query": "",
+      "status": 204,
+      "resourceType": "XHR",
+      "requestHeaders": {
+        "accept": "*/*",
+        "content-type": "application/json",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "text/plain",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": {
+        "startTime": "number(int)",
+        "pageloadId": "string(len=36)",
+        "eventType": "number(int)",
+        "nt": "string(len=8)",
+        "location": "string(len=34)",
+        "versions": {
+          "fl": "string(len=9)",
+          "js": "string(len=9)",
+          "timings": "number(int)"
+        },
+        "bi": {
+          "be": "string(len=5)",
+          "bev": "string(len=3)",
+          "bv": "string(len=3)",
+          "ov": "string(len=2)"
+        },
+        "memory": {
+          "totalJSHeapSize": "number(int)",
+          "usedJSHeapSize": "number(int)",
+          "jsHeapSizeLimit": "number(int)"
+        },
+        "firstPaint": "number(int)",
+        "firstContentfulPaint": "string(len=10)",
+        "timingsV2": {
+          "nextHopProtocol": "string(len=2)",
+          "domainLookupStart": "number(int)",
+          "domainLookupEnd": "number(int)",
+          "connectStart": "number(int)",
+          "connectEnd": "number(int)",
+          "secureConnectionStart": "number(int)",
+          "requestStart": "number(int)",
+          "responseStart": "number(int)",
+          "responseEnd": "number(int)",
+          "domInteractive": "number(int)",
+          "domComplete": "number(int)",
+          "loadEventStart": "number(int)",
+          "loadEventEnd": "number(int)",
+          "finalResponseHeadersStart": "number(int)",
+          "firstInterimResponseStart": "string(len=10)",
+          "transferSize": "number(int)",
+          "decodedBodySize": "number(int)"
+        },
+        "siteToken": "string(len=10)",
+        "st": "number(int)"
+      },
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": "",
+      "requestBodyMasked": {
+        "startTime": "[REDACTED:number]",
+        "pageloadId": "e1e998c9-b72d-4d3c-b79c-d8f4cc295b44",
+        "eventType": 1,
+        "nt": "navigate",
+        "location": "https://sharkbot.com.br/disparador",
+        "versions": {
+          "fl": "2024.11.0",
+          "js": "2026.10.1",
+          "timings": 2
+        },
+        "bi": {
+          "be": "Blink",
+          "bev": "159",
+          "bv": "159",
+          "ov": "11"
+        },
+        "memory": {
+          "totalJSHeapSize": "[REDACTED:number]",
+          "usedJSHeapSize": "[REDACTED:number]",
+          "jsHeapSizeLimit": "[REDACTED:number]"
+        },
+        "firstPaint": 464,
+        "firstContentfulPaint": "[redacted]",
+        "timingsV2": {
+          "nextHopProtocol": "h3",
+          "domainLookupStart": 5,
+          "domainLookupEnd": 125,
+          "connectStart": 125,
+          "connectEnd": 183,
+          "secureConnectionStart": 125,
+          "requestStart": 126,
+          "responseStart": 365,
+          "responseEnd": 423,
+          "domInteractive": 430,
+          "domComplete": 496,
+          "loadEventStart": 496,
+          "loadEventEnd": 496,
+          "finalResponseHeadersStart": 365,
+          "firstInterimResponseStart": "[redacted]",
+          "transferSize": 13655,
+          "decodedBodySize": 70304
+        },
+        "siteToken": "[REDACTED]",
+        "st": 2
+      }
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/team/workspaces",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "workspaces": {
+            "type": "array",
+            "items": {
+              "role": "string(len=5)",
+              "permissions": {
+                "type": "array",
+                "items": "string(len=11)",
+                "len": 1
+              },
+              "scopes": {},
+              "ownerId": "string(len=24)",
+              "avatar": null,
+              "active": "string(len=10)",
+              "name": "string(len=9)",
+              "email": "string(len=23)",
+              "isOwner": "string(len=10)"
+            },
+            "len": 1
+          },
+          "activeOwnerId": "string(len=24)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "workspaces": [
+            {
+              "role": "owner",
+              "permissions": [
+                "team.manage"
+              ],
+              "scopes": {},
+              "ownerId": "6b215e00e06f93f728b17353",
+              "avatar": null,
+              "active": "[redacted]",
+              "name": "Isa Paiva",
+              "email": "[REDACTED]",
+              "isOwner": "[redacted]"
+            }
+          ],
+          "activeOwnerId": "6b215e00e06f93f728b17353"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/awards",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "revenue": "string(len=10)",
+          "hasPending": "string(len=10)",
+          "isExcluded": "string(len=10)",
+          "milestones": {
+            "type": "array",
+            "items": {
+              "id": "string(len=3)",
+              "value": "number(int)",
+              "eligible": "string(len=10)",
+              "hasLink": "string(len=10)"
+            },
+            "len": 4
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "revenue": "[redacted]",
+          "hasPending": "[redacted]",
+          "isExcluded": "[redacted]",
+          "milestones": [
+            {
+              "id": "10k",
+              "value": 10000,
+              "eligible": "[redacted]",
+              "hasLink": "[redacted]"
+            },
+            "...(+3 items)"
+          ]
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/notifications",
+      "query": "limit=50",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "unreadCount": "number(int)",
+          "notifications": {
+            "type": "array",
+            "items": {
+              "_id": "string(len=24)",
+              "userId": "string(len=3)",
+              "title": "string(len=24)",
+              "message": "string(len=84)",
+              "type": "string(len=12)",
+              "isRead": "string(len=10)",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "string(len=24)",
+              "metadata": null,
+              "createdAt": "string(len=24)",
+              "updatedAt": "string(len=24)"
+            },
+            "len": 8
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "unreadCount": 8,
+          "notifications": [
+            {
+              "_id": "6ada8b6f7c604603ef9227bc",
+              "userId": "all",
+              "title": "10 ingresos shark summit",
+              "message": "Chama o Rurik no whatsapp com a palavra SHARKNOTOPO. E ganhe 1 ingresso shark summit",
+              "type": "announcement",
+              "isRead": "[redacted]",
+              "readAt": null,
+              "readBy": null,
+              "createdBy": "6950ae08f0d911d6cc0d4c8f",
+              "metadata": null,
+              "createdAt": "2026-10-22T22:17:19.072Z",
+              "updatedAt": "2026-10-22T22:17:19.072Z"
+            },
+            "...(+7 items)"
+          ]
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/auth/me",
+      "query": "_v=4",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "data": {
+          "actor": {
+            "id": "string(len=24)",
+            "nickname": "string(len=6)",
+            "is2FAEnabled": "string(len=10)",
+            "suporteLiberado": "string(len=10)",
+            "conexoesLiberado": "string(len=10)",
+            "apiLiberada": "string(len=10)",
+            "perguntarComoConheceu": "string(len=10)",
+            "createdAt": "string(len=24)",
+            "email": "string(len=23)",
+            "name": "string(len=9)",
+            "aoVivoLiberado": "string(len=10)",
+            "retrospectivaLiberada": "string(len=10)",
+            "avatar": null,
+            "role": "string(len=4)",
+            "hasWithdrawPin": "string(len=10)",
+            "conversasLiberado": "string(len=10)"
+          },
+          "workspace": {
+            "permissions": {
+              "type": "array",
+              "items": "string(len=11)",
+              "len": 1
+            },
+            "scopes": {},
+            "permissionVersion": "string(len=10)",
+            "ownerId": "string(len=24)",
+            "name": "string(len=9)",
+            "email": "string(len=23)",
+            "isOwner": "string(len=10)",
+            "role": "string(len=5)"
+          },
+          "billing": {
+            "level": "string(len=9)",
+            "nextLevel": "string(len=13)",
+            "target": "number(int)",
+            "progress": "string(len=10)",
+            "isAuthorizedForTools": "string(len=10)",
+            "canView": "string(len=10)",
+            "totalRevenue": "string(len=10)"
+          },
+          "user": {
+            "transactionFee": "number(float)",
+            "gatewayPremiumFee": "number(float)",
+            "canManagedBots": "string(len=10)",
+            "trafficStarsEnabled": "string(len=10)",
+            "id": "string(len=24)",
+            "sharkGlobalBloqueio": null,
+            "stats": {
+              "totalRevenue": "string(len=10)",
+              "totalBots": "string(len=10)",
+              "totalLeads": "string(len=10)",
+              "totalPayments": "string(len=10)"
+            },
+            "email": "string(len=23)",
+            "isFrozen": "string(len=10)",
+            "stripeWalletEnabled": "string(len=10)",
+            "usaWalletEnabled": "string(len=10)",
+            "name": "string(len=9)",
+            "nickname": "string(len=6)",
+            "avatar": null,
+            "avatarIsGif": "string(len=10)",
+            "role": "string(len=4)",
+            "isActive": "string(len=10)",
+            "frozenReason": "string(len=0)",
+            "isAffiliate": "string(len=10)",
+            "createdAt": "string(len=24)"
+          }
+        },
+        "success": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "data": {
+          "actor": {
+            "id": "6b215e00e06f93f728b17353",
+            "nickname": "apollo",
+            "is2FAEnabled": "[redacted]",
+            "suporteLiberado": "[redacted]",
+            "conexoesLiberado": "[redacted]",
+            "apiLiberada": "[redacted]",
+            "perguntarComoConheceu": "[redacted]",
+            "createdAt": "2026-12-15T15:34:24.364Z",
+            "email": "[REDACTED]",
+            "name": "Isa Paiva",
+            "aoVivoLiberado": "[redacted]",
+            "retrospectivaLiberada": "[redacted]",
+            "avatar": null,
+            "role": "user",
+            "hasWithdrawPin": "[redacted]",
+            "conversasLiberado": "[redacted]"
+          },
+          "workspace": {
+            "permissions": [
+              "team.manage"
+            ],
+            "scopes": {},
+            "permissionVersion": "[redacted]",
+            "ownerId": "6b215e00e06f93f728b17353",
+            "name": "Isa Paiva",
+            "email": "[REDACTED]",
+            "isOwner": "[redacted]",
+            "role": "owner"
+          },
+          "billing": {
+            "level": "Iniciante",
+            "nextLevel": "Intermediário",
+            "target": 10000,
+            "progress": "[redacted]",
+            "isAuthorizedForTools": "[redacted]",
+            "canView": "[redacted]",
+            "totalRevenue": "[redacted]"
+          },
+          "user": {
+            "transactionFee": 0.5,
+            "gatewayPremiumFee": 0.5,
+            "canManagedBots": "[redacted]",
+            "trafficStarsEnabled": "[redacted]",
+            "id": "6b215e00e06f93f728b17353",
+            "sharkGlobalBloqueio": null,
+            "stats": {
+              "totalRevenue": "[redacted]",
+              "totalBots": "[redacted]",
+              "totalLeads": "[redacted]",
+              "totalPayments": "[redacted]"
+            },
+            "email": "[REDACTED]",
+            "isFrozen": "[redacted]",
+            "stripeWalletEnabled": "[REDACTED]",
+            "usaWalletEnabled": "[REDACTED]",
+            "name": "Isa Paiva",
+            "nickname": "apollo",
+            "avatar": null,
+            "avatarIsGif": "[redacted]",
+            "role": "user",
+            "isActive": "[redacted]",
+            "frozenReason": "",
+            "isAffiliate": "[redacted]",
+            "createdAt": "2026-12-15T15:34:24.364Z"
+          }
+        },
+        "success": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/auth/accounts",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "activeAccountIndex": "string(len=10)",
+          "currentUser": {
+            "email": "string(len=23)",
+            "role": "string(len=4)",
+            "userId": "string(len=24)"
+          },
+          "accounts": {
+            "type": "array",
+            "items": {
+              "isActive": "string(len=10)",
+              "isValid": "string(len=10)",
+              "index": "string(len=10)",
+              "userId": "string(len=24)",
+              "name": "string(len=9)",
+              "email": "string(len=23)",
+              "avatar": "string(len=0)"
+            },
+            "len": 1
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "activeAccountIndex": "[redacted]",
+          "currentUser": {
+            "email": "[REDACTED]",
+            "role": "user",
+            "userId": "6b215e00e06f93f728b17353"
+          },
+          "accounts": [
+            {
+              "isActive": "[redacted]",
+              "isValid": "[redacted]",
+              "index": "[redacted]",
+              "userId": "6b215e00e06f93f728b17353",
+              "name": "Isa Paiva",
+              "email": "[REDACTED]",
+              "avatar": ""
+            }
+          ]
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/pendencias/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "total": "string(len=10)",
+          "criticas": "string(len=10)"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "total": "[redacted]",
+          "criticas": "[redacted]"
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/avisos/pendentes",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "type": "array",
+          "items": "empty"
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": []
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=I6mhybjjIThP6aoA",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=I6mhybjjIThP6aoA",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/users/personalization",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "notificationIcons": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=8)",
+              "description": "string(len=23)",
+              "asset": "string(len=39)",
+              "asset512": "string(len=39)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 7
+          },
+          "profileAvatarPreset": "string(len=0)",
+          "effectiveAvatar": "string(len=0)",
+          "avatarIsGif": "string(len=10)",
+          "notificationIcon": "string(len=7)",
+          "totalRevenue": "string(len=10)",
+          "uploadedAvatar": "string(len=0)",
+          "uploadedAvatarIsGif": "string(len=10)",
+          "profileAvatars": {
+            "type": "array",
+            "items": {
+              "id": "string(len=7)",
+              "name": "string(len=14)",
+              "description": "string(len=31)",
+              "asset": "string(len=33)",
+              "minimumRevenue": "string(len=10)",
+              "unlocked": "string(len=10)",
+              "remaining": "string(len=10)"
+            },
+            "len": 10
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "notificationIcons": [
+            {
+              "id": "classic",
+              "name": "Clássico",
+              "description": "Azul oficial Shark Bot.",
+              "asset": "/pwa/notification-icons/classic-192.png",
+              "asset512": "/pwa/notification-icons/classic-512.png",
+              "minimumRevenue": "[redacted]",
+              "unlocked": "[redacted]",
+              "remaining": "[redacted]"
+            },
+            "...(+6 items)"
+          ],
+          "profileAvatarPreset": "",
+          "effectiveAvatar": "",
+          "avatarIsGif": "[redacted]",
+          "notificationIcon": "classic",
+          "totalRevenue": "[redacted]",
+          "uploadedAvatar": "",
+          "uploadedAvatarIsGif": "[redacted]",
+          "profileAvatars": [
+            {
+              "id": "classic",
+              "name": "Shark Clássico",
+              "description": "A identidade original da Shark.",
+              "asset": "/pwa/profile-avatars/classic.webp",
+              "minimumRevenue": "[redacted]",
+              "unlocked": "[redacted]",
+              "remaining": "[redacted]"
+            },
+            "...(+9 items)"
+          ]
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "esperando": "string(len=10)",
+          "maisAntigaEm": null,
+          "naoLidas": "string(len=10)",
+          "novas": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "esperando": "[redacted]",
+          "maisAntigaEm": null,
+          "naoLidas": "[redacted]",
+          "novas": []
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "novidade": "string(len=10)"
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "novidade": "[redacted]"
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/api/workspace/options/bots",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": {
+        "success": "string(len=10)",
+        "data": {
+          "bots": {
+            "type": "array",
+            "items": "empty"
+          }
+        }
+      },
+      "responseBodyMasked": {
+        "success": "[redacted]",
+        "data": {
+          "bots": []
+        }
+      },
+      "notes": ""
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/nossa-comunidade",
+      "query": "_rsc=aqE8j4nfvQxxenTh",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/novidades",
+      "query": "_rsc=Q4vMym7-n8Xq-4XH",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=I6mhybjjIThP6aoA",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=I6mhybjjIThP6aoA",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/financeiro",
+      "query": "_rsc=tNf5i_WYOs9gpjBT",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    },
+    {
+      "route": "/disparador",
+      "method": "GET",
+      "urlPath": "/suporte",
+      "query": "_rsc=vffXOzm3wzXCbK7p",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeaders": {
+        "accept": "*/*",
+        "cookie": "[REDACTED]"
+      },
+      "responseHeaders": {
+        "content-type": "text/x-component",
+        "server": "cloudflare"
+      },
+      "requestBodyShape": null,
+      "responseBodyShape": null,
+      "responseBodyMasked": null,
+      "notes": " responseBody omitted: not returned: only JSON, form and multipart bodies are, since other kinds can't be checked for credentials;"
+    }
+  ]
+}

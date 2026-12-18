@@ -1,0 +1,140 @@
+{
+  "capturedAt": "2026-12-15T17:51:xxZ (session context)",
+  "notes": "Shapes captured via authenticated fetch() in browser session. Sensitive values masked.",
+  "endpoints": {
+    "/api/dashboard": {
+      "method": "GET",
+      "status": 200,
+      "contentType": "application/json",
+      "responseShape": {
+        "cached": "boolean",
+        "data": {
+          "chart": [
+            {
+              "date": "YYYY-MM-DD",
+              "payments": "number",
+              "revenue": "number",
+              "starts": "number"
+            }
+          ],
+          "stats": {
+            "pixGerados30d": "number",
+            "pixGerados7d": "number",
+            "pixGeradosToday": "number",
+            "pixGeradosTotal": "number",
+            "pixGeradosYesterday": "number",
+            "pixPagos30d": "number",
+            "pixPagos7d": "number",
+            "pixPagosToday": "number",
+            "pixPagosTotal": "number",
+            "pixPagosYesterday": "number",
+            "receitaConfirmada": "number",
+            "receitaConfirmada30d": "number",
+            "receitaConfirmada7d": "number",
+            "receitaConfirmadaToday": "number",
+            "receitaConfirmadaTotal": "number",
+            "receitaConfirmadaYesterday": "number",
+            "receitaGerada": "number",
+            "receitaGerada30d": "number",
+            "receitaGerada7d": "number",
+            "receitaGeradaToday": "number",
+            "receitaGeradaTotal": "number",
+            "receitaGeradaYesterday": "number",
+            "starts30d": "number",
+            "starts7d": "number",
+            "startsInPeriod": "number",
+            "startsToday": "number",
+            "startsTotal": "number",
+            "startsYesterday": "number",
+            "taxaConversao": "number",
+            "ticketMedio": "number",
+            "uniqueLeadsPagos30d": "number",
+            "uniqueLeadsPagos7d": "number",
+            "uniqueLeadsPagosInPeriod": "number",
+            "uniqueLeadsPagosToday": "number",
+            "uniqueLeadsPagosTotal": "number",
+            "uniqueLeadsPagosYesterday": "number"
+          }
+        },
+        "success": "boolean"
+      },
+      "sampleMasked": {
+        "cached": false,
+        "success": true,
+        "data.chart.length": 7,
+        "data.chart[0]": {"date": "2026-12-09", "payments": 0, "revenue": 0, "starts": 0},
+        "data.stats.keys": "36 numeric counters (starts/pixGerados/pixPagos/receitaGerada/receitaConfirmada/uniqueLeadsPagos/ticketMedio/taxaConversao) across windows today/yesterday/7d/30d/total/inPeriod"
+      }
+    },
+    "/api/team/members": {
+      "method": "GET",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseShape": {
+        "data": {
+          "actorId": "string(ObjectId-like)",
+          "invitations": "array|null",
+          "members": [
+            {
+              "id": "string|null",
+              "isOwner": "boolean",
+              "permissions": ["string"],
+              "role": "string(owner|...)",
+              "scopes": "object",
+              "status": "string(active|...)",
+              "user": {
+                "email": "string",
+                "id": "string(ObjectId-like)",
+                "is2FAEnabled": "boolean",
+                "name": "string"
+              }
+            }
+          ],
+          "ownerId": "string(ObjectId-like)"
+        },
+        "success": "boolean"
+      },
+      "sampleMasked": {
+        "success": true,
+        "data": {
+          "actorId": "[REDACTED:id]",
+          "invitations": null,
+          "members": [
+            {
+              "id": null,
+              "isOwner": true,
+              "permissions": ["team.manage"],
+              "role": "owner",
+              "scopes": {},
+              "status": "active",
+              "user": {
+                "email": "[REDACTED:email]",
+                "id": "[REDACTED:id]",
+                "is2FAEnabled": false,
+                "name": "[REDACTED:name]"
+              }
+            }
+          ],
+          "ownerId": "[REDACTED:id]"
+        }
+      }
+    },
+    "/api/team/activity": {
+      "method": "GET",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseShape": {
+        "data": {
+          "entries": "array|null (observed null when empty)"
+        },
+        "success": "boolean"
+      },
+      "sampleMasked": {
+        "success": true,
+        "data": {
+          "entries": null
+        }
+      }
+    }
+  }
+}

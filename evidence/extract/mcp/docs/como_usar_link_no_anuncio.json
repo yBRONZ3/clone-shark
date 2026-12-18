@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":"como_usar_link_no_anuncio","result":{"content":[{"type":"text","text":"validating \"arguments\": validating root: required: missing properties: [\"id\" \"plataforma\"]"}],"isError":true}}

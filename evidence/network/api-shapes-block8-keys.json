@@ -1,0 +1,94 @@
+﻿{
+  "block": 8,
+  "capturedAt": "2026-12-15",
+  "sources": ["api-shapes-block2.json (live fetch)", "api-shapes.json (earlier capture)"],
+  "notes": "Somente nomes de campo e tipos. Sem valores. Discrepancias entre capturas marcadas.",
+  "endpoints": {
+    "/api/dashboard": {
+      "data.stats": {
+        "pixGerados30d": "number",
+        "pixGerados7d": "number",
+        "pixGeradosToday": "number",
+        "pixGeradosTotal": "number",
+        "pixGeradosYesterday": "number",
+        "pixPagos30d": "number",
+        "pixPagos7d": "number",
+        "pixPagosToday": "number",
+        "pixPagosTotal": "number",
+        "pixPagosYesterday": "number",
+        "receitaConfirmada": "number",
+        "receitaConfirmada30d": "number",
+        "receitaConfirmada7d": "number",
+        "receitaConfirmadaToday": "number",
+        "receitaConfirmadaTotal": "number",
+        "receitaConfirmadaYesterday": "number",
+        "receitaGerada": "number",
+        "receitaGerada30d": "number",
+        "receitaGerada7d": "number",
+        "receitaGeradaToday": "number",
+        "receitaGeradaTotal": "number",
+        "receitaGeradaYesterday": "number",
+        "starts30d": "number",
+        "starts7d": "number",
+        "startsInPeriod": "number",
+        "startsToday": "number",
+        "startsTotal": "number",
+        "startsYesterday": "number",
+        "taxaConversao": "number | string (block2 live: string mascarado; api-shapes.json: number)",
+        "taxaConversao30d": "number | string",
+        "taxaConversao7d": "number | string",
+        "taxaConversaoToday": "number | string",
+        "taxaConversaoTotal": "number | string",
+        "taxaConversaoYesterday": "number | string",
+        "ticketMedio": "number (observado em api-shapes.json; não presente no sample block2)",
+        "totalBots": "number (block2)",
+        "totalLeads": "number (block2)",
+        "totalPaymentsCreated": "number (block2)",
+        "totalPaymentsPaid": "number (block2)",
+        "uniqueLeadsGerados30d": "number (block2)",
+        "uniqueLeadsGerados7d": "number (block2)",
+        "uniqueLeadsGeradosToday": "number (block2)",
+        "uniqueLeadsGeradosTotal": "number (block2)",
+        "uniqueLeadsGeradosYesterday": "number (block2)",
+        "uniqueLeadsPagos30d": "number (api-shapes.json)",
+        "uniqueLeadsPagos7d": "number (api-shapes.json)",
+        "uniqueLeadsPagosInPeriod": "number (api-shapes.json)",
+        "uniqueLeadsPagosToday": "number (api-shapes.json)",
+        "uniqueLeadsPagosTotal": "number (api-shapes.json)",
+        "uniqueLeadsPagosYesterday": "number (api-shapes.json)"
+      },
+      "data.chart[]": {
+        "date": "string(YYYY-MM-DD)",
+        "payments": "number",
+        "revenue": "number",
+        "starts": "number"
+      }
+    },
+    "/api/team/members": {
+      "data.members[]": {
+        "id": "string(id) | null",
+        "isOwner": "boolean",
+        "permissions": "string[]",
+        "role": "string (observado: \"owner\")",
+        "scopes": "object (observado vazio {})",
+        "status": "string (observado: \"active\")",
+        "user": {
+          "email": "string(email)",
+          "id": "string(id)",
+          "is2FAEnabled": "boolean",
+          "name": "string"
+        }
+      },
+      "data.topLevel": {
+        "actorId": "string(id)",
+        "invitations": "array|null (observado null)",
+        "members": "TeamMember[]",
+        "ownerId": "string(id)"
+      }
+    },
+    "/api/team/activity": {
+      "data.entries": "array|null (observado null quando vazio)",
+      "entrySchema": "[STUB/NAO OBSERVADO] nenhuma entrada capturada; sem exemplo em outro lugar no dump. Forma esperada desconhecida (possivelmente {id, actorId, action, target, createdAt, ...} mas NÃO CONFIRMADO)."
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "found": false,
+  "path": "/api/integrations/gateways",
+  "responseShape": null,
+  "responseMasked": null,
+  "notes": "Extracted from gateways page network capture. If null, body was not captured in dump; see summary for request presence."
+}

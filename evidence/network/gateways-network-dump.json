@@ -1,0 +1,6968 @@
+{
+  "meta": {
+    "active": false,
+    "tab": 134710777,
+    "startedAt": "2026-12-15T17:58:54.572Z",
+    "stoppedAt": "2026-12-15T18:07:06.674Z",
+    "entryCount": 64,
+    "responseCount": 64,
+    "failureCount": 0,
+    "capturedBodyBytes": 5791,
+    "truncatedBodyCount": 0,
+    "droppedEntryCount": 0
+  },
+  "summary": [
+    {
+      "method": "GET",
+      "path": "/api/conversas/resumo",
+      "status": 200,
+      "count": 48
+    },
+    {
+      "method": "GET",
+      "path": "/api/suporte/novidade",
+      "status": 200,
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "path": "/nossa-comunidade",
+      "status": 200,
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "path": "/novidades",
+      "status": 200,
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "path": "/financeiro",
+      "status": 200,
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "path": "/suporte",
+      "status": 200,
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "path": "/api/awards",
+      "status": 200,
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "path": "/api/pendencias/resumo",
+      "status": 200,
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "count": 1
+    }
+  ],
+  "exchanges": [
+    {
+      "id": "request-1",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-2",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-3",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-4",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-5",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-6",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-7",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-8",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-9",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-10",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-11",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-12",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/suporte/novidade",
+      "path": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/suporte/novidade"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cache-control",
+          "value": "no-cache"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "pragma",
+          "value": "no-cache"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-13",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-14",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-15",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-16",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-17",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-18",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-19",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-20",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-21",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-22",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-23",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-24",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-25",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/suporte/novidade",
+      "path": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/suporte/novidade"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cache-control",
+          "value": "no-cache"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "pragma",
+          "value": "no-cache"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-26",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-27",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-28",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-29",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-30",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-31",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-32",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/awards",
+      "path": "/api/awards",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/awards"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-33",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/pendencias/resumo",
+      "path": "/api/pendencias/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/pendencias/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-34",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/auth/me?_v=4",
+      "path": "/api/auth/me",
+      "query": "_v=4",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/auth/me?_v=4"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-35",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-36",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-37",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-38",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-39",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-40",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-41",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/suporte/novidade",
+      "path": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/suporte/novidade"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cache-control",
+          "value": "no-cache"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "pragma",
+          "value": "no-cache"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-42",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-43",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-44",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-45",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-46",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-47",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-48",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-49",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-50",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-51",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-52",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-53",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/nossa-comunidade?_rsc=SXBdEkpJTCtCKqII",
+      "path": "/nossa-comunidade",
+      "query": "_rsc=SXBdEkpJTCtCKqII",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/nossa-comunidade?_rsc=SXBdEkpJTCtCKqII"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "next-router-prefetch",
+          "value": "1"
+        },
+        {
+          "name": "next-router-segment-prefetch",
+          "value": "/_tree"
+        },
+        {
+          "name": "next-url",
+          "value": "/integracoes/gateways"
+        },
+        {
+          "name": "priority",
+          "value": "i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "rsc",
+          "value": "1"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-54",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/novidades?_rsc=SXBdEkpJTCtCKqII",
+      "path": "/novidades",
+      "query": "_rsc=SXBdEkpJTCtCKqII",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/novidades?_rsc=SXBdEkpJTCtCKqII"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "next-router-prefetch",
+          "value": "1"
+        },
+        {
+          "name": "next-router-segment-prefetch",
+          "value": "/_tree"
+        },
+        {
+          "name": "next-url",
+          "value": "/integracoes/gateways"
+        },
+        {
+          "name": "priority",
+          "value": "i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "rsc",
+          "value": "1"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-55",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/financeiro?_rsc=SXBdEkpJTCtCKqII",
+      "path": "/financeiro",
+      "query": "_rsc=SXBdEkpJTCtCKqII",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/financeiro?_rsc=SXBdEkpJTCtCKqII"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "next-router-prefetch",
+          "value": "1"
+        },
+        {
+          "name": "next-router-segment-prefetch",
+          "value": "/_tree"
+        },
+        {
+          "name": "next-url",
+          "value": "/integracoes/gateways"
+        },
+        {
+          "name": "priority",
+          "value": "i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "rsc",
+          "value": "1"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-56",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/suporte?_rsc=SXBdEkpJTCtCKqII",
+      "path": "/suporte",
+      "query": "_rsc=SXBdEkpJTCtCKqII",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/suporte?_rsc=SXBdEkpJTCtCKqII"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "next-router-prefetch",
+          "value": "1"
+        },
+        {
+          "name": "next-router-segment-prefetch",
+          "value": "/_tree"
+        },
+        {
+          "name": "next-url",
+          "value": "/integracoes/gateways"
+        },
+        {
+          "name": "priority",
+          "value": "i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "rsc",
+          "value": "1"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-57",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/nossa-comunidade?_rsc=AkWk7v5Slvh7ccE5",
+      "path": "/nossa-comunidade",
+      "query": "_rsc=AkWk7v5Slvh7ccE5",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/nossa-comunidade?_rsc=AkWk7v5Slvh7ccE5"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "next-router-prefetch",
+          "value": "1"
+        },
+        {
+          "name": "next-router-segment-prefetch",
+          "value": "/_index"
+        },
+        {
+          "name": "next-url",
+          "value": "/integracoes/gateways"
+        },
+        {
+          "name": "priority",
+          "value": "i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "rsc",
+          "value": "1"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-58",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/nossa-comunidade?_rsc=sIAnvYK9GYw-G2o8",
+      "path": "/nossa-comunidade",
+      "query": "_rsc=sIAnvYK9GYw-G2o8",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/nossa-comunidade?_rsc=sIAnvYK9GYw-G2o8"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "next-router-prefetch",
+          "value": "1"
+        },
+        {
+          "name": "next-router-segment-prefetch",
+          "value": "/!KGRhc2hib2FyZCk/nossa-comunidade/__PAGE__"
+        },
+        {
+          "name": "next-url",
+          "value": "/integracoes/gateways"
+        },
+        {
+          "name": "priority",
+          "value": "i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "rsc",
+          "value": "1"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-59",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/novidades?_rsc=i5dxzP7W-og55Yjm",
+      "path": "/novidades",
+      "query": "_rsc=i5dxzP7W-og55Yjm",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/novidades?_rsc=i5dxzP7W-og55Yjm"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "next-router-prefetch",
+          "value": "1"
+        },
+        {
+          "name": "next-router-segment-prefetch",
+          "value": "/!KGRhc2hib2FyZCk/novidades/__PAGE__"
+        },
+        {
+          "name": "next-url",
+          "value": "/integracoes/gateways"
+        },
+        {
+          "name": "priority",
+          "value": "i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "rsc",
+          "value": "1"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-60",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/financeiro?_rsc=LAip9MBJZCbR8900",
+      "path": "/financeiro",
+      "query": "_rsc=LAip9MBJZCbR8900",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/financeiro?_rsc=LAip9MBJZCbR8900"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "next-router-prefetch",
+          "value": "1"
+        },
+        {
+          "name": "next-router-segment-prefetch",
+          "value": "/!KGRhc2hib2FyZCk/financeiro/__PAGE__"
+        },
+        {
+          "name": "next-url",
+          "value": "/integracoes/gateways"
+        },
+        {
+          "name": "priority",
+          "value": "i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "rsc",
+          "value": "1"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-61",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/suporte?_rsc=76e-qTgDYswdMEGo",
+      "path": "/suporte",
+      "query": "_rsc=76e-qTgDYswdMEGo",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/suporte?_rsc=76e-qTgDYswdMEGo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "next-router-prefetch",
+          "value": "1"
+        },
+        {
+          "name": "next-router-segment-prefetch",
+          "value": "/!KGRhc2hib2FyZCk/suporte/__PAGE__"
+        },
+        {
+          "name": "next-url",
+          "value": "/integracoes/gateways"
+        },
+        {
+          "name": "priority",
+          "value": "i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "rsc",
+          "value": "1"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-62",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/suporte/novidade",
+      "path": "/api/suporte/novidade",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/suporte/novidade"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cache-control",
+          "value": "no-cache"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "pragma",
+          "value": "no-cache"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-63",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    },
+    {
+      "id": "request-64",
+      "method": "GET",
+      "url": "https://sharkbot.com.br/api/conversas/resumo",
+      "path": "/api/conversas/resumo",
+      "query": "",
+      "status": 200,
+      "resourceType": "Fetch",
+      "requestHeadersMasked": [
+        {
+          "name": ":authority",
+          "value": "sharkbot.com.br"
+        },
+        {
+          "name": ":method",
+          "value": "GET"
+        },
+        {
+          "name": ":path",
+          "value": "/api/conversas/resumo"
+        },
+        {
+          "name": ":scheme",
+          "value": "https"
+        },
+        {
+          "name": "accept",
+          "value": "*/*"
+        },
+        {
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd"
+        },
+        {
+          "name": "accept-language",
+          "value": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7"
+        },
+        {
+          "name": "cookie",
+          "value": "[REDACTED]"
+        },
+        {
+          "name": "priority",
+          "value": "u=1, i"
+        },
+        {
+          "name": "referer",
+          "value": "https://sharkbot.com.br/integracoes/gateways"
+        },
+        {
+          "name": "sec-ch-ua",
+          "value": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+        },
+        {
+          "name": "sec-ch-ua-arch",
+          "value": "\"x86\""
+        },
+        {
+          "name": "sec-ch-ua-bitness",
+          "value": "\"64\""
+        },
+        {
+          "name": "sec-ch-ua-full-version-list",
+          "value": "\"Brave\";v=\"159.0.0.0\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.0.0\""
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "value": "?0"
+        },
+        {
+          "name": "sec-ch-ua-model",
+          "value": "\"\""
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\""
+        },
+        {
+          "name": "sec-ch-ua-platform-version",
+          "value": "\"19.0.0\""
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": "empty"
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": "cors"
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": "same-origin"
+        },
+        {
+          "name": "sec-gpc",
+          "value": "1"
+        },
+        {
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+        }
+      ],
+      "responseShape": null,
+      "responseMasked": null
+    }
+  ]
+}
